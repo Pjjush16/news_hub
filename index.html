@@ -139,7 +139,8 @@
   .site-footer{border-top:1px solid var(--border);padding:32px 0}
   .footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:.8rem;color:var(--text-3)}
   .footer-links{display:flex;gap:20px}
-  .footer-links a:hover{color:var(--text)}
+  .footer-links a:hover,.footer-brand:hover{color:var(--text)}
+  .footer-brand{color:var(--text-2);font-weight:600;text-decoration:none}
 
   /* ==================== RSS 订阅弹窗 ==================== */
   .rss-modal{position:fixed;inset:0;z-index:200;display:grid;place-items:center;padding:24px}
@@ -294,7 +295,7 @@
 
 <footer class="site-footer">
   <div class="container footer-inner">
-    <span>© YAONET · 用简洁的方式聚合新闻</span>
+    <span>© <a href="https://yaonet.de5.net" class="footer-brand">YAONET</a> · 用简洁的方式聚合新闻</span>
     <div class="footer-links">
       <a href="/feed.xml" data-rss-open>订阅 RSS</a>
       <a href="https://github.com" target="_blank" rel="noopener">GitHub Repo</a>
