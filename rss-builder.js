@@ -302,33 +302,56 @@ async function fetchWikiPotd() {
       // Special:FilePath?width= 直接拿指定宽度的缩略图，
       // 原图动辄十几 MB，用它当头条会把首屏拖死
       const fileName = String(pic.title || '').replace(/^File:/i, '');
-      let src = fileName
-        ? `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(fileName)}?width=1280`
-        : ((pic.thumbnail && pic.thumbnail.source) || '');
+      const thumb = (w) => fileName
+        ? `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(fileName)}?width=${w}`
+        : '';
+      const src = thumb(1280) || ((pic.thumbnail && pic.thumbnail.source) || '');
       if (!src) return [];
 
       // 维基的 upload.wikimedia.org 在国内直连不通，图片必须落到同域，
       // 否则读者看到的是一张破图。下载到 potd/，posts.json 里写相对路径。
+      const dir = path.join(process.cwd(), 'potd');
+      fs.mkdirSync(dir, { recursive: true });
+      const ext = ((/\.(jpe?g|png|webp|gif)$/i.exec(new URL(src).pathname) || [])[1] || 'jpg').toLowerCase();
+      const grab = async (url, dest) => {
+        const r = await fetch(url, { headers: { 'User-Agent': WIKI_UA }, signal: AbortSignal.timeout(30000) });
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        fs.writeFileSync(dest, Buffer.from(await r.arrayBuffer()));
+      };
+
       let localSrc = src;
+      let localFull = '';
       try {
-        const imgRes = await fetch(src, { headers: { 'User-Agent': WIKI_UA }, signal: AbortSignal.timeout(30000) });
-        if (imgRes.ok) {
-          const ext = ((/\.(jpe?g|png|webp|gif)$/i.exec(new URL(src).pathname) || [])[1] || 'jpg').toLowerCase();
-          const dir = path.join(process.cwd(), 'potd');
-          fs.mkdirSync(dir, { recursive: true });
-          const file = `${y}-${m}-${d}.${ext}`;
-          fs.writeFileSync(path.join(dir, file), Buffer.from(await imgRes.arrayBuffer()));
-          localSrc = `/potd/${file}`;
-          // 只保留最近 7 天，避免仓库无限膨胀
-          const cutoff = Date.now() - 7 * 86400000;
-          for (const f of fs.readdirSync(dir)) {
-            const fp = path.join(dir, f);
-            try { if (fs.statSync(fp).mtimeMs < cutoff) fs.unlinkSync(fp); } catch (e) {}
-          }
+        const file = `${y}-${m}-${d}.${ext}`;
+        await grab(src, path.join(dir, file));
+        localSrc = `/potd/${file}`;
+        // 完整版供点开查看：2048 宽约 400 KB，原图动辄十几 MB，不适合直接托管
+        try {
+          const hd = `${y}-${m}-${d}-full.${ext}`;
+          await grab(thumb(2048) || src, path.join(dir, hd));
+          localFull = `/potd/${hd}`;
+        } catch (e) {
+          localFull = localSrc;
+        }
+        // 只保留最近 7 天，避免仓库无限膨胀
+        const cutoff = Date.now() - 7 * 86400000;
+        for (const f of fs.readdirSync(dir)) {
+          const fp = path.join(dir, f);
+          try { if (fs.statSync(fp).mtimeMs < cutoff) fs.unlinkSync(fp); } catch (e) {}
         }
       } catch (e) {
         console.log(`⚠️ 每日图片落地失败，退回外链: ${e.message}`);
       }
+
+      // 合规：维基内容必须标明作者、许可协议，并链回原始文件页
+      const flat = (v) => htmlToText(typeof v === 'string' ? v : (v && (v.text || v.html)) || '');
+      const lic = pic.license || {};
+      const imageCredit = {
+        author: truncateByCodePoint(flat(pic.artist) || flat(pic.credit) || '维基共享资源', 80),
+        license: truncateByCodePoint(flat(lic.type) || flat(lic.title) || '', 40),
+        licenseUrl: lic.url || '',
+        filePage: pic.file_page || '',
+      };
 
       // API 返回的是 "File:xxx.jpg" 这种文件名，处理成可读标题
       const rawTitle = String((pic.title || '')).replace(/^File:/i, '').replace(/\.[a-z0-9]{2,5}$/i, '').replace(/_/g, ' ').trim();
@@ -340,6 +363,8 @@ async function fetchWikiPotd() {
         source: WIKI_POTD.name,
         category: WIKI_POTD.category,
         image: localSrc,
+        imageFull: localFull || localSrc,
+        imageCredit,
       }];
     } catch (e) {
       if (attempt === 2) { console.log(`❌ ${WIKI_POTD.name}: ${e.message}`); return []; }
@@ -399,7 +424,9 @@ async function build() {
       <pubDate>${new Date(item.pubDate).toUTCString()}</pubDate>
       <category>${cdata(item.category)}</category>
       <source>${escapeXml(item.source)}</source>${item.image ? `
-      <media:content url="${escapeXml(absUrl(item.image))}" medium="image" />` : ''}
+      <media:content url="${escapeXml(absUrl(item.image))}" medium="image" />` : ''}${item.imageCredit ? `
+      <media:credit role="author" scheme="urn:ebu">${escapeXml(item.imageCredit.author)}</media:credit>` : ''}${item.imageCredit && item.imageCredit.license ? `
+      <media:copyright url="${escapeXml(item.imageCredit.licenseUrl || '')}">${escapeXml(item.imageCredit.license)}</media:copyright>` : ''}
     </item>`).join('');
 
   const rssXml = `<?xml version="1.0" encoding="UTF-8"?>
