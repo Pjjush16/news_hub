@@ -299,10 +299,13 @@ async function fetchWikiPotd() {
       const json = await res.json();
       const pic = json && json.image;
       if (!pic) return [];
-      let src = (pic.image && pic.image.source) || (pic.thumbnail && pic.thumbnail.source) || '';
+      // Special:FilePath?width= 直接拿指定宽度的缩略图，
+      // 原图动辄十几 MB，用它当头条会把首屏拖死
+      const fileName = String(pic.title || '').replace(/^File:/i, '');
+      let src = fileName
+        ? `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(fileName)}?width=1280`
+        : ((pic.thumbnail && pic.thumbnail.source) || '');
       if (!src) return [];
-      // 缩略图偏小，换到 1280 宽，体积仍在几百 KB 级
-      src = src.replace(/\/(\d+)px-/, '/1280px-');
 
       // 维基的 upload.wikimedia.org 在国内直连不通，图片必须落到同域，
       // 否则读者看到的是一张破图。下载到 potd/，posts.json 里写相对路径。
