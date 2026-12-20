@@ -65,6 +65,9 @@ const FEEDS = [
   { name: 'Bloomberg',    url: 'https://feeds.bloomberg.com/markets/news.rss',   category: '财经' },
   { name: 'FT',           url: 'https://www.ft.com/rss/home',                    category: '财经' },
   { name: 'Economist',    url: 'https://www.economist.com/the-world-this-week/rss.xml', category: '财经' },
+
+  // —— 视觉 / 每日一图 ——
+  { name: '维基每日图片', url: 'https://commons.wikimedia.org/w/index.php?title=Special:FeaturedFeeds&feed=potd&feedformat=atom&language=zh', category: '图片', withImage: true },
 ];
 
 const FETCH_TIMEOUT = 15000;
@@ -148,9 +151,27 @@ function toISO(dateStr) {
   return isNaN(d.getTime()) ? new Date().toISOString() : d.toISOString();
 }
 
+// 只给声明了 withImage 的源取图，避免全站数据被内联图片撑大
+function extractImage(block) {
+  const hay = he.decode(String(block || ''));
+  const fix = (u) => (/^\/\//.test(u) ? 'https:' + u : u);
+  const ok = (u) => /^https?:\/\//i.test(fix(u)) ? fix(u) : '';
+
+  const img = /<img\b[^>]*\bsrc=["']([^"']+)["']/i.exec(hay);
+  if (img) { const u = ok(img[1]); if (u) return u; }
+
+  const media = /<media:content\b[^>]*\burl=["']([^"']+)["']/i.exec(hay);
+  if (media) { const u = ok(media[1]); if (u) return u; }
+
+  const enclosure = /<enclosure\b[^>]*\burl=["']([^"']+)["']/i.exec(hay);
+  if (enclosure && /image/i.test(enclosure[0])) { const u = ok(enclosure[1]); if (u) return u; }
+
+  return '';
+}
+
 function parseItems(xml, feed) {
   const items = [];
-  const push = (rawTitle, link, rawDesc, pub) => {
+  const push = (rawTitle, link, rawDesc, pub, block) => {
     if (!rawTitle || !link) return;
     
     // 统一应用 htmlToText 和码点截断
@@ -159,14 +180,19 @@ function parseItems(xml, feed) {
 
     if (!title) return;
     
-    items.push({ 
+    const item = { 
       title, 
       link, 
       description, 
       pubDate: toISO(pub), 
       source: feed.name, 
       category: feed.category 
-    });
+    };
+    if (feed.withImage) {
+      const image = extractImage(block);
+      if (image) item.image = image;
+    }
+    items.push(item);
   };
 
   for (const m of xml.matchAll(/<item[\s>][\s\S]*?<\/item>/gi)) {
@@ -175,7 +201,8 @@ function parseItems(xml, feed) {
       extractTag(b, 'title'), 
       extractTag(b, 'link') || (/<link[^>]*href=["']([^"']+)["']/i.exec(b)?.[1] ?? ''), 
       extractTag(b, 'description') || extractTag(b, 'content:encoded'), 
-      extractTag(b, 'pubDate') || extractTag(b, 'dc:date')
+      extractTag(b, 'pubDate') || extractTag(b, 'dc:date'),
+      b
     );
   }
 
@@ -185,7 +212,8 @@ function parseItems(xml, feed) {
       extractTag(b, 'title'), 
       extractAtomLink(b), 
       extractTag(b, 'summary') || extractTag(b, 'content'), 
-      extractTag(b, 'updated') || extractTag(b, 'published')
+      extractTag(b, 'updated') || extractTag(b, 'published'),
+      b
     );
   }
   return items;
@@ -208,6 +236,44 @@ async function fetchFeed(feed) {
   }
 }
 
+// 单一源集中更新（某站一次推 10 篇）会把首页整段刷成同一个来源。
+// 按源轮转取样：第一轮每源各取最新 1 条，其后依次取第 2、第 3 条，
+// 轮内仍按时间倒序，既保证每个源都露脸，也不丢时效。
+function balanceBySource(items, maxItems) {
+  const groups = new Map();
+  for (const it of items) {
+    if (!groups.has(it.source)) groups.set(it.source, []);
+    groups.get(it.source).push(it);
+  }
+  const sources = [...groups.keys()];
+
+  // 单源上限取平均配额的 2 倍，避免长尾大源把尾部占满
+  const cap = Math.max(3, Math.ceil((maxItems / Math.max(1, sources.length)) * 2));
+  for (const src of sources) {
+    const list = groups.get(src);
+    if (list.length > cap) groups.set(src, list.slice(0, cap));
+  }
+
+  const out = [];
+  let round = 0;
+  let guard = 0;
+  while (out.length < maxItems && guard++ < 400) {
+    const batch = [];
+    for (const src of sources) {
+      const list = groups.get(src);
+      if (round < list.length) batch.push(list[round]);
+    }
+    if (!batch.length) break;
+    batch.sort((a, b) => new Date(b.pubDate).getTime() - new Date(a.pubDate).getTime());
+    for (const it of batch) {
+      if (out.length >= maxItems) break;
+      out.push(it);
+    }
+    round++;
+  }
+  return out;
+}
+
 async function build() {
   console.log(`开始抓取 ${FEEDS.length} 个源...`);
   const results = await Promise.allSettled(FEEDS.map(f => fetchFeed(f)));
@@ -224,13 +290,14 @@ async function build() {
 
   all.sort((a, b) => new Date(b.pubDate).getTime() - new Date(a.pubDate).getTime());
   const seen = new Set();
-  const finalItems = all.filter(item => {
+  const deduped = all.filter(item => {
     const cleanLink = item.link.replace(/[?#].*$/, '').toLowerCase();
     const key = item.title.replace(/[\s\p{P}]/gu, '').toLowerCase() + '|' + cleanLink;
     if (seen.has(key)) return false;
     seen.add(key);
     return true;
-  }).slice(0, MAX_ITEMS);
+  });
+  const finalItems = balanceBySource(deduped, MAX_ITEMS);
 
   fs.writeFileSync('posts.json', JSON.stringify(finalItems, null, 2));
 
