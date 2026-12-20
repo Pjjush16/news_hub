@@ -75,7 +75,12 @@
   .featured:hover{transform:translateY(-2px);box-shadow:var(--shadow-md);border-color:color-mix(in srgb,var(--accent) 30%,var(--border))}
   .featured-meta{display:flex;align-items:center;gap:10px;font-size:.76rem;color:var(--text-3);margin-bottom:14px;flex-wrap:wrap}
   .featured h2{font-size:clamp(1.45rem,3vw,1.95rem);font-weight:800;letter-spacing:-.03em;line-height:1.28;margin-bottom:12px}
-  .featured:hover h2{color:var(--accent)}
+  .featured h2 a{color:inherit;text-decoration:none}
+  .featured:hover h2 a{color:var(--accent)}
+  .featured-media{display:block}
+  .featured-credit{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:.74rem;color:var(--text-3);margin-top:14px;padding-top:12px;border-top:1px solid var(--border)}
+  .featured-credit a{color:var(--text-2);text-decoration:underline;text-underline-offset:2px}
+  .featured-credit a:hover{color:var(--accent)}
   .featured p{font-size:.93rem;color:var(--text-2);line-height:1.7;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
   .featured-img{display:block;width:100%;height:clamp(220px,34vw,440px);object-fit:cover;object-position:center;border-radius:var(--radius-md);margin-bottom:20px;background:var(--accent-soft)}
   .ni-thumb{width:132px;height:88px;object-fit:cover;border-radius:var(--radius-sm);flex-shrink:0;background:var(--accent-soft);border:1px solid var(--border)}
@@ -427,18 +432,28 @@
     // 带图的条目（维基每日图片）优先占据头条位，没有图时退回最新一条
     const featIdx = list.findIndex(p => p.image);
     const feat = featIdx >= 0 ? list[featIdx] : list[0];
+    // 维基内容按 CC 协议使用：作者、许可协议、原始文件页三样都要露出来
+    const credit = feat.imageCredit;
+    const creditHtml = credit ? `
+        <div class="featured-credit">
+          <span>图片：${esc(credit.author || '维基共享资源')}</span>
+          ${credit.license ? `<span>·</span>${credit.licenseUrl ? `<a href="${esc(credit.licenseUrl)}" target="_blank" rel="noopener">${esc(credit.license)}</a>` : `<span>${esc(credit.license)}</span>`}` : ''}
+          ${credit.filePage ? `<span>·</span><a href="${esc(credit.filePage)}" target="_blank" rel="noopener">原始文件</a>` : ''}
+        </div>` : '';
+
     const featHtml = `
-      <a class="featured" href="${esc(feat.link)}" target="_blank" rel="noopener">
-        ${feat.image ? `<img class="featured-img" src="${esc(feat.image)}" alt="${esc(feat.title || '')}" loading="eager" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}
+      <div class="featured">
+        ${feat.image ? `<a class="featured-media" href="${esc(feat.imageFull || feat.image)}" target="_blank" rel="noopener"><img class="featured-img" src="${esc(feat.image)}" alt="${esc(feat.title || '')}" loading="eager" referrerpolicy="no-referrer" onerror="this.parentNode.removeChild(this)"></a>` : ''}
         <div class="featured-meta">
           ${feat.category ? `<span class="tag">${esc(feat.category)}</span>` : ''}
           <span>${esc(feat.source || '')}</span>
           <span>·</span>
           <time>${newsTime(feat.pubDate)}</time>
         </div>
-        <h2>${esc(feat.title || '无标题')}</h2>
+        <h2><a href="${esc(feat.link)}" target="_blank" rel="noopener">${esc(feat.title || '无标题')}</a></h2>
         ${feat.description ? `<p>${esc(feat.description)}</p>` : ''}
-      </a>`;
+        ${creditHtml}
+      </div>`;
 
     const rest = list.filter(p => p !== feat).slice(0, shown - 1);
     const restHtml = rest.map(p => `
