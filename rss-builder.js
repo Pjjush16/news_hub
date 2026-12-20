@@ -378,27 +378,115 @@ async function fetchWikiPotd() {
   return [];
 }
 
+// 抓取报告：每次构建覆盖写入，只留最近一次，方便回看各源到底拿到多少条
+function writeReport({ startedAt, tookMs, stats, wiki, rawCount, dedupedCount, finalItems, picked }) {
+  const fmt = (d) => new Intl.DateTimeFormat('zh-CN', {
+    timeZone: 'Asia/Shanghai', year: 'numeric', month: '2-digit', day: '2-digit',
+    hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false,
+  }).format(d);
+
+  const allSources = [...stats, wiki];
+  const total = allSources.length;
+  const failCount = allSources.filter(s => s.error).length;
+  const okCount = allSources.filter(s => !s.error && s.count > 0).length;
+  const emptyCount = total - okCount - failCount;
+  const cell = (v) => String(v == null ? '' : v).replace(/\|/g, '\\|');
+
+  const rows = [...stats]
+    .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name, 'zh'))
+    .map((s, i) => `| ${i + 1} | ${cell(s.name)} | ${cell(s.category)} | ${s.count} | ${picked.get(s.name) || 0} | ${s.ms} | ${s.error ? '❌ 失败' : (s.count ? '✅ 正常' : '⚠️ 空')} |`)
+    .join('\n');
+
+  const wikiRow = `| ${stats.length + 1} | ${cell(wiki.name)} | ${cell(wiki.category)} | ${wiki.count} | ${picked.get(wiki.name) || 0} | ${wiki.ms} | ${wiki.error ? '❌ 失败' : (wiki.count ? '✅ 正常' : '⚠️ 空')} |`;
+
+  const failures = [...stats, wiki].filter(s => s.error);
+  const failBlock = failures.length
+    ? `| 来源 | 错误 |\n|---|---|\n${failures.map(s => `| ${cell(s.name)} | ${cell(s.error)} |`).join('\n')}`
+    : '本次没有失败的源。';
+
+  const md = `# 抓取报告
+
+> 本文件由 \`rss-builder.js\` 在每次构建后覆盖写入，**只保留最近一次**运行结果，不参与站点构建。
+
+- **运行时间**：${fmt(startedAt)}（UTC+8）
+- **抓取耗时**：${(tookMs / 1000).toFixed(1)} 秒
+- **源数量**：${total} 个（成功 ${okCount}，失败 ${failCount}，空 ${emptyCount}）
+- **条目流水**：抓取 ${rawCount} 条 → 去重后 ${dedupedCount} 条 → 输出 ${finalItems.length} 条
+
+## 各源明细
+
+按抓取条数降序。「入选」是经过源间平衡后真正进入 \`posts.json\` 的条数。
+
+| # | 来源 | 分类 | 抓取 | 入选 | 耗时(ms) | 状态 |
+|---:|---|---|---:|---:|---:|---|
+${rows}
+${wikiRow}
+
+## 失败源
+
+${failBlock}
+`;
+
+  fs.writeFileSync('BUILD_REPORT.md', md);
+  console.log('📄 已生成 BUILD_REPORT.md');
+}
+
 async function build() {
+  const startedAt = new Date();
+  const t0 = Date.now();
   console.log(`开始抓取 ${FEEDS.length} 个源...`);
-  const [results, wikiItems] = await Promise.all([
-    Promise.allSettled(FEEDS.map(f => fetchFeed(f))),
-    fetchWikiPotd(),
+
+  // 包一层计时，报告里要写每个源花了多久
+  const timed = async (fn) => {
+    const s = Date.now();
+    try {
+      return { v: await fn(), ms: Date.now() - s };
+    } catch (e) {
+      e.ms = Date.now() - s;
+      throw e;
+    }
+  };
+
+  const [results, wikiRes] = await Promise.all([
+    Promise.allSettled(FEEDS.map(f => timed(() => fetchFeed(f)))),
+    timed(() => fetchWikiPotd()),
   ]);
   const all = [];
-  
+
   results.forEach((r, i) => {
     if (r.status === 'fulfilled') {
-      console.log(`✅ ${FEEDS[i].name}: ${r.value.length} 条`);
-      all.push(...r.value);
+      console.log(`✅ ${FEEDS[i].name}: ${r.value.v.length} 条`);
+      all.push(...r.value.v);
     } else {
       console.log(`❌ ${FEEDS[i].name}: ${r.reason}`);
     }
   });
 
+  const wikiItems = wikiRes.v || [];
   if (wikiItems.length) {
     console.log(`✅ ${WIKI_POTD.name}: ${wikiItems.length} 条`);
     all.push(...wikiItems);
   }
+
+  const stats = FEEDS.map((f, i) => {
+    const r = results[i];
+    const ok = r.status === 'fulfilled';
+    return {
+      name: f.name,
+      category: f.category || '',
+      count: ok ? r.value.v.length : 0,
+      ms: ok ? r.value.ms : ((r.reason && r.reason.ms) || 0),
+      error: ok ? '' : String((r.reason && r.reason.message) || r.reason || '未知错误'),
+    };
+  });
+
+  const wiki = {
+    name: WIKI_POTD.name,
+    category: WIKI_POTD.category,
+    count: wikiItems.length,
+    ms: wikiRes.ms || 0,
+    error: '',
+  };
 
   all.sort((a, b) => new Date(b.pubDate).getTime() - new Date(a.pubDate).getTime());
   const seen = new Set();
@@ -410,6 +498,9 @@ async function build() {
     return true;
   });
   const finalItems = balanceBySource(deduped, MAX_ITEMS);
+
+  const picked = new Map();
+  for (const it of finalItems) picked.set(it.source, (picked.get(it.source) || 0) + 1);
 
   fs.writeFileSync('posts.json', JSON.stringify(finalItems, null, 2));
 
@@ -448,6 +539,17 @@ async function build() {
 
   fs.writeFileSync('feed.xml', rssXml);
   console.log(`\n构建完成！共生成 ${finalItems.length} 条新闻。`);
+
+  writeReport({
+    startedAt,
+    tookMs: Date.now() - t0,
+    stats,
+    wiki,
+    rawCount: all.length,
+    dedupedCount: deduped.length,
+    finalItems,
+    picked,
+  });
 }
 
 build().catch((e) => { console.error(e); process.exit(1); });
