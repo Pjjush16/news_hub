@@ -1,17 +1,17 @@
 [
   {
-    "title": "从 LOOP 到图探索 —— 算法模型的 AutoResearch 自进化系统架构演进之路",
-    "link": "https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html",
-    "description": "本文分享这套系统的设计理念、架构演进与可信度设计，希望对大家有所帮助或启发。",
-    "pubDate": "2026-12-20T13:53:19.185Z",
+    "title": "让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践",
+    "link": "https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html",
+    "description": "本文分享在服务零售搜索运营 Agent 中引入本体（Ontology）的探索与实践：通过实体、关系与指标口径建模，让 Agent 理解业务数据，能够自主完成取数、异动诊断、归因分析等任务；同时搭建面向长程任务的分层评测体系，以评测驱动本体持续优化。",
+    "pubDate": "2026-12-20T13:57:36.865Z",
     "source": "美团技术",
     "category": "开发"
   },
   {
-    "title": "家长注意！冬季儿童哮喘高发 这些防治重点要上心",
-    "link": "http://china.chinadaily.com.cn/a/202612/20/WS6b2793a8e4b0e14252fd2743.html",
-    "description": "冷空气一刺激就咳，夜里喘得睡不踏实，反复发作总让人揪心。冬季儿童哮喘高发，这份防治要点，建议家长们收藏好。 除了典型发作时喘不上气，哮喘还有很多“面孔”，家长要留心观察。 1 发作先兆及早期表现 咳嗽持续超过4周，以晨起、夜间为主，常为刺激性干咳，少痰。运动、大笑、遇冷空气或刺激性气味后加重。 接触过敏原、冷空气等诱因后，孩子常先出现鼻痒、鼻塞、打喷嚏、流清涕、眼痒等过敏表现，婴幼儿可表现为揉眼、搓鼻，继而咽痒、干咳。这些症状可持续数小时甚至数天。 2 典型发作时期表现 突然发作的喘息是儿童哮喘的主要特征，轻重程度差异较大。患儿可出现高调喘鸣声，不用听诊器或相隔一定距离即可听到“拉风箱”样“咝",
-    "pubDate": "2026-12-20T13:53:14.497Z",
+    "title": "芯片是在中国台湾生产的，就是在中国生产的",
+    "link": "http://china.chinadaily.com.cn/a/202612/20/WS6b2793abe4b0e14252fd2747.html",
+    "description": "当地时间18日，美国总统特朗普在被问及美国先进半导体出口管制问题时，多次强调芯片是在中国生产的。 特朗普表示，美国几乎不生产芯片，准确地说，芯片是在中国台湾生产的。 特朗普说：“我们在讨论不把芯片卖给那个生产芯片的地方，这种情况相当荒唐。” 点击图片 观看视频 特朗普公开表态后，在岛内引起高度关注。多家台湾主流媒体以“特朗普将台湾制造称为中国制造”为题进行报道。 台湾资深媒体人谢寒冰在岛内政论节目上表示，特朗普受访时一直不断强调“芯片是在中国制造”，他在内心认为“台湾就是中国一部分”。台湾时事评论员杨永明认为，特朗普并非口误，他已经接受了中国大陆对于台湾问题的立场。 来源/经济日报微信综合央视",
+    "pubDate": "2026-12-20T13:57:33.243Z",
     "source": "中国日报",
     "category": "新闻"
   },
@@ -19,7 +19,7 @@
     "title": "Fanal (Madeira, Portugal), Lorbeerwald -- 2025 -- 1532",
     "link": "https://commons.wikimedia.org/wiki/File:Fanal_(Madeira,_Portugal),_Lorbeerwald_--_2025_--_1532.jpg",
     "description": "Laurel trees (Ocotea foetens) in the laurel forest “Fanal”, Madeira, Portugal",
-    "pubDate": "2026-12-20T13:53:12.904Z",
+    "pubDate": "2026-12-20T13:57:31.292Z",
     "source": "维基每日图片",
     "category": "图片",
     "image": "/potd/2026-12-20.jpg",
@@ -30,6 +30,22 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "filePage": "https://commons.wikimedia.org/wiki/File:Fanal_(Madeira,_Portugal),_Lorbeerwald_--_2025_--_1532.jpg"
     }
+  },
+  {
+    "title": "Jan3 CEO Samson Mow提出比特币后量子升级折中方案Stonecover，建议同时启用bc1z与bc1r两种地址",
+    "link": "https://www.odaily.news/zh-CN/newsflash/549140",
+    "description": "Odaily星球日报讯 Jan3 CEO Samson Mow 发文提出比特币签名升级折中方案 Stonecover，建议同时启用 bc1z 和 bc1r 两种地址类型，由用户自主选择。他表示，Waystone 与 Hashcover 两项升级方案的核心分歧在于是否允许单独使用 secp256k1，除此之外双方几乎已达成一致。根据提案，两种地址均支持 P-521、SHRINCS 及混合密钥；bc1z 沿用 Waystone 设计，仅允许 secp256k1 作为混合密钥的一部分使用；bc1r 在 Hashcover 基础上增加对 P-521 的支持，允许用户日常单独使用 secp256k1，同",
+    "pubDate": "2026-12-20T13:56:30.000Z",
+    "source": "Odaily快讯",
+    "category": "财经"
+  },
+  {
+    "title": "[推广] [推广] 自建了一套直连虚拟卡池的 AI 订阅自助站，送 V 友 5 张 GPT 全系 10 元券 + 招 1 名 3 级代理",
+    "link": "https://www.v2ex.com/t/1266104#reply0",
+    "description": "大家好，自己折腾并维护了一个 AI 订阅自助兑换站： 胖陈小铺 （ https://shop.panchan.top ），主要提供 ChatGPT（Go / Plus / Pro 100·200·500）和 Claude 等正价订阅服务。 发帖前先坦诚说下我们和市面上常见渠道的区别，方便大家按需判断： 一、核心特点 直连源头渠道，不吃多层中间差价 不是去别家手动搬运加价，后端直接对接源头直充接口，系统每天会自动比对全球各低价付款区汇率，自动匹配当日最优区，成本和定价都比较透明。 原号直充，全程不索要账号密码 支持给自己原有账号升级，不做共享号，也不用把账号密码交给客服操作。下单拿到兑换码后直接",
+    "pubDate": "2026-12-20T13:50:59.000Z",
+    "source": "V2EX",
+    "category": "开发"
   },
   {
     "title": "You can easily set your Apple TV to automatically update",
@@ -48,14 +64,6 @@
     "category": "国际"
   },
   {
-    "title": "[分享创造] 接外包的前端朋友，客户提改版意见时你最烦的是哪一步？",
-    "link": "https://www.v2ex.com/t/1266103#reply2",
-    "description": "接外包或做独立产品的前端朋友，想请教一个问题： 客户提网页改版意见时，你最常收到的是截图红圈、微信语音，还是文档？来回确认「到底改哪个元素」一般要花多久？ 我正在验证一个小工具的方向：客户在真实网页上点选元素写一句意见，自动生成带 CSS selector 和截图的修复工单，直接喂给 Codex / Claude Code。国外已经有 Annoty、PinDrop 这类 $8-15/月的，我想搞清楚中文场景（微信里打开、中文界面、人民币付款）是不是真有需求。 想找 8-10 位朋友聊 15 分钟，只问真实经历，不推销、不卖东西。愿意聊的评论或私信我，打字聊也行。访谈结论会整理公开分享。",
-    "pubDate": "2026-12-20T13:42:19.000Z",
-    "source": "V2EX",
-    "category": "开发"
-  },
-  {
     "title": "Freshly-Ousted Netanyahu Vows to Fight On as Right-Wing Protest Rocks Tel Aviv",
     "link": "https://www.bloomberg.com/news/videos/2026-12-20/netanyahu-vows-to-fight-on-as-protest-rocks-tel-aviv-video",
     "description": "Thousands of right-wing protesters, including freshly-ousted members of Benjamin Netanyahu’s former government, faced off with riot police and shut down a Tel Aviv highway after he promised a “relentless struggle” to bring down his more centrist successor, Prime Minister Gadi Eisenkot. Bloomberg New",
@@ -70,14 +78,6 @@
     "pubDate": "2026-12-20T13:38:21.000Z",
     "source": "IT之家",
     "category": "科技"
-  },
-  {
-    "title": "Strive CEO再次发图暗示或于下周披露BTC增持数据",
-    "link": "https://www.odaily.news/zh-CN/newsflash/549138",
-    "description": "Odaily星球日报讯 Strive 首席执行官 Matt Cole 在 X 平台发布该公司的比特币持仓数据图，可能暗示或于下周披露 BTC 增持数据，此举或为效仿 Strategy 创始人 Michael Saylor。",
-    "pubDate": "2026-12-20T13:35:49.000Z",
-    "source": "Odaily快讯",
-    "category": "财经"
   },
   {
     "title": "Hungarian and Slovak mines pose serious environmental risks in Sajó river basin",
@@ -256,14 +256,6 @@
     "category": "国际"
   },
   {
-    "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
-    "link": "https://www.qbitai.com/2026/12/518027.html",
-    "description": "",
-    "pubDate": "2026-12-20T09:23:58.000Z",
-    "source": "量子位",
-    "category": "AI"
-  },
-  {
     "title": "Canada-Brazil-Mexico partnership puts very different players on 1 team",
     "link": "https://www.cbc.ca/news/politics/carney-sheinbaum-lula-carney-analysis-9.7466437?cmp=rss",
     "description": "Canada, Mexico and Brazil, which agreed on a new partnership at the G20 in Florida last week, are not necessarily natural partners in an alliance designed to resist U.S. pressure. Brazil is much less vulnerable to the U.S. than the other two, and much more willing to openly challenge the Trump admin",
@@ -304,12 +296,12 @@
     "category": "科技"
   },
   {
-    "title": "2026年，中国车企在欧洲不再只拼销量",
-    "link": "https://www.ftchinese.com/story/5f0a6e32-73c6-415b-af60-1e160f27e675",
-    "description": "张冬方：相比凭借价格和性价比赢取市场，中国品牌向上突围高端市场的难度要大得多。",
-    "pubDate": "2026-12-19T16:00:00.000Z",
-    "source": "FT中文网",
-    "category": "财经"
+    "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+    "link": "https://www.qbitai.com/2026/12/518011.html",
+    "description": "想成为死前发财的游戏界梵高。",
+    "pubDate": "2026-12-19T15:59:08.000Z",
+    "source": "量子位",
+    "category": "AI"
   },
   {
     "title": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
@@ -424,28 +416,36 @@
     "category": "商业"
   },
   {
-    "title": "SLM 生成式高并发推理引擎：延迟约束下的有效吞吐优化",
-    "link": "https://tech.meituan.com/2026/10/15/Small-Language-Model-in-meituan.html",
-    "description": "本文为SLM（Small Language Model， 小参数量语言模型0.5~1B）在搜推场景的大规模落地提供了一套高性能、可复用的工程实践。",
-    "pubDate": "2026-12-20T13:53:19.185Z",
+    "title": "从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践",
+    "link": "https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html",
+    "description": "美团 AIDE 将跨多个系统的数据研发工作组织为面向 Agent 的流程，把平台工具、开发规范与业务知识用于需求澄清、方案设计、开发、测试和上线。知识库中的语义层按业务域组织术语、指标口径、实体关系和资产映射，为 Agent 理解业务、选择资产提供依据。数据开发人员的经验经过确认后沉淀，日常反馈与评测用于更新知识和召回策略。任务执行中，业务判断和关键变更保留人工确认，权限、安全与运行状态由平台校验。",
+    "pubDate": "2026-12-20T13:57:36.865Z",
     "source": "美团技术",
     "category": "开发"
   },
   {
-    "title": "从闭塞山村到打卡地 这条路把好风景变成好生意",
-    "link": "http://china.chinadaily.com.cn/a/202612/20/WS6b279398e4b0e14252fd2741.html",
-    "description": "沸水翻滚，云吞下锅。在广东省惠州市龙门县麻榨镇中心村，千年古榕树旁，返乡青年张世忠的小店又忙碌了起来。 摩旅骑手、自驾游客纷纷来到店里，先吃一碗现包现煮的云吞，临走还不忘捎上两袋红薯、腐竹和土猪肉等土特产。 “既能稳定增收，又能陪伴家人，还能帮家乡农产品找销路，现在的日子真的很舒服。”张世忠的底气，来自村外那条蜿蜒穿行于南昆山与罗浮山之间的218公里旅游公路。2025年6月公路通车后，自驾车队和骑行人群，沿着村道涌进了这座曾经安静的村庄。 一条路，究竟能给山村带来什么？沿着这条公路走一圈，答案就藏在一碗云吞、一间民宿、一个驿站和一户户村民的日子里。 驿站成链，过路客变成“过夜客” 218旅游公",
-    "pubDate": "2026-12-20T13:53:14.497Z",
+    "title": "让受灾群众温暖过冬——甘肃会宁地震安置点见闻",
+    "link": "http://china.chinadaily.com.cn/a/202612/20/WS6b2793a9e4b0e14252fd2745.html",
+    "description": "光明日报记者 王冰雅 尚杰 12月19日午后，甘肃省会宁县平头川镇柳树沟村安置点，15间板房整齐排开，屋顶升起袅袅炊烟。此时，户外气温接近零下10摄氏度，板房内却暖意融融。 眼下，抗震救灾过渡性安置正有序推进。受灾群众陆续从帐篷搬进板房，安心过冬、重建家园有了坚实依托。 柳树沟村党支部书记魏源守在安置点，脸上带着倦意。连日来，他一直紧盯板房建设进度。“安置点连夜建起来，15间板房每间可容纳4人。”说着，他指了指最靠前的一间值班室，“医护人员、民警、消防员都在，门上贴着手机号，群众有啥问题随时能解决。” 活动板房南北有窗，光线通透，四张床铺整整齐齐。村民郭继军刚和家人搬进来，正忙着归置东西。新被",
+    "pubDate": "2026-12-20T13:57:33.243Z",
     "source": "中国日报",
     "category": "新闻"
   },
   {
-    "title": "[程序员] 观察到最近非常流行各种语音转文字：音频转文字、视频字幕制作、语音输入法、实时字幕等，我放弃了",
-    "link": "https://www.v2ex.com/t/1266093#reply5",
-    "description": "我最近两个月也在做这些产品， 本来在做 剪映 那种传视频，自动生成字幕，然后可以导出、编辑、翻译 SRT 文件，直接导出视频， 还想做实时字幕，用户看任何视频网站都可以实时看到翻译， 大概已经消费了 200 元的 token，前后端功能全都跑通了， 就差设计图标、设计内购，考虑如何引导用户看广告， 但现在看到很多人都在做， 突然就觉得这好像就像是 AI 时代的记账三件套，人人都在做，没有任何壁垒， 有些免费，无广告的网站，还提供了浏览器都能跑效果还不错的 whisper 模型， 很多自动生成 SRT 字幕、语音转文字的网站和 App，都给很多次数的免费试用机会， 甚至卸载重装、无痕模式就能无限",
-    "pubDate": "2026-12-20T13:40:27.000Z",
+    "title": "[分享创造] 接外包的前端朋友，客户提改版意见时你最烦的是哪一步？",
+    "link": "https://www.v2ex.com/t/1266103#reply2",
+    "description": "接外包或做独立产品的前端朋友，想请教一个问题： 客户提网页改版意见时，你最常收到的是截图红圈、微信语音，还是文档？来回确认「到底改哪个元素」一般要花多久？ 我正在验证一个小工具的方向：客户在真实网页上点选元素写一句意见，自动生成带 CSS selector 和截图的修复工单，直接喂给 Codex / Claude Code。国外已经有 Annoty、PinDrop 这类 $8-15/月的，我想搞清楚中文场景（微信里打开、中文界面、人民币付款）是不是真有需求。 想找 8-10 位朋友聊 15 分钟，只问真实经历，不推销、不卖东西。愿意聊的评论或私信我，打字聊也行。访谈结论会整理公开分享。",
+    "pubDate": "2026-12-20T13:42:19.000Z",
     "source": "V2EX",
     "category": "开发"
+  },
+  {
+    "title": "Strive CEO再次发图暗示或于下周披露BTC增持数据",
+    "link": "https://www.odaily.news/zh-CN/newsflash/549138",
+    "description": "Odaily星球日报讯 Strive 首席执行官 Matt Cole 在 X 平台发布该公司的比特币持仓数据图，可能暗示或于下周披露 BTC 增持数据，此举或为效仿 Strategy 创始人 Michael Saylor。",
+    "pubDate": "2026-12-20T13:35:49.000Z",
+    "source": "Odaily快讯",
+    "category": "财经"
   },
   {
     "title": "蔚来李斌：芯片涨了好几倍，还得感谢人家愿意供货",
@@ -478,14 +478,6 @@
     "pubDate": "2026-12-20T13:30:00.000Z",
     "source": "Engadget",
     "category": "科技"
-  },
-  {
-    "title": "Peter Schiff：比特币历次熊市低点均高于前一周期，本轮若跌破1.55万美元将打破规律",
-    "link": "https://www.odaily.news/zh-CN/newsflash/549137",
-    "description": "Odaily星球日报讯 Peter Schiff 发文表示，比特币迄今每次熊市后都曾恢复上涨，但历次主要熊市底部始终高于上一周期低点：2011 年约 2 美元、2015 年约 152 美元、2018 年约 3128 美元、2022 年约 15500 美元。他认为，如果比特币跌破 2022 年熊市低点，将打破这一历史规律。",
-    "pubDate": "2026-12-20T13:19:29.000Z",
-    "source": "Odaily快讯",
-    "category": "财经"
   },
   {
     "title": "Trump admin moves to deport Somali refugees: Why has it raised alarm?",
@@ -600,14 +592,6 @@
     "category": "商业"
   },
   {
-    "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
-    "link": "https://www.qbitai.com/2026/12/518025.html",
-    "description": "",
-    "pubDate": "2026-12-20T09:19:59.000Z",
-    "source": "量子位",
-    "category": "AI"
-  },
-  {
     "title": "Forget the doomsday bunker. Your neighbours may be your greatest resource",
     "link": "https://www.cbc.ca/radio/whatonearth/climate-disasters-prepping-resilience-9.7468129?cmp=rss",
     "description": "Climate change is expected to supercharge storms, flooding, wildfires and extreme heat across the country, and communities and people have been preparing.",
@@ -696,12 +680,12 @@
     "category": "科技"
   },
   {
-    "title": "尊界刹车门，通报不是终点",
-    "link": "https://www.ftchinese.com/story/39126861-80cb-4b7a-8d2b-3894d4342670",
-    "description": "刘远举：虽然本次通报明确责任主体是江淮的设计环节，但公众很难把“华为高管表态”和“鸿蒙智行产品风波”完全切割。这也是华为及其合作方将长期面对的一个难题。",
-    "pubDate": "2026-12-19T16:00:00.000Z",
-    "source": "FT中文网",
-    "category": "财经"
+    "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+    "link": "https://www.qbitai.com/2026/12/518009.html",
+    "description": "没拍到的东西，也能被AI猜出来了！",
+    "pubDate": "2026-12-19T15:56:44.000Z",
+    "source": "量子位",
+    "category": "AI"
   },
   {
     "title": "装了啥：少数派编辑部的年度应用",
@@ -832,26 +816,26 @@
     "category": "商业"
   },
   {
-    "title": "让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践",
-    "link": "https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html",
-    "description": "本文分享在服务零售搜索运营 Agent 中引入本体（Ontology）的探索与实践：通过实体、关系与指标口径建模，让 Agent 理解业务数据，能够自主完成取数、异动诊断、归因分析等任务；同时搭建面向长程任务的分层评测体系，以评测驱动本体持续优化。",
-    "pubDate": "2026-12-20T13:53:19.184Z",
+    "title": "从模仿到自我纠错：Keeta客服模型的RSI实践",
+    "link": "https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html",
+    "description": "一个客服模型，能不能越用越聪明？递归自我改进（RSI）的难点不在“学”，而在“判”：错没错、错在谁、按哪一版规则算错。我们团队的闭环是：上线服务 → 巡检找错 → 归因定责 → 构造修复 → 在线自蒸馏（OPSD）→ 评估上线，周而复始。",
+    "pubDate": "2026-12-20T13:57:36.865Z",
     "source": "美团技术",
     "category": "开发"
   },
   {
-    "title": "《尺牍情深——习近平书信里的故事》明起开播",
-    "link": "http://china.chinadaily.com.cn/a/202612/20/WS6b27ab13e4b0e14252fd274d.html",
-    "description": "鸿雁传书 见字如面 纸短情长 点击图片 观看视频 由中央广播电视总台制作的 特别节目《尺牍情深——习近平书信里的故事》 将于12月21日起在总台央视综合频道晚八点档首播。央视新闻、央视频、央视网同步播出。 “我记得你这个安徽太和的种粮能手。” “祝你全家‘福安’、一生‘长乐’！” “祝你们健康长寿、生活幸福！” “请转达我对你们家人的问候， 祝你们学业有成、实现梦想！” ······ 这些深情的话语， 都出自于习近平总书记的亲切回信。 这些暖心的问候， 都彰显了习近平总书记的人民情怀。 一封封书信，跨越山海，直抵人心。 一段段文字，情真意切，语重心长。 特别节目《尺牍情深——习近平书信里的故事",
-    "pubDate": "2026-12-20T13:53:14.496Z",
+    "title": "家长注意！冬季儿童哮喘高发 这些防治重点要上心",
+    "link": "http://china.chinadaily.com.cn/a/202612/20/WS6b2793a8e4b0e14252fd2743.html",
+    "description": "冷空气一刺激就咳，夜里喘得睡不踏实，反复发作总让人揪心。冬季儿童哮喘高发，这份防治要点，建议家长们收藏好。 除了典型发作时喘不上气，哮喘还有很多“面孔”，家长要留心观察。 1 发作先兆及早期表现 咳嗽持续超过4周，以晨起、夜间为主，常为刺激性干咳，少痰。运动、大笑、遇冷空气或刺激性气味后加重。 接触过敏原、冷空气等诱因后，孩子常先出现鼻痒、鼻塞、打喷嚏、流清涕、眼痒等过敏表现，婴幼儿可表现为揉眼、搓鼻，继而咽痒、干咳。这些症状可持续数小时甚至数天。 2 典型发作时期表现 突然发作的喘息是儿童哮喘的主要特征，轻重程度差异较大。患儿可出现高调喘鸣声，不用听诊器或相隔一定距离即可听到“拉风箱”样“咝",
+    "pubDate": "2026-12-20T13:57:33.243Z",
     "source": "中国日报",
     "category": "新闻"
   },
   {
-    "title": "[分享创造] 做了个纯网页文字武侠聊天室「天涯客栈」：Go+React，刚上线半即时肉鸽 MUD 副本，老板键一键切 CLI 并冻结战斗",
-    "link": "https://www.v2ex.com/t/1266085#reply2",
-    "description": "先放地址： https://tianyainn.com （纯网页打开即可围观大堂，无需下载客户端，无广告，无数值付费） 一直很喜欢早年网页江湖聊天室那种「挂着泡点、公屏吹水、互相点穴切磋」的低压力陪伴感，也挺喜欢 FishPi 这种偏极客的社区氛围，于是业余用 Go + React 自己磨了一个现代版文字江湖小站—— 天涯客栈（TianyaInn） 。 最近一口气迭代了一波大版本，把最重头的半即时文字肉鸽 MUD、打造工坊、根骨心法和活动系统都接通了，发来 V 站分享一下，顺便请各位老哥拍砖捉 Bug。 核心玩法 & 最近更新 摸鱼特化：一键 CLI 老板键（ Ctrl + ` 或双击 Esc",
-    "pubDate": "2026-12-20T13:36:41.000Z",
+    "title": "[程序员] 观察到最近非常流行各种语音转文字：音频转文字、视频字幕制作、语音输入法、实时字幕等，我放弃了",
+    "link": "https://www.v2ex.com/t/1266093#reply5",
+    "description": "我最近两个月也在做这些产品， 本来在做 剪映 那种传视频，自动生成字幕，然后可以导出、编辑、翻译 SRT 文件，直接导出视频， 还想做实时字幕，用户看任何视频网站都可以实时看到翻译， 大概已经消费了 200 元的 token，前后端功能全都跑通了， 就差设计图标、设计内购，考虑如何引导用户看广告， 但现在看到很多人都在做， 突然就觉得这好像就像是 AI 时代的记账三件套，人人都在做，没有任何壁垒， 有些免费，无广告的网站，还提供了浏览器都能跑效果还不错的 whisper 模型， 很多自动生成 SRT 字幕、语音转文字的网站和 App，都给很多次数的免费试用机会， 甚至卸载重装、无痕模式就能无限",
+    "pubDate": "2026-12-20T13:40:27.000Z",
     "source": "V2EX",
     "category": "开发"
   },
@@ -864,6 +848,14 @@
     "category": "国际"
   },
   {
+    "title": "From Pimco to BlackRock, the Top Emerging-Market Trades for 2027",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-20/from-pimco-to-blackrock-the-top-emerging-market-trades-for-2027",
+    "description": "All across emerging markets, bonds and currencies were rallying as the Federal Reserve’s interest-rate cuts and the dollar’s slide sent investors hunting for bigger payouts around the globe. By the time 2025 drew to a close, such an optimistic consensus had taken hold that, as Bank of America Corp. ",
+    "pubDate": "2026-12-20T13:30:00.000Z",
+    "source": "Bloomberg",
+    "category": "财经"
+  },
+  {
     "title": "消息称 LG 电子正为 Meta 开发 Instagram 视频编码转码 ASIC 芯片",
     "link": "https://www.ithome.com/1/044/828.htm",
     "description": "IT之家 12 月 20 日消息，《韩国经济日报》当地时间今日报道称， LG 电子正为 Meta 开发一款用于社交媒体 Instagram 视频编码和转码的 ASIC 芯片 。 该芯片由 LG 电子的 SoC 中心负责设计。这一团队也负责企业内部家电和电视半导体和芯片组设计，在低功耗和视频处理上积累了丰富经验。 Meta 委托的这款芯片预计 2027 年下半年完成开发 。 像 Instagram 这样的社交媒体平台拥有大量视频媒体资源，需要实时进行编码和转码处理。对于此类高度特化的工作负载，通用 CPU、GPU 虽也能处理， 但在功耗和成本上的表现显然不如定制 ASIC 方案 。 报道指出，M",
@@ -872,28 +864,20 @@
     "category": "科技"
   },
   {
+    "title": "Peter Schiff：比特币历次熊市低点均高于前一周期，本轮若跌破1.55万美元将打破规律",
+    "link": "https://www.odaily.news/zh-CN/newsflash/549137",
+    "description": "Odaily星球日报讯 Peter Schiff 发文表示，比特币迄今每次熊市后都曾恢复上涨，但历次主要熊市底部始终高于上一周期低点：2011 年约 2 美元、2015 年约 152 美元、2018 年约 3128 美元、2022 年约 15500 美元。他认为，如果比特币跌破 2022 年熊市低点，将打破这一历史规律。",
+    "pubDate": "2026-12-20T13:19:29.000Z",
+    "source": "Odaily快讯",
+    "category": "财经"
+  },
+  {
     "title": "Why are long-lasting electronics rarely sold these days?",
     "link": "https://www.engadget.com/2345025/why-long-lasting-electronics-rarely-sold/",
     "description": "Planned obsolescence is often the first reason given for short-lived electronics, but there's more to this issue.",
     "pubDate": "2026-12-20T13:15:00.000Z",
     "source": "Engadget",
     "category": "科技"
-  },
-  {
-    "title": "天桥资本创始人：OpenAI数学论文与P-521后门均不构成比特币安全威胁",
-    "link": "https://www.odaily.news/zh-CN/newsflash/549136",
-    "description": "Odaily星球日报讯 天桥资本创始人 Anthony Scaramucci 发文回应近期 X 平台流传的两则比特币密码学风险传闻，称相关说法存在误读。针对 OpenAI 发布的 896 页数学论文，他表示，该研究涉及 Birch 和 Swinnerton-Dyer（BSD）猜想，主要研究椭圆曲线上的有理点问题，与保护比特币私钥的有限域离散对数问题完全不同，因此不构成比特币安全威胁。 此外，对于所谓“NSA 在 P-521 中植入后门”的说法，Anthony Scaramucci 称其为假消息，并指出比特币目前仍使用 secp256k1 曲线，P-521 仅作为早期后量子密码学草案中的可选过渡",
-    "pubDate": "2026-12-20T13:11:52.000Z",
-    "source": "Odaily快讯",
-    "category": "财经"
-  },
-  {
-    "title": "Miami’s Luxury Condo Boom Squeezes the Middle Class",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-20/miami-s-luxury-condo-boom-squeezes-the-middle-class-video",
-    "description": "Related Group Founder and Executive Chairman Jorge Pérez joins Bloomberg This Weekend to discuss Miami’s resilient luxury condo market and how rising construction costs, higher interest rates and declining affordability are squeezing middle-income households. Speaking with host Christina Ruffini, Pé",
-    "pubDate": "2026-12-20T13:10:00.000Z",
-    "source": "Bloomberg",
-    "category": "财经"
   },
   {
     "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
@@ -1016,14 +1000,6 @@
     "category": "国际"
   },
   {
-    "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
-    "link": "https://www.qbitai.com/2026/12/518022.html",
-    "description": "",
-    "pubDate": "2026-12-20T07:11:46.000Z",
-    "source": "量子位",
-    "category": "AI"
-  },
-  {
     "title": "Coastguard scraps fixed-wing aerial search and rescue service",
     "link": "https://www.rnz.co.nz/news/emergency/3282548/coastguard-scraps-fixed-wing-aerial-search-and-rescue-service",
     "description": "Coastguard made the final decision last month to axe the air patrol units in Auckland and Northland, which have been grounded since September.",
@@ -1112,6 +1088,14 @@
     "category": "科技"
   },
   {
+    "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+    "link": "https://www.qbitai.com/2026/12/517999.html",
+    "description": "",
+    "pubDate": "2026-12-19T07:39:59.000Z",
+    "source": "量子位",
+    "category": "AI"
+  },
+  {
     "title": "Manus 2.0登顶，GPT-6.3 Astra表现跃升，Einsia AI揭示Agent视频剪辑与创作瓶颈",
     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651081636&amp;idx=1&amp;sn=d6a365108a60ae9c5afb2474b144314f",
     "description": "成为专业剪辑师，Agent 还缺什么？",
@@ -1184,14 +1168,6 @@
     "category": "AI"
   },
   {
-    "title": "亮晴控股易主，董事会迎新面孔",
-    "link": "https://www.ftchinese.com/story/6217b1fd-59c6-4a20-a107-f205e042e8d6",
-    "description": "连锁医美诊所亮晴控股将控制权转让给昇展国际，创始人兼首席执行官留任，其丈夫则卸任董事会主席。",
-    "pubDate": "2026-12-17T16:00:00.000Z",
-    "source": "FT中文网",
-    "category": "财经"
-  },
-  {
     "title": "The world this year 2026",
     "link": "https://www.economist.com/the-world-this-week/2026/12/17/the-world-this-year-2026",
     "description": "",
@@ -1240,26 +1216,26 @@
     "category": "商业"
   },
   {
-    "title": "从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践",
-    "link": "https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html",
-    "description": "美团 AIDE 将跨多个系统的数据研发工作组织为面向 Agent 的流程，把平台工具、开发规范与业务知识用于需求澄清、方案设计、开发、测试和上线。知识库中的语义层按业务域组织术语、指标口径、实体关系和资产映射，为 Agent 理解业务、选择资产提供依据。数据开发人员的经验经过确认后沉淀，日常反馈与评测用于更新知识和召回策略。任务执行中，业务判断和关键变更保留人工确认，权限、安全与运行状态由平台校验。",
-    "pubDate": "2026-12-20T13:53:19.184Z",
+    "title": "EMNLP 2026 | 美团技术团队学术论文精选",
+    "link": "https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html",
+    "description": "2026 年，美团技术团队共计 20 余篇论文被 EMNLP 2026 收录，我们从中精选了 12 篇主会论文（Long Paper）分享给大家。",
+    "pubDate": "2026-12-20T13:57:36.865Z",
     "source": "美团技术",
     "category": "开发"
   },
   {
-    "title": "芯片是在中国台湾生产的，就是在中国生产的",
-    "link": "http://china.chinadaily.com.cn/a/202612/20/WS6b2793abe4b0e14252fd2747.html",
-    "description": "当地时间18日，美国总统特朗普在被问及美国先进半导体出口管制问题时，多次强调芯片是在中国生产的。 特朗普表示，美国几乎不生产芯片，准确地说，芯片是在中国台湾生产的。 特朗普说：“我们在讨论不把芯片卖给那个生产芯片的地方，这种情况相当荒唐。” 点击图片 观看视频 特朗普公开表态后，在岛内引起高度关注。多家台湾主流媒体以“特朗普将台湾制造称为中国制造”为题进行报道。 台湾资深媒体人谢寒冰在岛内政论节目上表示，特朗普受访时一直不断强调“芯片是在中国制造”，他在内心认为“台湾就是中国一部分”。台湾时事评论员杨永明认为，特朗普并非口误，他已经接受了中国大陆对于台湾问题的立场。 来源/经济日报微信综合央视",
-    "pubDate": "2026-12-20T13:53:14.496Z",
+    "title": "从闭塞山村到打卡地 这条路把好风景变成好生意",
+    "link": "http://china.chinadaily.com.cn/a/202612/20/WS6b279398e4b0e14252fd2741.html",
+    "description": "沸水翻滚，云吞下锅。在广东省惠州市龙门县麻榨镇中心村，千年古榕树旁，返乡青年张世忠的小店又忙碌了起来。 摩旅骑手、自驾游客纷纷来到店里，先吃一碗现包现煮的云吞，临走还不忘捎上两袋红薯、腐竹和土猪肉等土特产。 “既能稳定增收，又能陪伴家人，还能帮家乡农产品找销路，现在的日子真的很舒服。”张世忠的底气，来自村外那条蜿蜒穿行于南昆山与罗浮山之间的218公里旅游公路。2025年6月公路通车后，自驾车队和骑行人群，沿着村道涌进了这座曾经安静的村庄。 一条路，究竟能给山村带来什么？沿着这条公路走一圈，答案就藏在一碗云吞、一间民宿、一个驿站和一户户村民的日子里。 驿站成链，过路客变成“过夜客” 218旅游公",
+    "pubDate": "2026-12-20T13:57:33.243Z",
     "source": "中国日报",
     "category": "新闻"
   },
   {
-    "title": "[Apple] mac 防休眠工具，离开电脑，ai 不停",
-    "link": "https://www.v2ex.com/t/1266053#reply11",
-    "description": "keep-awake-for-ai, mac 防休眠工具，离开电脑，ai 在线 官网： https://fft-fft.github.io/keep-awake-for-ai github 项目： https://github.com/fft-fft/keep-awake-for-ai",
-    "pubDate": "2026-12-20T13:35:48.000Z",
+    "title": "[分享创造] 做了个纯网页文字武侠聊天室「天涯客栈」：Go+React，刚上线半即时肉鸽 MUD 副本，老板键一键切 CLI 并冻结战斗",
+    "link": "https://www.v2ex.com/t/1266085#reply2",
+    "description": "先放地址： https://tianyainn.com （纯网页打开即可围观大堂，无需下载客户端，无广告，无数值付费） 一直很喜欢早年网页江湖聊天室那种「挂着泡点、公屏吹水、互相点穴切磋」的低压力陪伴感，也挺喜欢 FishPi 这种偏极客的社区氛围，于是业余用 Go + React 自己磨了一个现代版文字江湖小站—— 天涯客栈（TianyaInn） 。 最近一口气迭代了一波大版本，把最重头的半即时文字肉鸽 MUD、打造工坊、根骨心法和活动系统都接通了，发来 V 站分享一下，顺便请各位老哥拍砖捉 Bug。 核心玩法 & 最近更新 摸鱼特化：一键 CLI 老板键（ Ctrl + ` 或双击 Esc",
+    "pubDate": "2026-12-20T13:36:41.000Z",
     "source": "V2EX",
     "category": "开发"
   },
@@ -1288,10 +1264,18 @@
     "category": "科技"
   },
   {
-    "title": "How China’s Milk Tea Wars Sparked an Export Boom",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-20/how-china-s-milk-tea-wars-sparked-an-export-boom",
-    "description": "Chinese milk tea brands are expanding rapidly in the US as the market becomes saturated at home. HeyTea has opened more than 50 US locations since entering the market in late 2023 while its footprint at home has slowed. The shift reflects a broader problem across the Chinese consumer economy where i",
-    "pubDate": "2026-12-20T13:03:43.000Z",
+    "title": "天桥资本创始人：OpenAI数学论文与P-521后门均不构成比特币安全威胁",
+    "link": "https://www.odaily.news/zh-CN/newsflash/549136",
+    "description": "Odaily星球日报讯 天桥资本创始人 Anthony Scaramucci 发文回应近期 X 平台流传的两则比特币密码学风险传闻，称相关说法存在误读。针对 OpenAI 发布的 896 页数学论文，他表示，该研究涉及 Birch 和 Swinnerton-Dyer（BSD）猜想，主要研究椭圆曲线上的有理点问题，与保护比特币私钥的有限域离散对数问题完全不同，因此不构成比特币安全威胁。 此外，对于所谓“NSA 在 P-521 中植入后门”的说法，Anthony Scaramucci 称其为假消息，并指出比特币目前仍使用 secp256k1 曲线，P-521 仅作为早期后量子密码学草案中的可选过渡",
+    "pubDate": "2026-12-20T13:11:52.000Z",
+    "source": "Odaily快讯",
+    "category": "财经"
+  },
+  {
+    "title": "Miami’s Luxury Condo Boom Squeezes the Middle Class",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-20/miami-s-luxury-condo-boom-squeezes-the-middle-class-video",
+    "description": "Related Group Founder and Executive Chairman Jorge Pérez joins Bloomberg This Weekend to discuss Miami’s resilient luxury condo market and how rising construction costs, higher interest rates and declining affordability are squeezing middle-income households. Speaking with host Christina Ruffini, Pé",
+    "pubDate": "2026-12-20T13:10:00.000Z",
     "source": "Bloomberg",
     "category": "财经"
   },
@@ -1309,14 +1293,6 @@
     "description": "Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this year.",
     "pubDate": "2026-12-20T13:00:01.000Z",
     "source": "CNBC",
-    "category": "财经"
-  },
-  {
-    "title": "Michael Saylor再次发布比特币Tracker信息，或暗示Strategy增持BTC",
-    "link": "https://www.odaily.news/zh-CN/newsflash/549134",
-    "description": "Odaily星球日报讯 Michael Saylor 在 X 平台发文表示：“圣诞节，来个橙色圆点。”这是其再次发布比特币 Tracker 相关信息。根据此前规律，橙色圆点代表 Strategy 的比特币买入记录，此举或暗示公司将增持 BTC。Strategy 通常在相关消息发布后的第二天披露比特币持仓变动信息。",
-    "pubDate": "2026-12-20T12:57:21.000Z",
-    "source": "Odaily快讯",
     "category": "财经"
   },
   {
@@ -1424,14 +1400,6 @@
     "category": "国际"
   },
   {
-    "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
-    "link": "https://www.qbitai.com/2026/12/518015.html",
-    "description": "优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。",
-    "pubDate": "2026-12-20T07:04:25.000Z",
-    "source": "量子位",
-    "category": "AI"
-  },
-  {
     "title": "No snow chain fines handed out in Queenstown Lakes, despite new rules",
     "link": "https://www.rnz.co.nz/news/crime-and-justice/3282541/no-snow-chain-fines-handed-out-in-queenstown-lakes-despite-new-rules",
     "description": "The council said enforcement might be on the cards when a \"chains required\" sign was displayed.",
@@ -1502,6 +1470,14 @@
     "pubDate": "2026-12-19T04:05:00.000Z",
     "source": "Politico EU",
     "category": "国际"
+  },
+  {
+    "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
+    "link": "https://www.qbitai.com/2026/12/517993.html",
+    "description": "从预测结构到设计功能，生命科学迎来关键跃迁",
+    "pubDate": "2026-12-19T00:48:24.000Z",
+    "source": "量子位",
+    "category": "AI"
   },
   {
     "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
@@ -1584,14 +1560,6 @@
     "category": "AI"
   },
   {
-    "title": "首届卡塔尔四年展重新打捞季风与水域的记忆",
-    "link": "https://www.ftchinese.com/story/1f1f1982-f67d-4e49-8e2e-e41f2c2e0bdc",
-    "description": "从霍尔木兹海峡因战火而骤然降临的寂静，到跨越印度洋的季风航线，首届卡塔尔四年展有意识地跳出了欧美中心主义的策展框架，多哈的野心显然不止于收藏欧美艺术大师们的纪念碑。",
-    "pubDate": "2026-12-17T16:00:00.000Z",
-    "source": "FT中文网",
-    "category": "财经"
-  },
-  {
     "title": "What artists taught us about creative tools in 2026",
     "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
     "description": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
@@ -1640,20 +1608,28 @@
     "category": "商业"
   },
   {
-    "title": "从模仿到自我纠错：Keeta客服模型的RSI实践",
-    "link": "https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html",
-    "description": "一个客服模型，能不能越用越聪明？递归自我改进（RSI）的难点不在“学”，而在“判”：错没错、错在谁、按哪一版规则算错。我们团队的闭环是：上线服务 → 巡检找错 → 归因定责 → 构造修复 → 在线自蒸馏（OPSD）→ 评估上线，周而复始。",
-    "pubDate": "2026-12-20T13:53:19.184Z",
+    "title": "《Agent评测白皮书》系列02：商家 AI 助手的评测与优化闭环实践",
+    "link": "https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html",
+    "description": "本文以商家 AI 助手的巡检任务为贯穿案例，介绍如何构建业务 Benchmark，通过评测器校准和错误分析，同时推动评测体系完善与 Agent 能力提升，并借助图灵支撑持续回归与模型选型，为上述方法在具体业务中的落地提供参考。",
+    "pubDate": "2026-12-20T13:57:36.865Z",
     "source": "美团技术",
     "category": "开发"
   },
   {
-    "title": "让受灾群众温暖过冬——甘肃会宁地震安置点见闻",
-    "link": "http://china.chinadaily.com.cn/a/202612/20/WS6b2793a9e4b0e14252fd2745.html",
-    "description": "光明日报记者 王冰雅 尚杰 12月19日午后，甘肃省会宁县平头川镇柳树沟村安置点，15间板房整齐排开，屋顶升起袅袅炊烟。此时，户外气温接近零下10摄氏度，板房内却暖意融融。 眼下，抗震救灾过渡性安置正有序推进。受灾群众陆续从帐篷搬进板房，安心过冬、重建家园有了坚实依托。 柳树沟村党支部书记魏源守在安置点，脸上带着倦意。连日来，他一直紧盯板房建设进度。“安置点连夜建起来，15间板房每间可容纳4人。”说着，他指了指最靠前的一间值班室，“医护人员、民警、消防员都在，门上贴着手机号，群众有啥问题随时能解决。” 活动板房南北有窗，光线通透，四张床铺整整齐齐。村民郭继军刚和家人搬进来，正忙着归置东西。新被",
-    "pubDate": "2026-12-20T13:53:14.496Z",
+    "title": "《尺牍情深——习近平书信里的故事》明起开播",
+    "link": "http://china.chinadaily.com.cn/a/202612/20/WS6b27ab13e4b0e14252fd274d.html",
+    "description": "鸿雁传书 见字如面 纸短情长 点击图片 观看视频 由中央广播电视总台制作的 特别节目《尺牍情深——习近平书信里的故事》 将于12月21日起在总台央视综合频道晚八点档首播。央视新闻、央视频、央视网同步播出。 “我记得你这个安徽太和的种粮能手。” “祝你全家‘福安’、一生‘长乐’！” “祝你们健康长寿、生活幸福！” “请转达我对你们家人的问候， 祝你们学业有成、实现梦想！” ······ 这些深情的话语， 都出自于习近平总书记的亲切回信。 这些暖心的问候， 都彰显了习近平总书记的人民情怀。 一封封书信，跨越山海，直抵人心。 一段段文字，情真意切，语重心长。 特别节目《尺牍情深——习近平书信里的故事",
+    "pubDate": "2026-12-20T13:57:33.242Z",
     "source": "中国日报",
     "category": "新闻"
+  },
+  {
+    "title": "[Apple] mac 防休眠工具，离开电脑，ai 不停",
+    "link": "https://www.v2ex.com/t/1266053#reply11",
+    "description": "keep-awake-for-ai, mac 防休眠工具，离开电脑，ai 在线 官网： https://fft-fft.github.io/keep-awake-for-ai github 项目： https://github.com/fft-fft/keep-awake-for-ai",
+    "pubDate": "2026-12-20T13:35:48.000Z",
+    "source": "V2EX",
+    "category": "开发"
   },
   {
     "title": "US Senate confirms more than 100 Trump's executive branch nominees",
@@ -1664,20 +1640,20 @@
     "category": "国际"
   },
   {
-    "title": "[分享创造] 做了一个可以在浏览器里摇卦的 Chrome 插件，三枚铜钱，六次投掷，AI 解卦",
-    "link": "https://www.v2ex.com/t/1266101#reply0",
-    "description": "最近做了一个有点玄学的 Side Project，叫「观爻 · Three Coins」。 起因是之前给自己的一个网站做了六爻起卦的功能，后来觉得，既然都做了，为什么不做成一个浏览器插件呢？ 于是就有了这个小工具，刚刚通过了 Chrome 商店审核。 目前支持： 模拟三枚铜钱起卦，支持 3D 和经典两种动画 六次投掷，自动生成本卦、动爻和之卦 AI 解卦，支持结合卦象继续追问 六十四卦查询、卦辞及白话解读 中英文界面，日夜两种庙观背景 浏览器侧边栏使用，不用离开当前网页 还专门做了英文版，想看看外国朋友对中国传统文化有没有兴趣哈哈。 目前免费，无需注册，AI 解读有每日额度限制。 个人觉得，很",
-    "pubDate": "2026-12-20T13:28:41.000Z",
-    "source": "V2EX",
-    "category": "开发"
-  },
-  {
     "title": "《生化奇兵》重制版游戏愿望单突破 100 万，2028 年初发售",
     "link": "https://www.ithome.com/1/044/826.htm",
     "description": "IT之家 12 月 20 日消息，发行商 2K Games 前天宣布，《生化奇兵》重制版自 TGA 2026 亮相以来， 愿望单数量已突破 100 万 。 IT之家了解到，《生化奇兵》重制版由 Certain Affinity 工作室开发， 预计将于 2028 年初登陆 XBOX Series X|S、PS5 和 PC 平台 。 同时《生化奇兵：Memento Mori》也在本次 TGA 亮相，官方称其是“《生化奇兵》宇宙中下一个具有决定性意义的篇章”。 此外， 2K 近期还将《生化奇兵：典藏版》Steam 捆绑包升级为《生化奇兵：传承合集》 ，已拥有原版的玩家可以免费升级。",
     "pubDate": "2026-12-20T13:23:50.000Z",
     "source": "IT之家",
     "category": "科技"
+  },
+  {
+    "title": "How China’s Milk Tea Wars Sparked an Export Boom",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-20/how-china-s-milk-tea-wars-sparked-an-export-boom",
+    "description": "Chinese milk tea brands are expanding rapidly in the US as the market becomes saturated at home. HeyTea has opened more than 50 US locations since entering the market in late 2023 while its footprint at home has slowed. The shift reflects a broader problem across the Chinese consumer economy where i",
+    "pubDate": "2026-12-20T13:03:43.000Z",
+    "source": "Bloomberg",
+    "category": "财经"
   },
   {
     "title": "Beware AI toys this holiday season: They could make raising successful kids harder, childhood develo",
@@ -1688,11 +1664,11 @@
     "category": "财经"
   },
   {
-    "title": "Trump Enters 2027 as a Lame Duck With His GOP Pushing Back",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-20/trump-enters-2027-as-lame-duck-with-his-gop-pushing-back-video",
-    "description": "Donald Trump is heading into next year with his political standing weakened at home and abroad, confronting for the first time as president a Congress fully controlled by Democrats and foreign leaders increasingly willing to buck him. Bloomberg White House Correspondent Jeff Mason joins Bloomberg Th",
-    "pubDate": "2026-12-20T12:54:51.000Z",
-    "source": "Bloomberg",
+    "title": "Michael Saylor再次发布比特币Tracker信息，或暗示Strategy增持BTC",
+    "link": "https://www.odaily.news/zh-CN/newsflash/549134",
+    "description": "Odaily星球日报讯 Michael Saylor 在 X 平台发文表示：“圣诞节，来个橙色圆点。”这是其再次发布比特币 Tracker 相关信息。根据此前规律，橙色圆点代表 Strategy 的比特币买入记录，此举或暗示公司将增持 BTC。Strategy 通常在相关消息发布后的第二天披露比特币持仓变动信息。",
+    "pubDate": "2026-12-20T12:57:21.000Z",
+    "source": "Odaily快讯",
     "category": "财经"
   },
   {
@@ -1702,14 +1678,6 @@
     "pubDate": "2026-12-20T12:46:41.000Z",
     "source": "Al Jazeera",
     "category": "国际"
-  },
-  {
-    "title": "孙宇晨：已在加州州法院重新起诉WLFI，将主动撤回联邦法院诉讼",
-    "link": "https://www.odaily.news/zh-CN/newsflash/549131",
-    "description": "Odaily星球日报讯 孙宇晨发文表示，其针对 World Liberty Financial（WLFI）的诉讼仍在继续，目前已于 12 月 9 日在旧金山加州高等法院重新提起诉讼，案号为 CGC-26-643519，并将主动撤回此前在联邦法院提起的诉讼。孙宇晨称，联邦法院 Donato 法官已认定，WLFI 及其律师未披露公司外国公民身份的行为属于鲁莽行为，并要求其承担孙宇晨为反对强制仲裁动议而产生的部分费用。 孙宇晨表示，自己于 2024 年 11 月依据代币购买协议投资 3000 万美元购买 WLFI 代币，后将投资额增加至 4500 万美元，并于今年 4 月起诉 WLFI，指控其通过欺",
-    "pubDate": "2026-12-20T12:21:44.000Z",
-    "source": "Odaily快讯",
-    "category": "财经"
   },
   {
     "title": "Local AI based on Alibaba's Qwen simulates 2026 Christmas Lottery draw",
@@ -1790,14 +1758,6 @@
     "pubDate": "2026-12-20T07:13:00.000Z",
     "source": "DW English",
     "category": "国际"
-  },
-  {
-    "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
-    "link": "https://www.qbitai.com/2026/12/518018.html",
-    "description": "",
-    "pubDate": "2026-12-20T07:02:36.000Z",
-    "source": "量子位",
-    "category": "AI"
   },
   {
     "title": "告别按token算账，AI生意转向按结果成交",
@@ -1896,6 +1856,14 @@
     "category": "国际"
   },
   {
+    "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+    "link": "https://www.qbitai.com/2026/12/517995.html",
+    "description": "未来数学论文的价值更多体现在叙事上",
+    "pubDate": "2026-12-19T00:44:48.000Z",
+    "source": "量子位",
+    "category": "AI"
+  },
+  {
     "title": "PBS station learned “important lessons” after losing access to 50TB of data",
     "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
     "description": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
@@ -1968,14 +1936,6 @@
     "category": "AI"
   },
   {
-    "title": "收入骤降，亿航智能寻求多元化突围",
-    "link": "https://www.ftchinese.com/story/bb64b3d9-c8c7-4400-993c-10cc3cbc1aa8",
-    "description": "中国低空经济发展急刹车，亿航智能第三季度仅交付三架旗舰电动垂直起降飞行器（eVTOL）。",
-    "pubDate": "2026-12-17T16:00:00.000Z",
-    "source": "FT中文网",
-    "category": "财经"
-  },
-  {
     "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
     "link": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
     "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve",
@@ -2040,18 +2000,18 @@
     "category": "商业"
   },
   {
-    "title": "EMNLP 2026 | 美团技术团队学术论文精选",
-    "link": "https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html",
-    "description": "2026 年，美团技术团队共计 20 余篇论文被 EMNLP 2026 收录，我们从中精选了 12 篇主会论文（Long Paper）分享给大家。",
-    "pubDate": "2026-12-20T13:53:19.184Z",
+    "title": "美团 LongCat-2.5 正式开源：从看见，到抵达",
+    "link": "https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html",
+    "description": "美团正式开源 LongCat-2.5，采用MIT协议，支持商用推理部署与二次训练，无需额外授权。",
+    "pubDate": "2026-12-20T13:57:36.865Z",
     "source": "美团技术",
     "category": "开发"
   },
   {
-    "title": "[分享创造] 为了一个人去岩馆拍 15 米高墙不求人，我给大疆/影石/智云云台写了个免费攀岩跟拍 App「岩片」",
-    "link": "https://www.v2ex.com/t/1266100#reply0",
-    "description": "平时喜欢一个人去岩馆爬难度和自保（12–18 米高墙），录视频复盘一直挺头疼： 固定三脚架用广角放远了，爬到顶部人糊成蚂蚁看不清脚点；拉近了爬两步就出画。 买了大疆 OM / 影石 Flow 云台，但原厂 App 主要是按「正脸 + 水平走动」调的，攀岩全程背身、地面高峰期人来人往、脱落摆荡都会导致跟丢乱甩。 爬一条难度线动辄 6–13 分钟，挂线喘气打粉占一半，导进剪映一刀一刀剪实在劝退。 爬到难点来个电话录像断了、或者录一半没存储空间、甚至走神忘扣自保。 所以折腾了一套 100% 本机离线、免注册、无广告、App Store 免费 的 iOS 攀岩跟拍相机—— 「岩片」 （支持大疆 OM7",
-    "pubDate": "2026-12-20T13:23:15.000Z",
+    "title": "[分享创造] 做了一个可以在浏览器里摇卦的 Chrome 插件，三枚铜钱，六次投掷，AI 解卦",
+    "link": "https://www.v2ex.com/t/1266101#reply0",
+    "description": "最近做了一个有点玄学的 Side Project，叫「观爻 · Three Coins」。 起因是之前给自己的一个网站做了六爻起卦的功能，后来觉得，既然都做了，为什么不做成一个浏览器插件呢？ 于是就有了这个小工具，刚刚通过了 Chrome 商店审核。 目前支持： 模拟三枚铜钱起卦，支持 3D 和经典两种动画 六次投掷，自动生成本卦、动爻和之卦 AI 解卦，支持结合卦象继续追问 六十四卦查询、卦辞及白话解读 中英文界面，日夜两种庙观背景 浏览器侧边栏使用，不用离开当前网页 还专门做了英文版，想看看外国朋友对中国传统文化有没有兴趣哈哈。 目前免费，无需注册，AI 解读有每日额度限制。 个人觉得，很",
+    "pubDate": "2026-12-20T13:28:41.000Z",
     "source": "V2EX",
     "category": "开发"
   },
@@ -2062,6 +2022,14 @@
     "pubDate": "2026-12-20T13:15:35.000Z",
     "source": "IT之家",
     "category": "科技"
+  },
+  {
+    "title": "Trump Enters 2027 as a Lame Duck With His GOP Pushing Back",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-20/trump-enters-2027-as-lame-duck-with-his-gop-pushing-back-video",
+    "description": "Donald Trump is heading into next year with his political standing weakened at home and abroad, confronting for the first time as president a Congress fully controlled by Democrats and foreign leaders increasingly willing to buck him. Bloomberg White House Correspondent Jeff Mason joins Bloomberg Th",
+    "pubDate": "2026-12-20T12:54:51.000Z",
+    "source": "Bloomberg",
+    "category": "财经"
   },
   {
     "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
@@ -2080,19 +2048,11 @@
     "category": "国际"
   },
   {
-    "title": "香港证监会原主席梁定邦：金融业应用AI需警惕模型“黑箱”与“羊群效应”",
-    "link": "https://www.odaily.news/zh-CN/newsflash/549129",
-    "description": "Odaily星球日报讯 香港证监会原主席、中国证监会原首席顾问梁定邦表示，今年以来，人工智能在推动金融业及其他行业发展的同时，也暴露出突破封闭环境、自主决策等问题，引起了全球金融监管机构乃至各国政要的高度关注。在梁定邦看来，2027 年可能是非常关键的一年。随着人工智能进一步演进，如何在风险事件发生前训练好模型、在风险事件发生后妥善处置，将成为各国监管机构面临的两大核心课题。 梁定邦认为，症结在于模型内部的运作路径无人知晓，这个“黑箱”迄今无人能够完全掌控。未来可能需要在模型之上叠加一套机制，即“本体运作”，先将每个应用场景的目标与路径界定清楚，再置入模型之中，对人工智能加以约束和训练。此外，",
-    "pubDate": "2026-12-20T12:03:43.000Z",
+    "title": "孙宇晨：已在加州州法院重新起诉WLFI，将主动撤回联邦法院诉讼",
+    "link": "https://www.odaily.news/zh-CN/newsflash/549131",
+    "description": "Odaily星球日报讯 孙宇晨发文表示，其针对 World Liberty Financial（WLFI）的诉讼仍在继续，目前已于 12 月 9 日在旧金山加州高等法院重新提起诉讼，案号为 CGC-26-643519，并将主动撤回此前在联邦法院提起的诉讼。孙宇晨称，联邦法院 Donato 法官已认定，WLFI 及其律师未披露公司外国公民身份的行为属于鲁莽行为，并要求其承担孙宇晨为反对强制仲裁动议而产生的部分费用。 孙宇晨表示，自己于 2024 年 11 月依据代币购买协议投资 3000 万美元购买 WLFI 代币，后将投资额增加至 4500 万美元，并于今年 4 月起诉 WLFI，指控其通过欺",
+    "pubDate": "2026-12-20T12:21:44.000Z",
     "source": "Odaily快讯",
-    "category": "财经"
-  },
-  {
-    "title": "China Approves Arrests in Sick-Pig Meat Probe, Report Says",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-20/china-approves-arrests-in-sick-pig-meat-probe-report-says",
-    "description": "China escalated its investigation into the alleged slaughter of sick and dying pigs in the northeastern city of Harbin for meat, with prosecutors approving the arrest of 15 people, according to a local news report.",
-    "pubDate": "2026-12-20T11:31:22.000Z",
-    "source": "Bloomberg",
     "category": "财经"
   },
   {
@@ -2240,14 +2200,6 @@
     "category": "科学"
   },
   {
-    "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
-    "link": "https://www.qbitai.com/2026/12/518011.html",
-    "description": "想成为死前发财的游戏界梵高。",
-    "pubDate": "2026-12-19T15:59:08.000Z",
-    "source": "量子位",
-    "category": "AI"
-  },
-  {
     "title": "Cybersecurity leaders are not alright",
     "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
     "description": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
@@ -2262,6 +2214,14 @@
     "pubDate": "2026-12-19T00:45:16.000Z",
     "source": "The Verge",
     "category": "科技"
+  },
+  {
+    "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+    "link": "https://www.qbitai.com/2026/12/517989.html",
+    "description": "编程成本暴降30%",
+    "pubDate": "2026-12-19T00:38:55.000Z",
+    "source": "量子位",
+    "category": "AI"
   },
   {
     "title": "Mom sues Google, says Gemini urged teen daughter to run away",
@@ -2360,14 +2320,6 @@
     "category": "AI"
   },
   {
-    "title": "对话刘建华：窑火烧灼，泥土生长",
-    "link": "https://www.ftchinese.com/story/ed85de64-54fc-4dac-b5f3-e64d77906651",
-    "description": "这位艺术家表示，与泥土和窑火经年累月地打交道，让他的创作不断积蓄着新的可能，在“瑕疵”与“不可测”之中，持续发现丰富的质感。",
-    "pubDate": "2026-12-17T16:00:00.000Z",
-    "source": "FT中文网",
-    "category": "财经"
-  },
-  {
     "title": "Why is the world so worried about China’s control of rare earths?",
     "link": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
     "description": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you ",
@@ -2406,5 +2358,53 @@
     "pubDate": "2026-12-10T14:07:34.000Z",
     "source": "Economist",
     "category": "财经"
+  },
+  {
+    "title": "GitHub availability report: November 2026",
+    "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+    "description": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
+    "pubDate": "2026-12-10T01:36:41.000Z",
+    "source": "GitHub Blog",
+    "category": "开发"
+  },
+  {
+    "title": "【风向】反弹看小盘，小盘看增强！“双子星”159680、159552盘中再度跑赢，国泰海通、中金、中泰集体发声！",
+    "link": "https://m.jiemian.com/article/15314447.html",
+    "description": "2026.11.10 11月10日，小盘指数领涨主流规模指数。截至9时40分，中证1000涨1.49%，中证2000涨1.82%，中证1000增强ETF招商(159680)、中证2000增强ETF招商(159552)盘中再度跑赢。 消息面上，多家券商在11月上旬形成罕见的小盘共识。西部证券11月2日《微盘周报》明确指出“现阶段微盘股已处于布局区间”，截至10月30日微盘股扩散指数降至0.01、深度跌破0.1开仓阈值，PB中位数2.05处近5年23.33%分位，并指出2000年以来微盘股11月取得正收益概率76%。国泰海通11月5日指出市值因子估值价差0.76距历史顶部区域1.7至2.6仍有距离",
+    "pubDate": "2026-11-10T02:22:14.000Z",
+    "source": "界面新闻",
+    "category": "商业"
+  },
+  {
+    "title": "美团正式发布 LongCat-2.5：面向智能体任务的原生多模态模型",
+    "link": "https://tech.meituan.com/2026/11/02/Meituan-LongCat-2.5.html",
+    "description": "美团发布 LongCat-2.5，一个面向长程智能体任务的原生多模态模型。模型总参数量为 1.6 万亿，每个 token 激活约 480 亿参数，在 LongCat-2.0 的基础上进一步强化原生视觉理解与智能体编程能力。",
+    "pubDate": "2026-12-20T13:57:36.865Z",
+    "source": "美团技术",
+    "category": "开发"
+  },
+  {
+    "title": "[分享创造] 为了一个人去岩馆拍 15 米高墙不求人，我给大疆/影石/智云云台写了个免费攀岩跟拍 App「岩片」",
+    "link": "https://www.v2ex.com/t/1266100#reply0",
+    "description": "平时喜欢一个人去岩馆爬难度和自保（12–18 米高墙），录视频复盘一直挺头疼： 固定三脚架用广角放远了，爬到顶部人糊成蚂蚁看不清脚点；拉近了爬两步就出画。 买了大疆 OM / 影石 Flow 云台，但原厂 App 主要是按「正脸 + 水平走动」调的，攀岩全程背身、地面高峰期人来人往、脱落摆荡都会导致跟丢乱甩。 爬一条难度线动辄 6–13 分钟，挂线喘气打粉占一半，导进剪映一刀一刀剪实在劝退。 爬到难点来个电话录像断了、或者录一半没存储空间、甚至走神忘扣自保。 所以折腾了一套 100% 本机离线、免注册、无广告、App Store 免费 的 iOS 攀岩跟拍相机—— 「岩片」 （支持大疆 OM7",
+    "pubDate": "2026-12-20T13:23:15.000Z",
+    "source": "V2EX",
+    "category": "开发"
+  },
+  {
+    "title": "华硕董事长施崇棠：物理 AI 将是下一波重要发展，华硕将推出人形机器人",
+    "link": "https://www.ithome.com/1/044/824.htm",
+    "description": "IT之家 12 月 20 日消息，据台媒《经济日报》今天报道，华硕董事长施崇棠表示，虽然 PC 市场面临下行期，但华硕仍将以创新与扩张两大策略应对，物理 AI 将是下一波重要发展， 华硕也将推出人形机器人 。 IT之家从原报道获悉，施崇棠称华硕将推出 AI 智能体 PC，并持续扩大 ROG 电竞品牌。在商用 PC 方面，公司近期推出多项创新工具，作为提升市场竞争力的工具。 同时，华硕将针对不同使用者、芯片平台持续扩展布局，包括英特尔、AMD、英伟达最新的 DGX Spark PC 等，并通过电竞、消费、商用等路径为不同消费者提供多样解决方案。 谈到 AI 与机器人时他表示，华硕从 Zenbo ",
+    "pubDate": "2026-12-20T13:12:51.000Z",
+    "source": "IT之家",
+    "category": "科技"
+  },
+  {
+    "title": "Algerian goalkeeper praised for helping collapsed opponent",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/algerian-goalkeeper-praised-for-helping-collapsed-opponent?traffic_source=rss",
+    "description": "Algerian goalkeeper praised for helping collapsed opponent",
+    "pubDate": "2026-12-20T12:31:29.000Z",
+    "source": "Al Jazeera",
+    "category": "国际"
   }
 ]
