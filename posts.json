@@ -1,17 +1,17 @@
 [
   {
-    "title": "美团正式发布 LongCat-2.5：面向智能体任务的原生多模态模型",
-    "link": "https://tech.meituan.com/2026/11/02/Meituan-LongCat-2.5.html",
-    "description": "美团发布 LongCat-2.5，一个面向长程智能体任务的原生多模态模型。模型总参数量为 1.6 万亿，每个 token 激活约 480 亿参数，在 LongCat-2.0 的基础上进一步强化原生视觉理解与智能体编程能力。",
-    "pubDate": "2026-12-20T12:54:03.159Z",
+    "title": "让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践",
+    "link": "https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html",
+    "description": "本文分享在服务零售搜索运营 Agent 中引入本体（Ontology）的探索与实践：通过实体、关系与指标口径建模，让 Agent 理解业务数据，能够自主完成取数、异动诊断、归因分析等任务；同时搭建面向长程任务的分层评测体系，以评测驱动本体持续优化。",
+    "pubDate": "2026-12-20T12:56:22.664Z",
     "source": "美团技术",
     "category": "开发"
   },
   {
-    "title": "家长注意！冬季儿童哮喘高发 这些防治重点要上心",
-    "link": "http://china.chinadaily.com.cn/a/202612/20/WS6b2793a8e4b0e14252fd2743.html",
-    "description": "冷空气一刺激就咳，夜里喘得睡不踏实，反复发作总让人揪心。冬季儿童哮喘高发，这份防治要点，建议家长们收藏好。 除了典型发作时喘不上气，哮喘还有很多“面孔”，家长要留心观察。 1 发作先兆及早期表现 咳嗽持续超过4周，以晨起、夜间为主，常为刺激性干咳，少痰。运动、大笑、遇冷空气或刺激性气味后加重。 接触过敏原、冷空气等诱因后，孩子常先出现鼻痒、鼻塞、打喷嚏、流清涕、眼痒等过敏表现，婴幼儿可表现为揉眼、搓鼻，继而咽痒、干咳。这些症状可持续数小时甚至数天。 2 典型发作时期表现 突然发作的喘息是儿童哮喘的主要特征，轻重程度差异较大。患儿可出现高调喘鸣声，不用听诊器或相隔一定距离即可听到“拉风箱”样“咝",
-    "pubDate": "2026-12-20T12:53:57.334Z",
+    "title": "芯片是在中国台湾生产的，就是在中国生产的",
+    "link": "http://china.chinadaily.com.cn/a/202612/20/WS6b2793abe4b0e14252fd2747.html",
+    "description": "当地时间18日，美国总统特朗普在被问及美国先进半导体出口管制问题时，多次强调芯片是在中国生产的。 特朗普表示，美国几乎不生产芯片，准确地说，芯片是在中国台湾生产的。 特朗普说：“我们在讨论不把芯片卖给那个生产芯片的地方，这种情况相当荒唐。” 点击图片 观看视频 特朗普公开表态后，在岛内引起高度关注。多家台湾主流媒体以“特朗普将台湾制造称为中国制造”为题进行报道。 台湾资深媒体人谢寒冰在岛内政论节目上表示，特朗普受访时一直不断强调“芯片是在中国制造”，他在内心认为“台湾就是中国一部分”。台湾时事评论员杨永明认为，特朗普并非口误，他已经接受了中国大陆对于台湾问题的立场。 来源/经济日报微信综合央视",
+    "pubDate": "2026-12-20T12:56:20.005Z",
     "source": "中国日报",
     "category": "新闻"
   },
@@ -19,16 +19,16 @@
     "title": "Fanal (Madeira, Portugal), Lorbeerwald -- 2025 -- 1532",
     "link": "https://commons.wikimedia.org/wiki/File:Fanal_(Madeira,_Portugal),_Lorbeerwald_--_2025_--_1532.jpg",
     "description": "Laurel trees (Ocotea foetens) in the laurel forest “Fanal”, Madeira, Portugal",
-    "pubDate": "2026-12-20T12:53:55.184Z",
+    "pubDate": "2026-12-20T12:56:18.527Z",
     "source": "维基每日图片",
     "category": "图片",
     "image": "/potd/2026-12-20.jpg"
   },
   {
-    "title": "[分享创造] 年底整理账户时，和家属做了次「假如我失联 30 天」的桌面推演，第一步就卡住了——于是我用 libsodium 做了「密语 Secret Whisper」",
-    "link": "https://www.v2ex.com/t/1266096#reply0",
-    "description": "快到年底了，这两天顺手整理自己一年攒下来的冷钱包、港美股账户、服务器域名和家里重要证件，又想起站里经常有人讨论的那个问题：「如果突然联系不上自己，这些东西怎么交给完全不懂技术的家人？」 昨晚我真拉着家属做了一次 5 分钟的桌面推演： 假设从今晚起连续 30 天完全联系不上我，你试着找出家里的应急资金、主要账户线索，并且保证不被钓鱼网站骗走。 结果比我想的还要糟糕，几乎第一步就卡住了： 密码管理器走不通 ：很多朋友推荐 1Password / Bitwarden 的紧急访问，但前提是你的父母或伴侣也得装这个软件、记住他们自己的主密码；更要命的是，一旦打开，几百条技术账号、NAS/服务器后台、AP",
-    "pubDate": "2026-12-20T12:53:50.000Z",
+    "title": "[Claude] Anthropic 一出事，站里都静悄悄？",
+    "link": "https://www.v2ex.com/t/1266041#reply57",
+    "description": "起因： https://x.com/Sam_McCandlish/status/2134118897267728668 https://www.anthropic.com/news/expanding-safeguards-ai-research Anthropic 联合创始人兼首席架构师 Sam McCandlish 发了个推文，以及 Anthropic 官网中写明： 他们早在 6 月就悄悄削弱了付费用户使用的 Claude，却没告诉任何人（“在用户毫不知情的情况下触发安全防护机制，是错误的选择”） 自 Fable 5.2 以来，他们一直在故意降低面向公众的模型在大语言模型研发中的运行速度 ",
+    "pubDate": "2026-12-20T12:55:19.000Z",
     "source": "V2EX",
     "category": "开发"
   },
@@ -41,12 +41,12 @@
     "category": "国际"
   },
   {
-    "title": "湖北文旅折戟不足半年，君亭酒店又要换主人了 | 并购一线",
-    "link": "https://www.tmtpost.com/8247172.html",
-    "description": "82岁创始人再寻新东家",
-    "pubDate": "2026-12-20T12:50:56.000Z",
-    "source": "钛媒体",
-    "category": "商业"
+    "title": "Companies exploit lack of labor rights for remote workers in Pakistan",
+    "link": "https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-all-1573-rdf",
+    "description": "International companies use IT staff in Pakistan to keep labor costs low. It helps that many of these workers can be fired without notice and with no legal recourse.",
+    "pubDate": "2026-12-20T12:52:00.000Z",
+    "source": "DW English",
+    "category": "国际"
   },
   {
     "title": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
@@ -105,28 +105,12 @@
     "category": "科技"
   },
   {
-    "title": "Off the Record: Great Replacement politics cannibalise the centre ahead of bumper election year",
-    "link": "https://www.euronews.com/2026/12/20/off-the-record-great-replacement-politics-cannibalise-the-centre-ahead-of-bumper-election-",
-    "description": "In her final newsletter of the year, Europe Editor Maria Tadeo looks back at 2026 and previews a year of “great replacement” politics, as remigration and national preference take root in mainstream European discourse.",
-    "pubDate": "2026-12-20T12:11:30.000Z",
-    "source": "Euronews",
-    "category": "国际"
-  },
-  {
     "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
     "link": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
     "description": "Average global surface air temperature for an entire month was more than 2° Celsius.",
     "pubDate": "2026-12-20T12:05:36.000Z",
     "source": "Ars Technica",
     "category": "科技"
-  },
-  {
-    "title": "JD Vance booed by young conservatives at Turning Point event",
-    "link": "https://www.dw.com/en/jd-vance-booed-by-young-conservatives-at-turning-point-event/a-80267729?maca=en-rss-en-all-1573-rdf",
-    "description": "The US vice president was heckled while speaking to young conservatives at a Turning Point USA event on Saturday. Vance is a frontrunner for the 2028 Republican presidential nomination but unliked by many in the GOP.",
-    "pubDate": "2026-12-20T12:02:00.000Z",
-    "source": "DW English",
-    "category": "国际"
   },
   {
     "title": "The economics of Manchester United’s decline",
@@ -207,6 +191,14 @@
     "pubDate": "2026-12-20T10:20:00.000Z",
     "source": "DW 中文",
     "category": "国际"
+  },
+  {
+    "title": "当AI不再稀缺，什么才是最值钱的资源？",
+    "link": "https://www.tmtpost.com/8247069.html",
+    "description": "当生产能力逐渐普及，发现新需求、创造新价值以及将这些价值传递给用户的能力，仍然决定着一家企业能够走多远。",
+    "pubDate": "2026-12-20T10:13:04.000Z",
+    "source": "钛媒体",
+    "category": "商业"
   },
   {
     "title": "Trump wants a Venezuela gold rush, but armed groups control the mining regions",
@@ -417,26 +409,26 @@
     "category": "商业"
   },
   {
-    "title": "如何在“不能出错”的系统里使用 AI Coding？分布式存储实践与边界",
-    "link": "https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html",
-    "description": "本文结合美团基础技术部在 AI 评审、问题排查和自动化开发中的真实实践，分享 AI 能帮上什么忙、容易在哪些地方犯错，以及哪些地方仍需要人来把关。比「多写代码」更重要的，是让代码和结论经得起验证。",
-    "pubDate": "2026-12-20T12:54:03.159Z",
+    "title": "从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践",
+    "link": "https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html",
+    "description": "美团 AIDE 将跨多个系统的数据研发工作组织为面向 Agent 的流程，把平台工具、开发规范与业务知识用于需求澄清、方案设计、开发、测试和上线。知识库中的语义层按业务域组织术语、指标口径、实体关系和资产映射，为 Agent 理解业务、选择资产提供依据。数据开发人员的经验经过确认后沉淀，日常反馈与评测用于更新知识和召回策略。任务执行中，业务判断和关键变更保留人工确认，权限、安全与运行状态由平台校验。",
+    "pubDate": "2026-12-20T12:56:22.664Z",
     "source": "美团技术",
     "category": "开发"
   },
   {
-    "title": "从闭塞山村到打卡地 这条路把好风景变成好生意",
-    "link": "http://china.chinadaily.com.cn/a/202612/20/WS6b279398e4b0e14252fd2741.html",
-    "description": "沸水翻滚，云吞下锅。在广东省惠州市龙门县麻榨镇中心村，千年古榕树旁，返乡青年张世忠的小店又忙碌了起来。 摩旅骑手、自驾游客纷纷来到店里，先吃一碗现包现煮的云吞，临走还不忘捎上两袋红薯、腐竹和土猪肉等土特产。 “既能稳定增收，又能陪伴家人，还能帮家乡农产品找销路，现在的日子真的很舒服。”张世忠的底气，来自村外那条蜿蜒穿行于南昆山与罗浮山之间的218公里旅游公路。2025年6月公路通车后，自驾车队和骑行人群，沿着村道涌进了这座曾经安静的村庄。 一条路，究竟能给山村带来什么？沿着这条公路走一圈，答案就藏在一碗云吞、一间民宿、一个驿站和一户户村民的日子里。 驿站成链，过路客变成“过夜客” 218旅游公",
-    "pubDate": "2026-12-20T12:53:57.334Z",
+    "title": "让受灾群众温暖过冬——甘肃会宁地震安置点见闻",
+    "link": "http://china.chinadaily.com.cn/a/202612/20/WS6b2793a9e4b0e14252fd2745.html",
+    "description": "光明日报记者 王冰雅 尚杰 12月19日午后，甘肃省会宁县平头川镇柳树沟村安置点，15间板房整齐排开，屋顶升起袅袅炊烟。此时，户外气温接近零下10摄氏度，板房内却暖意融融。 眼下，抗震救灾过渡性安置正有序推进。受灾群众陆续从帐篷搬进板房，安心过冬、重建家园有了坚实依托。 柳树沟村党支部书记魏源守在安置点，脸上带着倦意。连日来，他一直紧盯板房建设进度。“安置点连夜建起来，15间板房每间可容纳4人。”说着，他指了指最靠前的一间值班室，“医护人员、民警、消防员都在，门上贴着手机号，群众有啥问题随时能解决。” 活动板房南北有窗，光线通透，四张床铺整整齐齐。村民郭继军刚和家人搬进来，正忙着归置东西。新被",
+    "pubDate": "2026-12-20T12:56:20.005Z",
     "source": "中国日报",
     "category": "新闻"
   },
   {
-    "title": "[Apple] mac 防休眠工具，离开电脑，ai 不停",
-    "link": "https://www.v2ex.com/t/1266053#reply9",
-    "description": "keep-awake-for-ai, mac 防休眠工具，离开电脑，ai 在线 官网： https://fft-fft.github.io/keep-awake-for-ai github 项目： https://github.com/fft-fft/keep-awake-for-ai",
-    "pubDate": "2026-12-20T12:53:35.000Z",
+    "title": "[酷工作] 日本科技团队急招中/高级 Go 开发（15 HC）| 35K-70K RMB/月 | 正规工签",
+    "link": "https://www.v2ex.com/t/1266050#reply5",
+    "description": "简单说明：受海外科技研发团队委托直推（全程 0 收费），本次新增 15 个中/高级 Go 开发 HC，技术架构偏高并发与分布式方向，欢迎喜欢硬核工程挑战的朋友了解。 本批次为 海外全职 Onsite 坐班（不支持纯远程），介意出国工作的同学请忽略。 岗位与技术要求 学历与经验：本科及以上学历，3 年及以上 Go 语言开发经验，有扎实的编程与 Debug 能力（掌握 Rust / C / C++ / Zig / Erlang 等语言加分）。 系统设计：主导或参与过大型项目开发并取得杰出成效者优先，扎实的系统设计能力，能够针对业务需求提出合理的解决方案并落地实现。 计算机基础：深刻理解数据结构与算",
+    "pubDate": "2026-12-20T12:54:41.000Z",
     "source": "V2EX",
     "category": "开发"
   },
@@ -473,6 +465,14 @@
     "category": "财经"
   },
   {
+    "title": "JD Vance booed by young conservatives at Turning Point event",
+    "link": "https://www.dw.com/en/jd-vance-booed-by-young-conservatives-at-turning-point-event/a-80267729?maca=en-rss-en-all-1573-rdf",
+    "description": "The US vice president was heckled while speaking to young conservatives at a Turning Point USA event on Saturday. Vance is a frontrunner for the 2028 Republican presidential nomination but unliked by many in the GOP.",
+    "pubDate": "2026-12-20T12:02:00.000Z",
+    "source": "DW English",
+    "category": "国际"
+  },
+  {
     "title": "消息称三星电子已在测试智能手表用 Micro LED 样品，探索取代 OLED 可行性",
     "link": "https://www.ithome.com/1/044/815.htm",
     "description": "IT之家 12 月 20 日消息，韩媒 ETNEWS 当地时间今日报道称， 三星电子 MX（移动体验）业务已在测试用于智能手表的 Micro LED 显示样品 ，以探索在 Galaxy Watch 中取代现有 OLED 面板的可行性。 Micro LED 采用无机材料体系，基本不会出现类似 OLED 的“烧屏”问题，且具备更出色的亮度和对比度，能效也相当优秀。这些特性使得 Micro LED 理论上适合智能手表应用场景，但 大量微米级 LED 制备和装配复杂 ， 阻碍了该技术的广泛商用 。苹果已于 2024 年结束相关开发。 ▲ 三星显示此前展示的 Micro LED 智能手表样品 报道指出，",
@@ -487,14 +487,6 @@
     "pubDate": "2026-12-20T12:00:00.000Z",
     "source": "Wired",
     "category": "科技"
-  },
-  {
-    "title": "Egypt builds new trade route across Sinai to link Europe with Jordan, Iraq and Syria",
-    "link": "https://www.euronews.com/2026/12/20/egypt-builds-new-trade-route-across-sinai-to-link-europe-with-jordan-iraq-and-syria",
-    "description": "A new trade corridor across Egypt’s Sinai Peninsula would link the Mediterranean with the Gulf of Aqaba, offering an alternative route for goods travelling between Europe and Jordan, Iraq and Syria. It would also give producers in Sinai better access to overseas markets.",
-    "pubDate": "2026-12-20T11:51:03.000Z",
-    "source": "Euronews",
-    "category": "国际"
   },
   {
     "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
@@ -545,22 +537,6 @@
     "category": "国际"
   },
   {
-    "title": "Germany news: Magdeburg marks 2 years since Christmas market attack",
-    "link": "https://www.dw.com/en/germany-news-magdeburg-marks-2-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-all-1573-rdf",
-    "description": "This weekend, Germany is honoring the victims of terror attacks on two Christmas markets: ten years ago in Berlin and two years ago in Magdeburg. DW has more.",
-    "pubDate": "2026-12-20T10:16:00.000Z",
-    "source": "DW English",
-    "category": "国际"
-  },
-  {
-    "title": "当AI不再稀缺，什么才是最值钱的资源？",
-    "link": "https://www.tmtpost.com/8247069.html",
-    "description": "当生产能力逐渐普及，发现新需求、创造新价值以及将这些价值传递给用户的能力，仍然决定着一家企业能够走多远。",
-    "pubDate": "2026-12-20T10:13:04.000Z",
-    "source": "钛媒体",
-    "category": "商业"
-  },
-  {
     "title": "Senate Approves Surveillance Extension, but Defense Bill Stalls",
     "link": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
     "description": "The impasse over the National Defense Authorization Act threatened to end a more than six-decade streak of bipartisan action on the annual legislation in Congress.",
@@ -575,6 +551,14 @@
     "pubDate": "2026-12-20T09:19:59.000Z",
     "source": "量子位",
     "category": "AI"
+  },
+  {
+    "title": "打工人自述：WorkBuddy、千问办公、豆包工作，谁更懂我？",
+    "link": "https://www.tmtpost.com/8246734.html",
+    "description": "五位重度用户的产品观察。",
+    "pubDate": "2026-12-20T09:00:32.000Z",
+    "source": "钛媒体",
+    "category": "商业"
   },
   {
     "title": "Clicking 'no tip' more often? You're not alone, survey finds",
@@ -825,26 +809,26 @@
     "category": "商业"
   },
   {
-    "title": "从 LOOP 到图探索 —— 算法模型的 AutoResearch 自进化系统架构演进之路",
-    "link": "https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html",
-    "description": "本文分享这套系统的设计理念、架构演进与可信度设计，希望对大家有所帮助或启发。",
-    "pubDate": "2026-12-20T12:54:03.159Z",
+    "title": "从模仿到自我纠错：Keeta客服模型的RSI实践",
+    "link": "https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html",
+    "description": "一个客服模型，能不能越用越聪明？递归自我改进（RSI）的难点不在“学”，而在“判”：错没错、错在谁、按哪一版规则算错。我们团队的闭环是：上线服务 → 巡检找错 → 归因定责 → 构造修复 → 在线自蒸馏（OPSD）→ 评估上线，周而复始。",
+    "pubDate": "2026-12-20T12:56:22.664Z",
     "source": "美团技术",
     "category": "开发"
   },
   {
-    "title": "《尺牍情深——习近平书信里的故事》明起开播",
-    "link": "http://china.chinadaily.com.cn/a/202612/20/WS6b27ab13e4b0e14252fd274d.html",
-    "description": "鸿雁传书 见字如面 纸短情长 点击图片 观看视频 由中央广播电视总台制作的 特别节目《尺牍情深——习近平书信里的故事》 将于12月21日起在总台央视综合频道晚八点档首播。央视新闻、央视频、央视网同步播出。 “我记得你这个安徽太和的种粮能手。” “祝你全家‘福安’、一生‘长乐’！” “祝你们健康长寿、生活幸福！” “请转达我对你们家人的问候， 祝你们学业有成、实现梦想！” ······ 这些深情的话语， 都出自于习近平总书记的亲切回信。 这些暖心的问候， 都彰显了习近平总书记的人民情怀。 一封封书信，跨越山海，直抵人心。 一段段文字，情真意切，语重心长。 特别节目《尺牍情深——习近平书信里的故事",
-    "pubDate": "2026-12-20T12:53:57.333Z",
+    "title": "家长注意！冬季儿童哮喘高发 这些防治重点要上心",
+    "link": "http://china.chinadaily.com.cn/a/202612/20/WS6b2793a8e4b0e14252fd2743.html",
+    "description": "冷空气一刺激就咳，夜里喘得睡不踏实，反复发作总让人揪心。冬季儿童哮喘高发，这份防治要点，建议家长们收藏好。 除了典型发作时喘不上气，哮喘还有很多“面孔”，家长要留心观察。 1 发作先兆及早期表现 咳嗽持续超过4周，以晨起、夜间为主，常为刺激性干咳，少痰。运动、大笑、遇冷空气或刺激性气味后加重。 接触过敏原、冷空气等诱因后，孩子常先出现鼻痒、鼻塞、打喷嚏、流清涕、眼痒等过敏表现，婴幼儿可表现为揉眼、搓鼻，继而咽痒、干咳。这些症状可持续数小时甚至数天。 2 典型发作时期表现 突然发作的喘息是儿童哮喘的主要特征，轻重程度差异较大。患儿可出现高调喘鸣声，不用听诊器或相隔一定距离即可听到“拉风箱”样“咝",
+    "pubDate": "2026-12-20T12:56:20.005Z",
     "source": "中国日报",
     "category": "新闻"
   },
   {
     "title": "[程序员] 观察到最近非常流行各种语音转文字：音频转文字、视频字幕制作、语音输入法、实时字幕等，我放弃了",
-    "link": "https://www.v2ex.com/t/1266093#reply2",
+    "link": "https://www.v2ex.com/t/1266093#reply3",
     "description": "我最近两个月也在做这些产品， 本来在做 剪映 那种传视频，自动生成字幕，然后可以导出、编辑、翻译 SRT 文件，直接导出视频， 还想做实时字幕，用户看任何视频网站都可以实时看到翻译， 大概已经消费了 200 元的 token，前后端功能全都跑通了， 就差设计图标、设计内购，考虑如何引导用户看广告， 但现在看到很多人都在做， 突然就觉得这好像就像是 AI 时代的记账三件套，人人都在做，没有任何壁垒， 有些免费，无广告的网站，还提供了浏览器都能跑效果还不错的 whisper 模型， 很多自动生成 SRT 字幕、语音转文字的网站和 App，都给很多次数的免费试用机会， 甚至卸载重装、无痕模式就能无限",
-    "pubDate": "2026-12-20T12:51:48.000Z",
+    "pubDate": "2026-12-20T12:54:19.000Z",
     "source": "V2EX",
     "category": "开发"
   },
@@ -871,14 +855,6 @@
     "pubDate": "2026-12-20T11:58:07.000Z",
     "source": "Odaily快讯",
     "category": "财经"
-  },
-  {
-    "title": "Jordan executes nine people convicted of terrorism offences",
-    "link": "https://www.euronews.com/2026/12/20/jordan-executes-nine-people-convicted-of-terrorism-offences",
-    "description": "The European Union has condemned the hangings, calling it a \"deeply regrettable step\" and urging Jordan to \"reinstate its moratorium on executions.\"",
-    "pubDate": "2026-12-20T11:48:45.000Z",
-    "source": "Euronews",
-    "category": "国际"
   },
   {
     "title": "The US Has a Poop Problem, and Congress Just Made It Worse",
@@ -929,6 +905,14 @@
     "category": "科技"
   },
   {
+    "title": "Germany news: Magdeburg marks 2 years since Christmas market attack",
+    "link": "https://www.dw.com/en/germany-news-magdeburg-marks-2-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-all-1573-rdf",
+    "description": "This weekend, Germany is honoring the victims of terror attacks on two Christmas markets: ten years ago in Berlin and two years ago in Magdeburg. DW has more.",
+    "pubDate": "2026-12-20T10:16:00.000Z",
+    "source": "DW English",
+    "category": "国际"
+  },
+  {
     "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
     "link": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
     "description": "A Times investigation found that Nepal rejected help for days, while China did not respond to a request for information before the flood killed thousands.",
@@ -943,14 +927,6 @@
     "pubDate": "2026-12-20T09:37:08.000Z",
     "source": "BBC World",
     "category": "国际"
-  },
-  {
-    "title": "打工人自述：WorkBuddy、千问办公、豆包工作，谁更懂我？",
-    "link": "https://www.tmtpost.com/8246734.html",
-    "description": "五位重度用户的产品观察。",
-    "pubDate": "2026-12-20T09:00:32.000Z",
-    "source": "钛媒体",
-    "category": "商业"
   },
   {
     "title": "What are quantum computers and why are tech companies urging us to protect ourselves against them?",
@@ -969,20 +945,20 @@
     "category": "国际"
   },
   {
+    "title": "DeepSeek为什么缓存保留72小时？梁文锋：打工人也要过周末",
+    "link": "https://www.tmtpost.com/8246901.html",
+    "description": "梁文锋把幻方量化挣钱的秘密“开源”了",
+    "pubDate": "2026-12-20T08:46:15.000Z",
+    "source": "钛媒体",
+    "category": "商业"
+  },
+  {
     "title": "Dozens injured in Israel as anti-government protests turn violent",
     "link": "https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95?syn-25a6b1a6=1",
     "description": "Supporters of Benjamin Netanyahu clash with police, block major highway and start fires",
     "pubDate": "2026-12-20T08:41:59.000Z",
     "source": "FT",
     "category": "财经"
-  },
-  {
-    "title": "Austrian aid group supports Romania's poorest children",
-    "link": "https://www.dw.com/en/austrian-aid-group-supports-romania-s-poorest-children/a-80266729?maca=en-rss-en-all-1573-rdf",
-    "description": "Romania has largely ended its notorious system of institutional childcare, but poverty and lack of education continue to be a problem for more than a million children. An Austrian aid organization is trying to help.",
-    "pubDate": "2026-12-20T08:07:00.000Z",
-    "source": "DW English",
-    "category": "国际"
   },
   {
     "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
@@ -1233,26 +1209,26 @@
     "category": "商业"
   },
   {
-    "title": "SLM 生成式高并发推理引擎：延迟约束下的有效吞吐优化",
-    "link": "https://tech.meituan.com/2026/10/15/Small-Language-Model-in-meituan.html",
-    "description": "本文为SLM（Small Language Model， 小参数量语言模型0.5~1B）在搜推场景的大规模落地提供了一套高性能、可复用的工程实践。",
-    "pubDate": "2026-12-20T12:54:03.159Z",
+    "title": "EMNLP 2026 | 美团技术团队学术论文精选",
+    "link": "https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html",
+    "description": "2026 年，美团技术团队共计 20 余篇论文被 EMNLP 2026 收录，我们从中精选了 12 篇主会论文（Long Paper）分享给大家。",
+    "pubDate": "2026-12-20T12:56:22.664Z",
     "source": "美团技术",
     "category": "开发"
   },
   {
-    "title": "芯片是在中国台湾生产的，就是在中国生产的",
-    "link": "http://china.chinadaily.com.cn/a/202612/20/WS6b2793abe4b0e14252fd2747.html",
-    "description": "当地时间18日，美国总统特朗普在被问及美国先进半导体出口管制问题时，多次强调芯片是在中国生产的。 特朗普表示，美国几乎不生产芯片，准确地说，芯片是在中国台湾生产的。 特朗普说：“我们在讨论不把芯片卖给那个生产芯片的地方，这种情况相当荒唐。” 点击图片 观看视频 特朗普公开表态后，在岛内引起高度关注。多家台湾主流媒体以“特朗普将台湾制造称为中国制造”为题进行报道。 台湾资深媒体人谢寒冰在岛内政论节目上表示，特朗普受访时一直不断强调“芯片是在中国制造”，他在内心认为“台湾就是中国一部分”。台湾时事评论员杨永明认为，特朗普并非口误，他已经接受了中国大陆对于台湾问题的立场。 来源/经济日报微信综合央视",
-    "pubDate": "2026-12-20T12:53:57.333Z",
+    "title": "从闭塞山村到打卡地 这条路把好风景变成好生意",
+    "link": "http://china.chinadaily.com.cn/a/202612/20/WS6b279398e4b0e14252fd2741.html",
+    "description": "沸水翻滚，云吞下锅。在广东省惠州市龙门县麻榨镇中心村，千年古榕树旁，返乡青年张世忠的小店又忙碌了起来。 摩旅骑手、自驾游客纷纷来到店里，先吃一碗现包现煮的云吞，临走还不忘捎上两袋红薯、腐竹和土猪肉等土特产。 “既能稳定增收，又能陪伴家人，还能帮家乡农产品找销路，现在的日子真的很舒服。”张世忠的底气，来自村外那条蜿蜒穿行于南昆山与罗浮山之间的218公里旅游公路。2025年6月公路通车后，自驾车队和骑行人群，沿着村道涌进了这座曾经安静的村庄。 一条路，究竟能给山村带来什么？沿着这条公路走一圈，答案就藏在一碗云吞、一间民宿、一个驿站和一户户村民的日子里。 驿站成链，过路客变成“过夜客” 218旅游公",
+    "pubDate": "2026-12-20T12:56:20.005Z",
     "source": "中国日报",
     "category": "新闻"
   },
   {
-    "title": "[分享创造] 12GB 显存的 3080 Ti，Qwen3.8 从 33 提到 50 tok/s：自研引擎 Pedal 实战",
-    "link": "https://www.v2ex.com/t/1266095#reply0",
-    "description": "上篇 3080 Ti 跑 83.6GB Qwen3.8 做到 40 tok/s 之后，我留了一句：12GB 老卡压到 40 tok/s 就可以停手了，想稳破 50 得换平台。这篇我收回这句话。 硬件没换，还是 R9 5900X + 128GB DDR4 + RTX 3080 Ti 12GB，模型还是那份 83.62GB 的 Qwen3.8 Flash Next IQ3_S。沿着 Strata → Speedy 调参 → 自研引擎 Pedal 一路拆到底层，结果：较 Strata 官方原版 33.35 TPS 逐题均速 50.83 TPS（+52.4%），整组合并 48.63 TPS，日常桌面冷",
-    "pubDate": "2026-12-20T12:50:46.000Z",
+    "title": "[分享创造] 年底整理账户时，和家属做了次「假如我失联 30 天」的桌面推演，第一步就卡住了——于是我用 libsodium 做了「密语 Secret Whisper」",
+    "link": "https://www.v2ex.com/t/1266096#reply0",
+    "description": "快到年底了，这两天顺手整理自己一年攒下来的冷钱包、港美股账户、服务器域名和家里重要证件，又想起站里经常有人讨论的那个问题：「如果突然联系不上自己，这些东西怎么交给完全不懂技术的家人？」 昨晚我真拉着家属做了一次 5 分钟的桌面推演： 假设从今晚起连续 30 天完全联系不上我，你试着找出家里的应急资金、主要账户线索，并且保证不被钓鱼网站骗走。 结果比我想的还要糟糕，几乎第一步就卡住了： 密码管理器走不通 ：很多朋友推荐 1Password / Bitwarden 的紧急访问，但前提是你的父母或伴侣也得装这个软件、记住他们自己的主密码；更要命的是，一旦打开，几百条技术账号、NAS/服务器后台、AP",
+    "pubDate": "2026-12-20T12:53:50.000Z",
     "source": "V2EX",
     "category": "开发"
   },
@@ -1287,14 +1263,6 @@
     "pubDate": "2026-12-20T11:15:00.000Z",
     "source": "Wired",
     "category": "科技"
-  },
-  {
-    "title": "Local AI based on Alibaba's Qwen simulates 2026 Christmas Lottery draw",
-    "link": "https://www.euronews.com/2026/12/20/local-ai-based-on-alibabas-qwen-simulates-2026-christmas-lottery-draw",
-    "description": "From 'Euronews' we bring you a simulator of the Christmas El Gordo draw. There you can see which numbers might appear and what prizes you could win. In our first run, the number the AI predicted would come up is: 43,721.",
-    "pubDate": "2026-12-20T11:13:36.000Z",
-    "source": "Euronews",
-    "category": "国际"
   },
   {
     "title": "The week in pictures: Trump's golden idol, Ukrainian POWs freed, Christmas in Lahore",
@@ -1353,14 +1321,6 @@
     "category": "国际"
   },
   {
-    "title": "DeepSeek为什么缓存保留72小时？梁文锋：打工人也要过周末",
-    "link": "https://www.tmtpost.com/8246901.html",
-    "description": "梁文锋把幻方量化挣钱的秘密“开源”了",
-    "pubDate": "2026-12-20T08:46:15.000Z",
-    "source": "钛媒体",
-    "category": "商业"
-  },
-  {
     "title": "上半年飙涨 下半年暴跌：中国AI泡沫已濒临破裂？",
     "link": "https://www.dw.com/zh/上半年飙涨-下半年暴跌：中国ai泡沫已濒临破裂？/a-80256758?maca=chi-rss-chi-all-1127-rdf",
     "description": "中国投入巨资发展人工智能，但回报不足，同时需要防范可能来自美国的冲击。北京方面推行的“低成本”人工智能战略，能否经受住这两重考验？",
@@ -1369,10 +1329,10 @@
     "category": "国际"
   },
   {
-    "title": "Australia's Home Affairs Department hit in latest cyberattack",
-    "link": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf",
-    "description": "Australia's Home Affairs department has reported a \"cyber incident\" affecting \"non-core online services.\" The country has seen a recent wave of cyberattacks that have disrupted banking and breached confidential data.",
-    "pubDate": "2026-12-20T07:13:00.000Z",
+    "title": "Austrian aid group supports Romania's poorest children",
+    "link": "https://www.dw.com/en/austrian-aid-group-supports-romania-s-poorest-children/a-80266729?maca=en-rss-en-all-1573-rdf",
+    "description": "Romania has largely ended its notorious system of institutional childcare, but poverty and lack of education continue to be a problem for more than a million children. An Austrian aid organization is trying to help.",
+    "pubDate": "2026-12-20T08:07:00.000Z",
     "source": "DW English",
     "category": "国际"
   },
@@ -1391,6 +1351,14 @@
     "pubDate": "2026-12-20T06:59:15.000Z",
     "source": "RNZ",
     "category": "国际"
+  },
+  {
+    "title": "告别按token算账，AI生意转向按结果成交",
+    "link": "https://www.tmtpost.com/8246993.html",
+    "description": "争夺的不只是调用量，更是在企业智能体工作流里拿到长期卡位权。",
+    "pubDate": "2026-12-20T06:48:07.000Z",
+    "source": "钛媒体",
+    "category": "商业"
   },
   {
     "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
@@ -1633,26 +1601,26 @@
     "category": "商业"
   },
   {
-    "title": "让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践",
-    "link": "https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html",
-    "description": "本文分享在服务零售搜索运营 Agent 中引入本体（Ontology）的探索与实践：通过实体、关系与指标口径建模，让 Agent 理解业务数据，能够自主完成取数、异动诊断、归因分析等任务；同时搭建面向长程任务的分层评测体系，以评测驱动本体持续优化。",
-    "pubDate": "2026-12-20T12:54:03.158Z",
+    "title": "《Agent评测白皮书》系列02：商家 AI 助手的评测与优化闭环实践",
+    "link": "https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html",
+    "description": "本文以商家 AI 助手的巡检任务为贯穿案例，介绍如何构建业务 Benchmark，通过评测器校准和错误分析，同时推动评测体系完善与 Agent 能力提升，并借助图灵支撑持续回归与模型选型，为上述方法在具体业务中的落地提供参考。",
+    "pubDate": "2026-12-20T12:56:22.664Z",
     "source": "美团技术",
     "category": "开发"
   },
   {
-    "title": "让受灾群众温暖过冬——甘肃会宁地震安置点见闻",
-    "link": "http://china.chinadaily.com.cn/a/202612/20/WS6b2793a9e4b0e14252fd2745.html",
-    "description": "光明日报记者 王冰雅 尚杰 12月19日午后，甘肃省会宁县平头川镇柳树沟村安置点，15间板房整齐排开，屋顶升起袅袅炊烟。此时，户外气温接近零下10摄氏度，板房内却暖意融融。 眼下，抗震救灾过渡性安置正有序推进。受灾群众陆续从帐篷搬进板房，安心过冬、重建家园有了坚实依托。 柳树沟村党支部书记魏源守在安置点，脸上带着倦意。连日来，他一直紧盯板房建设进度。“安置点连夜建起来，15间板房每间可容纳4人。”说着，他指了指最靠前的一间值班室，“医护人员、民警、消防员都在，门上贴着手机号，群众有啥问题随时能解决。” 活动板房南北有窗，光线通透，四张床铺整整齐齐。村民郭继军刚和家人搬进来，正忙着归置东西。新被",
-    "pubDate": "2026-12-20T12:53:57.333Z",
+    "title": "《尺牍情深——习近平书信里的故事》明起开播",
+    "link": "http://china.chinadaily.com.cn/a/202612/20/WS6b27ab13e4b0e14252fd274d.html",
+    "description": "鸿雁传书 见字如面 纸短情长 点击图片 观看视频 由中央广播电视总台制作的 特别节目《尺牍情深——习近平书信里的故事》 将于12月21日起在总台央视综合频道晚八点档首播。央视新闻、央视频、央视网同步播出。 “我记得你这个安徽太和的种粮能手。” “祝你全家‘福安’、一生‘长乐’！” “祝你们健康长寿、生活幸福！” “请转达我对你们家人的问候， 祝你们学业有成、实现梦想！” ······ 这些深情的话语， 都出自于习近平总书记的亲切回信。 这些暖心的问候， 都彰显了习近平总书记的人民情怀。 一封封书信，跨越山海，直抵人心。 一段段文字，情真意切，语重心长。 特别节目《尺牍情深——习近平书信里的故事",
+    "pubDate": "2026-12-20T12:56:20.004Z",
     "source": "中国日报",
     "category": "新闻"
   },
   {
-    "title": "[酷工作] 日本科技团队急招中/高级 Go 开发（15 HC）| 35K-70K RMB/月 | 正规工签",
-    "link": "https://www.v2ex.com/t/1266050#reply3",
-    "description": "简单说明：受海外科技研发团队委托直推（全程 0 收费），本次新增 15 个中/高级 Go 开发 HC，技术架构偏高并发与分布式方向，欢迎喜欢硬核工程挑战的朋友了解。 本批次为 海外全职 Onsite 坐班（不支持纯远程），介意出国工作的同学请忽略。 岗位与技术要求 学历与经验：本科及以上学历，3 年及以上 Go 语言开发经验，有扎实的编程与 Debug 能力（掌握 Rust / C / C++ / Zig / Erlang 等语言加分）。 系统设计：主导或参与过大型项目开发并取得杰出成效者优先，扎实的系统设计能力，能够针对业务需求提出合理的解决方案并落地实现。 计算机基础：深刻理解数据结构与算",
-    "pubDate": "2026-12-20T12:46:52.000Z",
+    "title": "[Apple] mac 防休眠工具，离开电脑，ai 不停",
+    "link": "https://www.v2ex.com/t/1266053#reply9",
+    "description": "keep-awake-for-ai, mac 防休眠工具，离开电脑，ai 在线 官网： https://fft-fft.github.io/keep-awake-for-ai github 项目： https://github.com/fft-fft/keep-awake-for-ai",
+    "pubDate": "2026-12-20T12:53:35.000Z",
     "source": "V2EX",
     "category": "开发"
   },
@@ -1687,14 +1655,6 @@
     "pubDate": "2026-12-20T11:06:00.000Z",
     "source": "Wired",
     "category": "科技"
-  },
-  {
-    "title": "Latest news bulletin | December 20th, 2026 – Midday",
-    "link": "https://www.euronews.com/video/2026/12/20/latest-news-bulletin-december-20th-2026-midday",
-    "description": "Catch up with the most important stories from around Europe and beyond this December 20th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-    "pubDate": "2026-12-20T11:00:15.000Z",
-    "source": "Euronews",
-    "category": "国际"
   },
   {
     "title": "‘I no longer feel safe’: tighter security urged after unauthorised ATM withdrawals",
@@ -1753,6 +1713,14 @@
     "category": "国际"
   },
   {
+    "title": "Australia's Home Affairs Department hit in latest cyberattack",
+    "link": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf",
+    "description": "Australia's Home Affairs department has reported a \"cyber incident\" affecting \"non-core online services.\" The country has seen a recent wave of cyberattacks that have disrupted banking and breached confidential data.",
+    "pubDate": "2026-12-20T07:13:00.000Z",
+    "source": "DW English",
+    "category": "国际"
+  },
+  {
     "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
     "link": "https://www.qbitai.com/2026/12/518018.html",
     "description": "",
@@ -1761,20 +1729,12 @@
     "category": "AI"
   },
   {
-    "title": "告别按token算账，AI生意转向按结果成交",
-    "link": "https://www.tmtpost.com/8246993.html",
-    "description": "争夺的不只是调用量，更是在企业智能体工作流里拿到长期卡位权。",
-    "pubDate": "2026-12-20T06:48:07.000Z",
+    "title": "“不务正业”曾毓群：电池之外又造了一个千亿帝国",
+    "link": "https://www.tmtpost.com/8246981.html",
+    "description": "宁王啥都做：矿业、设备、材料、整车、AI算力、具身智能、核电......",
+    "pubDate": "2026-12-20T06:23:33.000Z",
     "source": "钛媒体",
     "category": "商业"
-  },
-  {
-    "title": "India news: Army divers join rescue efforts at coal mine",
-    "link": "https://www.dw.com/en/india-news-army-divers-join-rescue-efforts-at-coal-mine/live-80265506?maca=en-rss-en-all-1573-rdf",
-    "description": "Authorities have little hope of finding survivors at the Chinakuri coal mine in West Bengal, which collapsed after a huge blast last week. DW has more.",
-    "pubDate": "2026-12-20T06:45:00.000Z",
-    "source": "DW English",
-    "category": "国际"
   },
   {
     "title": "India’s Deadliest Mine Blast in Decades Came After Safety Warnings From Workers",
@@ -2033,18 +1993,18 @@
     "category": "商业"
   },
   {
-    "title": "从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践",
-    "link": "https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html",
-    "description": "美团 AIDE 将跨多个系统的数据研发工作组织为面向 Agent 的流程，把平台工具、开发规范与业务知识用于需求澄清、方案设计、开发、测试和上线。知识库中的语义层按业务域组织术语、指标口径、实体关系和资产映射，为 Agent 理解业务、选择资产提供依据。数据开发人员的经验经过确认后沉淀，日常反馈与评测用于更新知识和召回策略。任务执行中，业务判断和关键变更保留人工确认，权限、安全与运行状态由平台校验。",
-    "pubDate": "2026-12-20T12:54:03.158Z",
+    "title": "美团 LongCat-2.5 正式开源：从看见，到抵达",
+    "link": "https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html",
+    "description": "美团正式开源 LongCat-2.5，采用MIT协议，支持商用推理部署与二次训练，无需额外授权。",
+    "pubDate": "2026-12-20T12:56:22.664Z",
     "source": "美团技术",
     "category": "开发"
   },
   {
-    "title": "[问与答] 做了个 Daily Games 网页游戏目录，每天挑 5 个小游戏",
-    "link": "https://www.v2ex.com/t/1266094#reply0",
-    "description": "玩完今天的 Wordle，还想再找一题，但不一定还想猜单词。我做了个叫 Daily Games 的网站，把猜词、地理、逻辑、电影、音乐等网页小游戏整理到一起，目前收录了 3600 多款。 首页的 Today’s Five 每天从不同类别挑 5 款。比如用 Globle 猜国家、用 Framed 看一帧画面猜电影，或者用 Spotle 猜音乐人。这组不合口味，可以换一组。每打开一款，首页就会勾掉一项，方便看看今天试过哪些。 想自己慢慢找，也可以按类别逛，或者筛出有每日题的游戏和能连续玩的游戏。有些能直接在站内玩，其余可以从详情页跳到原站。碰到想明天再玩的，点个收藏就能在同一个浏览器里找回来。 D",
-    "pubDate": "2026-12-20T12:46:20.000Z",
+    "title": "[分享创造] 12GB 显存的 3080 Ti，Qwen3.8 从 33 提到 50 tok/s：自研引擎 Pedal 实战",
+    "link": "https://www.v2ex.com/t/1266095#reply0",
+    "description": "上篇 3080 Ti 跑 83.6GB Qwen3.8 做到 40 tok/s 之后，我留了一句：12GB 老卡压到 40 tok/s 就可以停手了，想稳破 50 得换平台。这篇我收回这句话。 硬件没换，还是 R9 5900X + 128GB DDR4 + RTX 3080 Ti 12GB，模型还是那份 83.62GB 的 Qwen3.8 Flash Next IQ3_S。沿着 Strata → Speedy 调参 → 自研引擎 Pedal 一路拆到底层，结果：较 Strata 官方原版 33.35 TPS 逐题均速 50.83 TPS（+52.4%），整组合并 48.63 TPS，日常桌面冷",
+    "pubDate": "2026-12-20T12:50:46.000Z",
     "source": "V2EX",
     "category": "开发"
   },
@@ -2070,14 +2030,6 @@
     "description": "Supporters say Hezbollah has filled the state's void, but critics argue the group has undermined state efforts.",
     "pubDate": "2026-12-20T11:22:43.000Z",
     "source": "Al Jazeera",
-    "category": "国际"
-  },
-  {
-    "title": "Australia's home affairs department hit by cyberattack",
-    "link": "https://www.euronews.com/2026/12/20/australias-home-affairs-department-hit-by-cyberattack",
-    "description": "Home Affairs Minister Tony Burke issued a stark warning earlier this month about the growing potential for artificial intelligence to be exploited in cyberattacks after hackers targeted Australian supermarket chain Woolworths.",
-    "pubDate": "2026-12-20T10:56:02.000Z",
-    "source": "Euronews",
     "category": "国际"
   },
   {
@@ -2145,10 +2097,18 @@
     "category": "国际"
   },
   {
-    "title": "“不务正业”曾毓群：电池之外又造了一个千亿帝国",
-    "link": "https://www.tmtpost.com/8246981.html",
-    "description": "宁王啥都做：矿业、设备、材料、整车、AI算力、具身智能、核电......",
-    "pubDate": "2026-12-20T06:23:33.000Z",
+    "title": "India news: Army divers join rescue efforts at coal mine",
+    "link": "https://www.dw.com/en/india-news-army-divers-join-rescue-efforts-at-coal-mine/live-80265506?maca=en-rss-en-all-1573-rdf",
+    "description": "Authorities have little hope of finding survivors at the Chinakuri coal mine in West Bengal, which collapsed after a huge blast last week. DW has more.",
+    "pubDate": "2026-12-20T06:45:00.000Z",
+    "source": "DW English",
+    "category": "国际"
+  },
+  {
+    "title": "腾讯济安指数这次换了谁：第28期名单揭晓",
+    "link": "https://www.tmtpost.com/8246974.html",
+    "description": "行业结构方面，医药生物制造业、电气机械和自动化设备制造业增配较为明显，公用事业、电子元件及电子专用材料制造业相应减配。调样为按规则执行的定期操作，不构成对调入或调出公司的投资评价。",
+    "pubDate": "2026-12-20T05:41:08.000Z",
     "source": "钛媒体",
     "category": "商业"
   },
@@ -2167,14 +2127,6 @@
     "pubDate": "2026-12-20T05:00:02.000Z",
     "source": "FT",
     "category": "财经"
-  },
-  {
-    "title": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
-    "link": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-all-1573-rdf",
-    "description": "Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of Prime Minister Gadi Eisenkot.",
-    "pubDate": "2026-12-20T03:30:00.000Z",
-    "source": "DW English",
-    "category": "国际"
   },
   {
     "title": "預訂假期時你的個人資料有多安全？我們請教了專家",
@@ -2399,5 +2351,53 @@
     "pubDate": "2026-12-10T14:07:34.000Z",
     "source": "Economist",
     "category": "财经"
+  },
+  {
+    "title": "GitHub availability report: November 2026",
+    "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+    "description": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
+    "pubDate": "2026-12-10T01:36:41.000Z",
+    "source": "GitHub Blog",
+    "category": "开发"
+  },
+  {
+    "title": "【风向】反弹看小盘，小盘看增强！“双子星”159680、159552盘中再度跑赢，国泰海通、中金、中泰集体发声！",
+    "link": "https://m.jiemian.com/article/15314447.html",
+    "description": "2026.11.10 11月10日，小盘指数领涨主流规模指数。截至9时40分，中证1000涨1.49%，中证2000涨1.82%，中证1000增强ETF招商(159680)、中证2000增强ETF招商(159552)盘中再度跑赢。 消息面上，多家券商在11月上旬形成罕见的小盘共识。西部证券11月2日《微盘周报》明确指出“现阶段微盘股已处于布局区间”，截至10月30日微盘股扩散指数降至0.01、深度跌破0.1开仓阈值，PB中位数2.05处近5年23.33%分位，并指出2000年以来微盘股11月取得正收益概率76%。国泰海通11月5日指出市值因子估值价差0.76距历史顶部区域1.7至2.6仍有距离",
+    "pubDate": "2026-11-10T02:22:14.000Z",
+    "source": "界面新闻",
+    "category": "商业"
+  },
+  {
+    "title": "美团正式发布 LongCat-2.5：面向智能体任务的原生多模态模型",
+    "link": "https://tech.meituan.com/2026/11/02/Meituan-LongCat-2.5.html",
+    "description": "美团发布 LongCat-2.5，一个面向长程智能体任务的原生多模态模型。模型总参数量为 1.6 万亿，每个 token 激活约 480 亿参数，在 LongCat-2.0 的基础上进一步强化原生视觉理解与智能体编程能力。",
+    "pubDate": "2026-12-20T12:56:22.664Z",
+    "source": "美团技术",
+    "category": "开发"
+  },
+  {
+    "title": "[问与答] 做了个 Daily Games 网页游戏目录，每天挑 5 个小游戏",
+    "link": "https://www.v2ex.com/t/1266094#reply0",
+    "description": "玩完今天的 Wordle，还想再找一题，但不一定还想猜单词。我做了个叫 Daily Games 的网站，把猜词、地理、逻辑、电影、音乐等网页小游戏整理到一起，目前收录了 3600 多款。 首页的 Today’s Five 每天从不同类别挑 5 款。比如用 Globle 猜国家、用 Framed 看一帧画面猜电影，或者用 Spotle 猜音乐人。这组不合口味，可以换一组。每打开一款，首页就会勾掉一项，方便看看今天试过哪些。 想自己慢慢找，也可以按类别逛，或者筛出有每日题的游戏和能连续玩的游戏。有些能直接在站内玩，其余可以从详情页跳到原站。碰到想明天再玩的，点个收藏就能在同一个浏览器里找回来。 D",
+    "pubDate": "2026-12-20T12:46:20.000Z",
+    "source": "V2EX",
+    "category": "开发"
+  },
+  {
+    "title": "谷歌、OpenAI、Anthropic近半年接连出现员工离职情况",
+    "link": "https://www.odaily.news/zh-CN/newsflash/549122",
+    "description": "Odaily星球日报讯 今年 6 月以来，美国谷歌公司、开放人工智能研究中心（OpenAI）和 Anthropic 公司已有 20 多名从事 AI 安全和伦理相关工作的研究人员、工程师及管理人员离职。其中，10 人在辞职时明确表达了对 AI 安全或治理问题的担忧，8 人为从事独立的 AI 安全工作而离职。Anthropic 公司一个安全团队的前负责人乔·本顿在不久前辞职后撰文表示，美国前沿 AI 企业在安全方面投入不足，相关企业应提高透明度，强化安全事件报告制度，并接受独立的安全评估。",
+    "pubDate": "2026-12-20T11:34:36.000Z",
+    "source": "Odaily快讯",
+    "category": "财经"
+  },
+  {
+    "title": "开关帧生成真能提升《失落星船：马拉松》性能，相关正式优化预计明年初上线",
+    "link": "https://www.ithome.com/1/044/809.htm",
+    "description": "IT之家 12 月 20 日消息，Bungie“搜打撤”游戏《失落星船：马拉松》开发团队当地时间 18 日证实， 玩家社区中流传的“启动游戏后开关一次帧生成能提升性能”是真实存在的 。 《失落星船：马拉松》官方 正测试一项可解决该“奇怪”情况背后本质问题的改动 ，让玩家无需反复开关帧生成就能享受到性能上的改进。 此改动预计将作为 2027 年初补丁的一部分上线 。 IT之家注意到，《失落星船：马拉松》在 PC 平台的最低配置要求为 GTX 1050 Ti (4GB) / RX 5500XT (4GB) / A580，推荐配置要求则为 RTX 2060 (6GB) / RX 5700 XT / ",
+    "pubDate": "2026-12-20T11:22:58.000Z",
+    "source": "IT之家",
+    "category": "科技"
   }
 ]
