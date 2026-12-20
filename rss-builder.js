@@ -66,8 +66,6 @@ const FEEDS = [
   { name: 'FT',           url: 'https://www.ft.com/rss/home',                    category: '财经' },
   { name: 'Economist',    url: 'https://www.economist.com/the-world-this-week/rss.xml', category: '财经' },
 
-  // —— 视觉 / 每日一图 ——
-  { name: '维基每日图片', url: 'https://commons.wikimedia.org/w/index.php?title=Special:FeaturedFeeds&feed=potd&feedformat=atom&language=zh', category: '图片', withImage: true },
 ];
 
 const FETCH_TIMEOUT = 15000;
@@ -274,9 +272,60 @@ function balanceBySource(items, maxItems) {
   return out;
 }
 
+// 维基每日图片：FeaturedFeeds 的 RSS 端点在共享 IP 上频繁 429，
+// 改用官方 API 网关，并按维基要求带上可识别的 UA。
+const WIKI_UA = 'YAONET-NewsHub/1.0 (+https://news.yaonet.de5.net)';
+const WIKI_POTD = { name: '维基每日图片', category: '图片' };
+
+async function fetchWikiPotd() {
+  const now = new Date();
+  const y = now.getUTCFullYear();
+  const m = String(now.getUTCMonth() + 1).padStart(2, '0');
+  const d = String(now.getUTCDate()).padStart(2, '0');
+  const api = `https://api.wikimedia.org/feed/v1/wikipedia/zh/featured/${y}/${m}/${d}`;
+
+  for (let attempt = 0; attempt < 3; attempt++) {
+    try {
+      const res = await fetch(api, {
+        headers: { 'User-Agent': WIKI_UA, 'Accept': 'application/json' },
+        signal: AbortSignal.timeout(FETCH_TIMEOUT),
+      });
+      if (res.status === 429 || res.status === 503) {
+        await new Promise(r => setTimeout(r, 3000 * (attempt + 1)));
+        continue;
+      }
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const json = await res.json();
+      const pic = json && json.image;
+      if (!pic) return [];
+      let src = (pic.image && pic.image.source) || (pic.thumbnail && pic.thumbnail.source) || '';
+      if (!src) return [];
+      // 缩略图偏小，换到 1280 宽，体积仍在几百 KB 级
+      src = src.replace(/\/(\d+)px-/, '/1280px-');
+
+      return [{
+        title: truncateByCodePoint(htmlToText(pic.title || '维基每日图片'), 100),
+        link: pic.file_page || 'https://commons.wikimedia.org/wiki/Special:MediaSearch',
+        description: truncateByCodePoint(htmlToText((pic.description && pic.description.text) || ''), 300),
+        pubDate: now.toISOString(),
+        source: WIKI_POTD.name,
+        category: WIKI_POTD.category,
+        image: src,
+      }];
+    } catch (e) {
+      if (attempt === 2) { console.log(`❌ ${WIKI_POTD.name}: ${e.message}`); return []; }
+      await new Promise(r => setTimeout(r, 2000));
+    }
+  }
+  return [];
+}
+
 async function build() {
   console.log(`开始抓取 ${FEEDS.length} 个源...`);
-  const results = await Promise.allSettled(FEEDS.map(f => fetchFeed(f)));
+  const [results, wikiItems] = await Promise.all([
+    Promise.allSettled(FEEDS.map(f => fetchFeed(f))),
+    fetchWikiPotd(),
+  ]);
   const all = [];
   
   results.forEach((r, i) => {
@@ -287,6 +336,11 @@ async function build() {
       console.log(`❌ ${FEEDS[i].name}: ${r.reason}`);
     }
   });
+
+  if (wikiItems.length) {
+    console.log(`✅ ${WIKI_POTD.name}: ${wikiItems.length} 条`);
+    all.push(...wikiItems);
+  }
 
   all.sort((a, b) => new Date(b.pubDate).getTime() - new Date(a.pubDate).getTime());
   const seen = new Set();
