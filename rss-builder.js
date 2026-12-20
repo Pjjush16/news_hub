@@ -1,4 +1,5 @@
 const fs = require('fs');
+const path = require('path');
 const { Parser } = require('htmlparser2');
 const he = require('he');
 
@@ -303,6 +304,29 @@ async function fetchWikiPotd() {
       // 缩略图偏小，换到 1280 宽，体积仍在几百 KB 级
       src = src.replace(/\/(\d+)px-/, '/1280px-');
 
+      // 维基的 upload.wikimedia.org 在国内直连不通，图片必须落到同域，
+      // 否则读者看到的是一张破图。下载到 potd/，posts.json 里写相对路径。
+      let localSrc = src;
+      try {
+        const imgRes = await fetch(src, { headers: { 'User-Agent': WIKI_UA }, signal: AbortSignal.timeout(30000) });
+        if (imgRes.ok) {
+          const ext = ((/\.(jpe?g|png|webp|gif)$/i.exec(new URL(src).pathname) || [])[1] || 'jpg').toLowerCase();
+          const dir = path.join(process.cwd(), 'potd');
+          fs.mkdirSync(dir, { recursive: true });
+          const file = `${y}-${m}-${d}.${ext}`;
+          fs.writeFileSync(path.join(dir, file), Buffer.from(await imgRes.arrayBuffer()));
+          localSrc = `/potd/${file}`;
+          // 只保留最近 7 天，避免仓库无限膨胀
+          const cutoff = Date.now() - 7 * 86400000;
+          for (const f of fs.readdirSync(dir)) {
+            const fp = path.join(dir, f);
+            try { if (fs.statSync(fp).mtimeMs < cutoff) fs.unlinkSync(fp); } catch (e) {}
+          }
+        }
+      } catch (e) {
+        console.log(`⚠️ 每日图片落地失败，退回外链: ${e.message}`);
+      }
+
       // API 返回的是 "File:xxx.jpg" 这种文件名，处理成可读标题
       const rawTitle = String((pic.title || '')).replace(/^File:/i, '').replace(/\.[a-z0-9]{2,5}$/i, '').replace(/_/g, ' ').trim();
       return [{
@@ -312,7 +336,7 @@ async function fetchWikiPotd() {
         pubDate: now.toISOString(),
         source: WIKI_POTD.name,
         category: WIKI_POTD.category,
-        image: src,
+        image: localSrc,
       }];
     } catch (e) {
       if (attempt === 2) { console.log(`❌ ${WIKI_POTD.name}: ${e.message}`); return []; }
