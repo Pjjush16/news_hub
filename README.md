@@ -26,19 +26,25 @@
 
 ## 架构
 
-```mermaid
-flowchart LR
-    RSS["56 个 RSS 源"] --> ACT["GitHub Actions<br/>定时触发"]
-    WIKI["Wikimedia API<br/>每日图片"] --> ACT
-    ACT --> BLD["rss-builder.js<br/>解析 · 清洗 · 去重 · 平衡"]
-    BLD --> POSTS["posts.json<br/>300 条"]
-    BLD --> FEED["feed.xml<br/>订阅源"]
-    BLD --> IMG["potd/<br/>当日图片"]
-    BLD --> REPORT["BUILD_REPORT.md<br/>抓取报告"]
-    POSTS --> PAGES["GitHub Pages"]
-    FEED --> PAGES
-    IMG --> PAGES
-    PAGES --> USER["浏览器 / RSS 阅读器"]
+```text
+[ 56 个 RSS 源 ]        [ Wikimedia 每日图片 ]
+        │                          │
+        └────────────┬─────────────┘
+                     ▼
+        [ GitHub Actions · rss-builder.js ]
+      解析 → 清洗 → 去重 → 排序 → 源间平衡 → 截断
+                     │
+    ┌────────────┬───┴────────┬──────────────────┐
+    ▼            ▼            ▼                  ▼
+posts.json   feed.xml      potd/          BUILD_REPORT.md
+    │            │            │
+    └────────────┴────────────┘
+                 ▼
+          [ GitHub Pages ]
+                 │
+       ┌─────────┴─────────┐
+       ▼                   ▼
+   浏览器              RSS 阅读器
 ```
 
 ## 目录结构
