@@ -303,8 +303,10 @@ async function fetchWikiPotd() {
       // 缩略图偏小，换到 1280 宽，体积仍在几百 KB 级
       src = src.replace(/\/(\d+)px-/, '/1280px-');
 
+      // API 返回的是 "File:xxx.jpg" 这种文件名，处理成可读标题
+      const rawTitle = String((pic.title || '')).replace(/^File:/i, '').replace(/\.[a-z0-9]{2,5}$/i, '').replace(/_/g, ' ').trim();
       return [{
-        title: truncateByCodePoint(htmlToText(pic.title || '维基每日图片'), 100),
+        title: truncateByCodePoint(rawTitle || '维基每日图片', 100),
         link: pic.file_page || 'https://commons.wikimedia.org/wiki/Special:MediaSearch',
         description: truncateByCodePoint(htmlToText((pic.description && pic.description.text) || ''), 300),
         pubDate: now.toISOString(),
