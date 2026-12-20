@@ -5,15 +5,15 @@
     <link>https://news.yaonet.de5.net</link>
     <description>聚合 56 个新闻源，自动去重、按时间排序。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 18:58:13 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 22:04:29 GMT</lastBuildDate>
     <atom:link href="https://news.yaonet.de5.net/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
-      <title><![CDATA[让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践]]></title>
-      <link>https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html</link>
-      <guid isPermaLink="false">https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html</guid>
-      <description><![CDATA[本文分享在服务零售搜索运营 Agent 中引入本体（Ontology）的探索与实践：通过实体、关系与指标口径建模，让 Agent 理解业务数据，能够自主完成取数、异动诊断、归因分析等任务；同时搭建面向长程任务的分层评测体系，以评测驱动本体持续优化。]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:58:02 GMT</pubDate>
+      <title><![CDATA[《Agent评测白皮书》系列02：商家 AI 助手的评测与优化闭环实践]]></title>
+      <link>https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html</link>
+      <guid isPermaLink="false">https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html</guid>
+      <description><![CDATA[本文以商家 AI 助手的巡检任务为贯穿案例，介绍如何构建业务 Benchmark，通过评测器校准和错误分析，同时推动评测体系完善与 Agent 能力提升，并借助图灵支撑持续回归与模型选型，为上述方法在具体业务中的落地提供参考。]]></description>
+      <pubDate>Sun, 20 Dec 2026 22:04:20 GMT</pubDate>
       <category><![CDATA[开发]]></category>
       <source>美团技术</source>
     </item>
@@ -22,7 +22,7 @@
       <link>http://china.chinadaily.com.cn/a/202612/20/WS6b27d595e4b0e14252fd277e.html</link>
       <guid isPermaLink="false">http://china.chinadaily.com.cn/a/202612/20/WS6b27d595e4b0e14252fd277e.html</guid>
       <description><![CDATA[一年一度的中国经济年会，历来是观察来年经济政策走向的重要窗口。12月20日，中央财办分管日常工作的副主任、中央农办主任韩文秀在年会上发表演讲，解读中央经济工作会议精神，传递出更具体、更具操作性的一系列信号。 扩内需 投资于人 破解配套难题 大国经济，内需为主导。我国人均收入、资本存量和发达国家尚有不小差距，扩内需大有空间，但现实中卡点堵点颇多。中央经济工作会议给出了针对性的解决思路。 在今天的中国经济年会上，韩文秀表示，2027年，国家要促进居民增收，特别是提高劳动报酬、居民收入占比，抓到了提振消费的关键点，这一点也特别值得老百姓期待。 针对投资，韩文秀表示，除了109项重大工程和“六张网”之]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:58:00 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 22:04:16 GMT</pubDate>
       <category><![CDATA[新闻]]></category>
       <source>中国日报</source>
     </item>
@@ -30,8 +30,8 @@
       <title><![CDATA[Fanal (Madeira, Portugal), Lorbeerwald -- 2025 -- 1532]]></title>
       <link>https://commons.wikimedia.org/wiki/File:Fanal_(Madeira,_Portugal),_Lorbeerwald_--_2025_--_1532.jpg</link>
       <guid isPermaLink="false">https://commons.wikimedia.org/wiki/File:Fanal_(Madeira,_Portugal),_Lorbeerwald_--_2025_--_1532.jpg</guid>
-      <description><![CDATA[Laurel trees (Ocotea foetens) in the laurel forest “Fanal”, Madeira, Portugal]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:57:58 GMT</pubDate>
+      <description><![CDATA[Ocotea foetens trees in the mist at Fanal, on the island of Madeira, Portugal.]]></description>
+      <pubDate>Sun, 20 Dec 2026 22:04:14 GMT</pubDate>
       <category><![CDATA[图片]]></category>
       <source>维基每日图片</source>
       <media:content url="https://news.yaonet.de5.net/potd/2026-12-20.jpg" medium="image" />
@@ -39,121 +39,166 @@
       <media:copyright url="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</media:copyright>
     </item>
     <item>
-      <title><![CDATA[[宽带症候群] 关于上海精品网的疑问]]></title>
-      <link>https://www.v2ex.com/t/1266084#reply6</link>
-      <guid isPermaLink="false">https://www.v2ex.com/t/1266084#reply6</guid>
-      <description><![CDATA[想问问各位开了精品网的大佬,直接用精品网访问国内 APP 会卡吗,之前有看到说精品网只有访问海外有加速,国内访问还要绕路走骨干网才能访问,延迟还会变高,这是真的吗🫪]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:47:55 GMT</pubDate>
-      <category><![CDATA[开发]]></category>
-      <source>V2EX</source>
-    </item>
-    <item>
-      <title><![CDATA[Australia is being swamped by cyber attacks, but it's far from alone]]></title>
-      <link>https://www.abc.net.au/news/2026-12-21/cyber-attacks-targeting-australia-global-issue/107510270</link>
-      <guid isPermaLink="false">https://www.abc.net.au/news/2026-12-21/cyber-attacks-targeting-australia-global-issue/107510270</guid>
-      <description><![CDATA[With reports of new cyber incidents still coming thick and fast, it can be tempting to wonder why Australian institutions, in particular, are under siege by cyber criminals. The answer may not be what you think.]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:45:53 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>ABC Australia</source>
-    </item>
-    <item>
-      <title><![CDATA[Geneviève Bujold, Actress of Delicacy and Steel, Dies at 84]]></title>
-      <link>https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html</link>
-      <guid isPermaLink="false">https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html</guid>
-      <description><![CDATA[She was nominated for an Oscar for her portrayal of Anne Boleyn in “Anne of the Thousand Days.” She also starred in “King of Hearts” and David Cronenberg’s “Dead Ringers.”]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:45:50 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>NYT World</source>
-    </item>
-    <item>
-      <title><![CDATA[This common mistake could be eating gigabytes of your MacBook's storage]]></title>
-      <link>https://www.engadget.com/2345380/this-common-mistake-could-be-eating-gigabytes-of-your-macbooks-storage/</link>
-      <guid isPermaLink="false">https://www.engadget.com/2345380/this-common-mistake-could-be-eating-gigabytes-of-your-macbooks-storage/</guid>
-      <description><![CDATA[Clear up some space by checking a storage category you might've overlooked.]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:45:00 GMT</pubDate>
-      <category><![CDATA[科技]]></category>
-      <source>Engadget</source>
-    </item>
-    <item>
-      <title><![CDATA[Fijians spared increase in power bills in 2027, inflation remains high]]></title>
-      <link>https://www.rnz.co.nz/news/pacific/3289261/fijians-spared-increase-in-power-bills-in-2027-inflation-remains-high</link>
-      <guid isPermaLink="false">https://www.rnz.co.nz/news/pacific/3289261/fijians-spared-increase-in-power-bills-in-2027-inflation-remains-high</guid>
-      <description><![CDATA[Households and businesses in Fiji will not pay higher electricity bills following a government announcement.]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:40:37 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>RNZ</source>
-    </item>
-    <item>
-      <title><![CDATA[More than 60 Palestinians arrested in Israeli raids on occupied West Bank]]></title>
-      <link>https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss</link>
-      <guid isPermaLink="false">https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss</guid>
-      <description><![CDATA[The arrests coincided with a string of settler attacks across the territory, as France condemns 'acts of terror'.]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:37:44 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>Al Jazeera</source>
-    </item>
-    <item>
-      <title><![CDATA[The underrated pleasures of an internet radio]]></title>
-      <link>https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/</link>
-      <guid isPermaLink="false">https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/</guid>
-      <description><![CDATA[For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:34:00 GMT</pubDate>
-      <category><![CDATA[科技]]></category>
-      <source>TechCrunch</source>
-    </item>
-    <item>
-      <title><![CDATA[美国参议院以50比47票确认4名SEC及CFTC委员，宣誓就职后两机构将恢复两党代表性]]></title>
-      <link>https://www.odaily.news/zh-CN/newsflash/549183</link>
-      <guid isPermaLink="false">https://www.odaily.news/zh-CN/newsflash/549183</guid>
-      <description><![CDATA[Odaily星球日报讯 Fox Business 加密记者在 X 平台发文表示，美国参议院周日凌晨以 50 比 47 票确认 Steven Levine（共和党）和前 CFTC 委员 Kristin Johnson（民主党）出任 SEC 委员，并确认 Nathan Anonick（共和党）和 Matthew Rowland（民主党）出任 CFTC 委员，作为更广泛提名方案的一部分。宣誓就职后，SEC 委员将达 4 人，CFTC 委员将达 3 人，两机构将恢复两党代表性。]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:32:56 GMT</pubDate>
-      <category><![CDATA[财经]]></category>
-      <source>Odaily快讯</source>
-    </item>
-    <item>
-      <title><![CDATA[US intelligence points to Russia in deadly Serbian blast]]></title>
-      <link>https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562?syn-25a6b1a6=1</link>
-      <guid isPermaLink="false">https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562?syn-25a6b1a6=1</guid>
-      <description><![CDATA[Belgrade is reluctant to blame its traditional ally Moscow for the explosion ahead of presidential elections on December 27]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:28:16 GMT</pubDate>
-      <category><![CDATA[财经]]></category>
-      <source>FT</source>
-    </item>
-    <item>
-      <title><![CDATA[Dushanbe World Judo Masters delivers a spectacular finale to 2026]]></title>
-      <link>https://www.euronews.com/2026/12/20/dushanbe-world-judo-masters-delivers-a-spectacular-finale-to-2026</link>
-      <guid isPermaLink="false">https://www.euronews.com/2026/12/20/dushanbe-world-judo-masters-delivers-a-spectacular-finale-to-2026</guid>
-      <description><![CDATA[Goki Tajima and Mizuki Sugimura struck gold for Japan, while Ilia Sulamanidze added another Masters title to his collection. Celia Cancan defeated the reigning world champion, and Muzaffarbek Turoboyev closed the 2026 World Judo Tour with a spectacular ippon.]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:26:39 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>Euronews</source>
-    </item>
-    <item>
-      <title><![CDATA[UK PM Burnham says briefings against King Charles over House of Lords abolition must stop]]></title>
-      <link>https://www.scmp.com/news/world/europe/article/3378777/uk-pm-burnham-says-briefings-against-king-charles-over-house-lords-abolition-must-stop</link>
-      <guid isPermaLink="false">https://www.scmp.com/news/world/europe/article/3378777/uk-pm-burnham-says-briefings-against-king-charles-over-house-lords-abolition-must-stop</guid>
-      <description><![CDATA[UK Prime Minister Andy Burnham’s office has said that “unauthorised briefings” against King Charles must “stop immediately” amid fallout over plans to abolish the House of Lords. Labour leader Burnham announced on Thursday that he wanted to replace parliament’s centuries-old, unelected upper chamber]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:23:43 GMT</pubDate>
+      <title><![CDATA[Artur Ekert on AI, encryption and why quantum computers are so hard to build]]></title>
+      <link>https://www.scmp.com/news/china/science/article/3378431/artur-ekert-ai-encryption-and-why-quantum-computers-are-so-hard-build</link>
+      <guid isPermaLink="false">https://www.scmp.com/news/china/science/article/3378431/artur-ekert-ai-encryption-and-why-quantum-computers-are-so-hard-build</guid>
+      <description><![CDATA[Artur Ekert is a professor of quantum physics at the Mathematical Institute, University of Oxford. As both a physicist and cryptologist, he is known for inventing entanglement-based quantum key distribution, a groundbreaking bridge between fundamental quantum theory and modern cryptography. He serve]]></description>
+      <pubDate>Sun, 20 Dec 2026 22:00:18 GMT</pubDate>
       <category><![CDATA[国际]]></category>
       <source>SCMP</source>
     </item>
     <item>
-      <title><![CDATA[3FS: High Performance Distributed Filesystem]]></title>
-      <link>https://github.com/deepseek-ai/3fs</link>
-      <guid isPermaLink="false">https://github.com/deepseek-ai/3fs</guid>
+      <title><![CDATA[Blind cave shrimp and other strange creatures are hiding underground in WA. How did they get there?]]></title>
+      <link>https://phys.org/news/2026-12-cave-shrimp-strange-creatures-underground.html</link>
+      <guid isPermaLink="false">https://phys.org/news/2026-12-cave-shrimp-strange-creatures-underground.html</guid>
+      <description><![CDATA[If you venture deep into Australian caves, you can find strange creatures very few people ever get to see. You might encounter the ancient blind cave shrimp, Stygiocaris stylifera, or the blind cave eel Ophisternon candidum.]]></description>
+      <pubDate>Sun, 20 Dec 2026 22:00:06 GMT</pubDate>
+      <category><![CDATA[科学]]></category>
+      <source>Phys.org</source>
+    </item>
+    <item>
+      <title><![CDATA[Rare native fish found in Central Otago creek]]></title>
+      <link>https://www.rnz.co.nz/news/regional/3292144/rare-native-fish-found-in-central-otago-creek</link>
+      <guid isPermaLink="false">https://www.rnz.co.nz/news/regional/3292144/rare-native-fish-found-in-central-otago-creek</guid>
+      <description><![CDATA[A new population of rare Clutha flathead galaxias has been found above waterfalls in Tongue Spur Creek.]]></description>
+      <pubDate>Sun, 20 Dec 2026 21:58:25 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>RNZ</source>
+    </item>
+    <item>
+      <title><![CDATA[‘Dune’ director says ‘there’s no AI in the film’]]></title>
+      <link>https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/</link>
+      <guid isPermaLink="false">https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/</guid>
+      <description><![CDATA["If it replaces human creativity, then there's a problem."]]></description>
+      <pubDate>Sun, 20 Dec 2026 21:48:42 GMT</pubDate>
+      <category><![CDATA[科技]]></category>
+      <source>TechCrunch</source>
+    </item>
+    <item>
+      <title><![CDATA[[OpenAI] Claude vs. ChatGPT vs. Gemini 谁在项目跨语言重写方面更优秀一些？]]></title>
+      <link>https://www.v2ex.com/t/1266133#reply2</link>
+      <guid isPermaLink="false">https://www.v2ex.com/t/1266133#reply2</guid>
+      <description><![CDATA[背景：有一个 Java 25 的 项目 ，想要迁移到 Golang（没错，绝对不是 Rust），体量不大但并不是标准的 CRUD 项目（尽管用了些 Spring 的组件）。 结果问题来了：三家的模型在迁移一般 SpringBoot 的标准增删改查的项目的时候都做得相当完美，但碰到我这种野路子项目历史包袱沉重业务逻辑复杂甚至部分功能依赖副作用的场景，就不灵了。 之前试过 GPT-6.2 Astra（当时 6.3 Astra 还没发布）往 Rust 迁移的时候是拉了一坨大的，除了完全不能运行以外，还莫名奇妙吃了 100GB 磁盘空间（似乎是一些依赖和中间产物）。于是完全放弃了 Rust 路线改换 ]]></description>
+      <pubDate>Sun, 20 Dec 2026 21:44:55 GMT</pubDate>
+      <category><![CDATA[开发]]></category>
+      <source>V2EX</source>
+    </item>
+    <item>
+      <title><![CDATA[US Senate passes bills to tighten chip exports after Nvidia scandal]]></title>
+      <link>https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal</link>
+      <guid isPermaLink="false">https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal</guid>
+      <description><![CDATA[The proposed restrictions have exposed divisions in Washington, with lawmakers pushing for tighter controls despite President Donald Trump's support for Nvidia president Jensen Huang.]]></description>
+      <pubDate>Sun, 20 Dec 2026 21:44:04 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>Euronews</source>
+    </item>
+    <item>
+      <title><![CDATA[SpaceX aborts test flight of Starship, largest rocket ever flown]]></title>
+      <link>https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html</link>
+      <guid isPermaLink="false">https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html</guid>
+      <description><![CDATA[SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.]]></description>
+      <pubDate>Sun, 20 Dec 2026 21:30:01 GMT</pubDate>
+      <category><![CDATA[财经]]></category>
+      <source>CNBC</source>
+    </item>
+    <item>
+      <title><![CDATA[Serbia to seek international help over arms factory blast]]></title>
+      <link>https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-rdf</link>
+      <guid isPermaLink="false">https://www.dw.com/en/serbia-to-seek-international-help-over-arms-factory-blast/a-80268491?maca=en-rss-en-all-1573-rdf</guid>
+      <description><![CDATA[Serbia's national security council agreed to "internationalize" the investigation into a deadly blast at an explosives factory, amid reports that US intelligence suspects Russian sabotage.]]></description>
+      <pubDate>Sun, 20 Dec 2026 21:28:00 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>DW English</source>
+    </item>
+    <item>
+      <title><![CDATA[What will the end of the UN mission in Lebanon mean?]]></title>
+      <link>https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss</link>
+      <guid isPermaLink="false">https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss</guid>
+      <description><![CDATA[United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the UN mission in Syria has been extended.]]></description>
+      <pubDate>Sun, 20 Dec 2026 21:16:55 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>Al Jazeera</source>
+    </item>
+    <item>
+      <title><![CDATA[Man critically injured in axe attack north of Sunshine Coast]]></title>
+      <link>https://www.abc.net.au/news/2026-12-21/man-critical-after-gympie-attack/107522618</link>
+      <guid isPermaLink="false">https://www.abc.net.au/news/2026-12-21/man-critical-after-gympie-attack/107522618</guid>
+      <description><![CDATA[A 38-year-old man was flown to a Brisbane hospital with life-threatening injuries to his head, shoulder and arm.]]></description>
+      <pubDate>Sun, 20 Dec 2026 21:13:04 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>ABC Australia</source>
+    </item>
+    <item>
+      <title><![CDATA[Blockaid公布DexFinance攻击者三个Base地址及受害者合约地址]]></title>
+      <link>https://www.odaily.news/zh-CN/newsflash/549194</link>
+      <guid isPermaLink="false">https://www.odaily.news/zh-CN/newsflash/549194</guid>
+      <description><![CDATA[Odaily星球日报讯 据 Blockaid 监测，Blockaid 公布 DexFinance 攻击者在 Base 上的三个地址：0xfa959BbbF772fD5cbe56d840e68ab64820ea1d9F、0x9Bd3fd4Ec268854a4Bbc15845c804e7dCACd7A01、0x4C14FE74CF97dce6d5E3b0A3508588C60D1A98BC。示例利用交易哈希为 0x471688e5fd9eba8fce53f3d012dc05d6213e5a7af0403ff6bb0a0fdc83d84487，受害者合约地址包括 Base 上的 0x99187255]]></description>
+      <pubDate>Sun, 20 Dec 2026 21:09:06 GMT</pubDate>
+      <category><![CDATA[财经]]></category>
+      <source>Odaily快讯</source>
+    </item>
+    <item>
+      <title><![CDATA[Cross Country Checkup: What questions do you have about meal prep and food safety over the holidays?]]></title>
+      <link>https://www.cbc.ca/player/play/9.4228962?cmp=rss</link>
+      <guid isPermaLink="false">https://www.cbc.ca/player/play/9.4228962?cmp=rss</guid>
+      <description><![CDATA[E.coli, Listeria and Salmonella... there's some guests you don't want at the dinner table. What questions do you have about meal prep and food safety?]]></description>
+      <pubDate>Sun, 20 Dec 2026 21:06:00 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>CBC</source>
+    </item>
+    <item>
+      <title><![CDATA[An Unneccessary Number of Alphas]]></title>
+      <link>https://thejpster.org.uk/blog/blog-2026-12-16/</link>
+      <guid isPermaLink="false">https://thejpster.org.uk/blog/blog-2026-12-16/</guid>
       <description><![CDATA[Comments]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:22:56 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 21:04:16 GMT</pubDate>
       <category><![CDATA[开发]]></category>
       <source>Hacker News</source>
     </item>
     <item>
-      <title><![CDATA[Anthropic to block Claude from being used to pretrain new AI models]]></title>
-      <link>https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html</link>
-      <guid isPermaLink="false">https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html</guid>
-      <description><![CDATA[Anthropic has also been closely associated with the AI safety movement since its founding.]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:19:02 GMT</pubDate>
+      <title><![CDATA[5 Apple CarPlay workarounds to try when your iPhone loses service]]></title>
+      <link>https://www.engadget.com/2345313/apple-carplay-workarounds-for-lost-iphone-internet-service/</link>
+      <guid isPermaLink="false">https://www.engadget.com/2345313/apple-carplay-workarounds-for-lost-iphone-internet-service/</guid>
+      <description><![CDATA[There are a few things you can download to your iPhone in case you have to drive somewhere with no cell service. Siri, unfortunately, is mostly a lost cause.]]></description>
+      <pubDate>Sun, 20 Dec 2026 21:00:00 GMT</pubDate>
+      <category><![CDATA[科技]]></category>
+      <source>Engadget</source>
+    </item>
+    <item>
+      <title><![CDATA[Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify]]></title>
+      <link>https://www.bloomberg.com/news/articles/2026-12-20/two-tankers-hit-off-iraq-as-attacks-on-mideast-ships-intensify</link>
+      <guid isPermaLink="false">https://www.bloomberg.com/news/articles/2026-12-20/two-tankers-hit-off-iraq-as-attacks-on-mideast-ships-intensify</guid>
+      <description><![CDATA[Two tankers were struck in a drone attack in Iraq’s territorial waters on Sunday, the latest incident targeting merchant shipping near OPEC’s second-largest producer.]]></description>
+      <pubDate>Sun, 20 Dec 2026 20:36:26 GMT</pubDate>
       <category><![CDATA[财经]]></category>
-      <source>CNBC</source>
+      <source>Bloomberg</source>
+    </item>
+    <item>
+      <title><![CDATA[Is ‘Doomsday’ a big enough hit to save Disney’s ageing Avengers?]]></title>
+      <link>https://www.ft.com/content/a9297b37-50b7-476b-9e6e-a853bba8138c?syn-25a6b1a6=1</link>
+      <guid isPermaLink="false">https://www.ft.com/content/a9297b37-50b7-476b-9e6e-a853bba8138c?syn-25a6b1a6=1</guid>
+      <description><![CDATA[Questions remain over whether the Hollywood studio can continue to rely on revenue from the superhero franchise]]></description>
+      <pubDate>Sun, 20 Dec 2026 20:30:37 GMT</pubDate>
+      <category><![CDATA[财经]]></category>
+      <source>FT</source>
+    </item>
+    <item>
+      <title><![CDATA[A Deadly Virus Nears a Megacity]]></title>
+      <link>https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html</link>
+      <guid isPermaLink="false">https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html</guid>
+      <description><![CDATA[Militia violence, fear and fleeing medics have crippled the Ebola response in eastern Congo. Now, the virus has reached a busy trade route to 17 million people in the capital.]]></description>
+      <pubDate>Sun, 20 Dec 2026 20:22:25 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>NYT World</source>
+    </item>
+    <item>
+      <title><![CDATA[Macron expected to visit French UN peacekeepers in Lebanon on Monday]]></title>
+      <link>https://www.france24.com/en/middle-east/20261220-macron-expected-to-visit-french-un-peacekeepers-in-lebanon-on-monday</link>
+      <guid isPermaLink="false">https://www.france24.com/en/middle-east/20261220-macron-expected-to-visit-french-un-peacekeepers-in-lebanon-on-monday</guid>
+      <description><![CDATA[France's President Emmanuel Macron is expected to travel to Lebanon on Monday to visit French soldiers serving the UNIFIL peacekeeping force, according to a source familiar with the matter. The trip, which has not been officially confirmed, comes after the UN adopted a French-sponsored resolution au]]></description>
+      <pubDate>Sun, 20 Dec 2026 20:05:02 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>France 24</source>
     </item>
     <item>
       <title><![CDATA[French police arrest hundreds as mass protests disrupt Christmas season]]></title>
@@ -174,15 +219,6 @@
       <source>The Verge</source>
     </item>
     <item>
-      <title><![CDATA[Spotted lanternfly whips its sticky waste away with a built-in catapult]]></title>
-      <link>https://phys.org/news/2026-12-lanternfly-sticky-built-catapult.html</link>
-      <guid isPermaLink="false">https://phys.org/news/2026-12-lanternfly-sticky-built-catapult.html</guid>
-      <description><![CDATA[The spotted lanternfly, one of the most wanted invasive insects in the United States, has a remarkable way of peeing. By whipping an appendage on its behind with greater acceleration than a cheetah can muster in a sprint, the bug uses a mechanism similar to a catapult to fling its sticky liquid wast]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:00:03 GMT</pubDate>
-      <category><![CDATA[科学]]></category>
-      <source>Phys.org</source>
-    </item>
-    <item>
       <title><![CDATA[Tens of thousands of Hezbollah supporters stage mass protest in central Beirut]]></title>
       <link>https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&amp;amp;at_campaign=rss</link>
       <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&amp;amp;at_campaign=rss</guid>
@@ -192,22 +228,13 @@
       <source>BBC World</source>
     </item>
     <item>
-      <title><![CDATA[Drone strikes kill dozens in Sudan displacement camp, UN says]]></title>
-      <link>https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says</link>
-      <guid isPermaLink="false">https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says</guid>
-      <description><![CDATA[Drone strikes on a displacement camp near the Sudanese city of Nyala reportedly killed dozens of people, including several children, the United Nations said on Sunday. Nyala, the capital of Sudan's South Darfur state, is controlled by the paramilitary Rapid Support Forces (RSF) and has come under re]]></description>
-      <pubDate>Sun, 20 Dec 2026 17:53:47 GMT</pubDate>
+      <title><![CDATA[One dead and several injured as gunfire breaks out after pro-Hezbollah rally in Lebanon]]></title>
+      <link>https://news.sky.com/story/one-dead-and-several-injured-as-gunfire-breaks-out-after-pro-hezbollah-rally-in-lebanon-13626239</link>
+      <guid isPermaLink="false">https://news.sky.com/story/one-dead-and-several-injured-as-gunfire-breaks-out-after-pro-hezbollah-rally-in-lebanon-13626239</guid>
+      <description><![CDATA[One person was killed and several others injured when gunfire broke out shortly after a pro-Hezbollah mass protest in Lebanon.]]></description>
+      <pubDate>Sun, 20 Dec 2026 17:57:00 GMT</pubDate>
       <category><![CDATA[国际]]></category>
-      <source>France 24</source>
-    </item>
-    <item>
-      <title><![CDATA[Second teen charged with murder of Toronto musician during home invasion: police]]></title>
-      <link>https://www.cbc.ca/news/canada/toronto/2nd-youth-charged-toronto-home-invasion-musician-killed-9.7469620?cmp=rss</link>
-      <guid isPermaLink="false">https://www.cbc.ca/news/canada/toronto/2nd-youth-charged-toronto-home-invasion-musician-killed-9.7469620?cmp=rss</guid>
-      <description><![CDATA[A 16-year-old boy has been arrested in connection with the death of a 39-year-old musician, who was killed during a midtown Toronto home invasion last month, police say.]]></description>
-      <pubDate>Sun, 20 Dec 2026 17:41:30 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>CBC</source>
+      <source>Sky News</source>
     </item>
     <item>
       <title><![CDATA[AMD板卡合作伙伴暂缓RX 9000系列涨价 调价或推迟至2027年1月]]></title>
@@ -217,15 +244,6 @@
       <pubDate>Sun, 20 Dec 2026 17:35:24 GMT</pubDate>
       <category><![CDATA[科技]]></category>
       <source>cnBeta</source>
-    </item>
-    <item>
-      <title><![CDATA[Bookmarked: News Stories On Our Reading List]]></title>
-      <link>https://www.bloomberg.com/news/videos/2026-12-20/bookmarked-news-stories-on-our-reading-list-video</link>
-      <guid isPermaLink="false">https://www.bloomberg.com/news/videos/2026-12-20/bookmarked-news-stories-on-our-reading-list-video</guid>
-      <description><![CDATA[Declining mistletoe sales in the UK, L’Oréal’s expansion into cosmetic injectables, American Airlines’ plans for a new entry-level loyalty tier and a recent outage at restaurant reservation platform Resy. Join hosts David Gura, Christina Ruffini and Lisa Mateo on Bloomberg This Weekend for Bookmarke]]></description>
-      <pubDate>Sun, 20 Dec 2026 17:01:56 GMT</pubDate>
-      <category><![CDATA[财经]]></category>
-      <source>Bloomberg</source>
     </item>
     <item>
       <title><![CDATA[Epic 喜加一：《Graveyard Keeper》游戏免费领取]]></title>
@@ -244,15 +262,6 @@
       <pubDate>Sun, 20 Dec 2026 15:47:31 GMT</pubDate>
       <category><![CDATA[科技]]></category>
       <source>Solidot</source>
-    </item>
-    <item>
-      <title><![CDATA[Lebanon: Hezbollah stages large anti-government protest in Beirut]]></title>
-      <link>https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf</link>
-      <guid isPermaLink="false">https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf</guid>
-      <description><![CDATA[The Iran-backed group is resisting government moves to disarm it. Two people were reportedly killed and several were injured after gunfire at the end of the rally.]]></description>
-      <pubDate>Sun, 20 Dec 2026 15:40:00 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>DW English</source>
     </item>
     <item>
       <title><![CDATA[French teenagers arrested over thwarted terror attack on Mélenchon’s party HQ]]></title>
@@ -303,7 +312,7 @@
       <title><![CDATA[What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.]]></title>
       <link>https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/</link>
       <guid isPermaLink="false">https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/</guid>
-      <description><![CDATA[Average global surface air temperature for an entire month was more than 2° Celsius.]]></description>
+      <description><![CDATA[Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.]]></description>
       <pubDate>Sun, 20 Dec 2026 12:05:36 GMT</pubDate>
       <category><![CDATA[科技]]></category>
       <source>Ars Technica</source>
@@ -316,15 +325,6 @@
       <pubDate>Sun, 20 Dec 2026 10:52:33 GMT</pubDate>
       <category><![CDATA[开发]]></category>
       <source>阮一峰</source>
-    </item>
-    <item>
-      <title><![CDATA[Flash flooding fuelled by powerful El Nino kills 12 in Ecuador]]></title>
-      <link>https://news.sky.com/story/flash-flooding-fuelled-by-powerful-el-nino-kills-12-along-ecuadors-coast-13626015</link>
-      <guid isPermaLink="false">https://news.sky.com/story/flash-flooding-fuelled-by-powerful-el-nino-kills-12-along-ecuadors-coast-13626015</guid>
-      <description><![CDATA[At least 12 people have died and rescuers continue to search for the dozens missing after intense flooding hit the western Ecuadorian coast, fuelled by a particularly powerful El Nino.]]></description>
-      <pubDate>Sun, 20 Dec 2026 10:18:00 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>Sky News</source>
     </item>
     <item>
       <title><![CDATA[日本批准大幅增加防衛開支 稱面臨「強烈危機感」]]></title>
@@ -480,11 +480,11 @@
       <source>界面新闻</source>
     </item>
     <item>
-      <title><![CDATA[从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践]]></title>
-      <link>https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html</link>
-      <guid isPermaLink="false">https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html</guid>
-      <description><![CDATA[美团 AIDE 将跨多个系统的数据研发工作组织为面向 Agent 的流程，把平台工具、开发规范与业务知识用于需求澄清、方案设计、开发、测试和上线。知识库中的语义层按业务域组织术语、指标口径、实体关系和资产映射，为 Agent 理解业务、选择资产提供依据。数据开发人员的经验经过确认后沉淀，日常反馈与评测用于更新知识和召回策略。任务执行中，业务判断和关键变更保留人工确认，权限、安全与运行状态由平台校验。]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:58:02 GMT</pubDate>
+      <title><![CDATA[美团 LongCat-2.5 正式开源：从看见，到抵达]]></title>
+      <link>https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html</link>
+      <guid isPermaLink="false">https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html</guid>
+      <description><![CDATA[美团正式开源 LongCat-2.5，采用MIT协议，支持商用推理部署与二次训练，无需额外授权。]]></description>
+      <pubDate>Sun, 20 Dec 2026 22:04:20 GMT</pubDate>
       <category><![CDATA[开发]]></category>
       <source>美团技术</source>
     </item>
@@ -493,108 +493,171 @@
       <link>http://china.chinadaily.com.cn/a/202612/20/WS6b27d4f2e4b0e14252fd2772.html</link>
       <guid isPermaLink="false">http://china.chinadaily.com.cn/a/202612/20/WS6b27d4f2e4b0e14252fd2772.html</guid>
       <description><![CDATA[【责任编辑：李朋辉】]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:58:00 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 22:04:16 GMT</pubDate>
       <category><![CDATA[新闻]]></category>
       <source>中国日报</source>
     </item>
     <item>
-      <title><![CDATA[Fake invoices, sexual harassment, drug deals on 'Uber' for disability]]></title>
-      <link>https://www.abc.net.au/news/2026-12-21/disability-support-work-app-mable-financial-safety-concerns/107448526</link>
-      <guid isPermaLink="false">https://www.abc.net.au/news/2026-12-21/disability-support-work-app-mable-financial-safety-concerns/107448526</guid>
-      <description><![CDATA[Mable is an app used to help people find support workers, but there are concerns about its financial rules and safety supports ahead of a possible stock market listing.]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:43:38 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>ABC Australia</source>
+      <title><![CDATA[Machine learning finds thousands of previously undetected earthquakes off Puerto Rico]]></title>
+      <link>https://phys.org/news/2026-12-machine-thousands-previously-undetected-earthquakes.html</link>
+      <guid isPermaLink="false">https://phys.org/news/2026-12-machine-thousands-previously-undetected-earthquakes.html</guid>
+      <description><![CDATA[An SMU-led research team has more than doubled the number of earthquakes detected in a seismically active zone north of Puerto Rico and the Virgin Islands by combining several existing machine learning tools. Many of the earthquakes were small. The results reveal a gap in deeper seismicity that sugg]]></description>
+      <pubDate>Sun, 20 Dec 2026 22:00:02 GMT</pubDate>
+      <category><![CDATA[科学]]></category>
+      <source>Phys.org</source>
     </item>
     <item>
-      <title><![CDATA[How Pride and Politics Contributed to Nepal’s Flood Catastrophe]]></title>
-      <link>https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html</link>
-      <guid isPermaLink="false">https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html</guid>
-      <description><![CDATA[A Times investigation found that Nepal rejected help for days, while China did not respond to a request for information before the flood killed thousands.]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:41:30 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>NYT World</source>
-    </item>
-    <item>
-      <title><![CDATA[Pacific races to find drought-proof crops before the next El Niño]]></title>
-      <link>https://www.rnz.co.nz/news/pacific/3289260/pacific-races-to-find-drought-proof-crops-before-the-next-el-nino</link>
-      <guid isPermaLink="false">https://www.rnz.co.nz/news/pacific/3289260/pacific-races-to-find-drought-proof-crops-before-the-next-el-nino</guid>
-      <description><![CDATA[The Pacific Community (SPC) is testing crop varieties that could survive future droughts.]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:40:37 GMT</pubDate>
+      <title><![CDATA[More than $2.3 million spent on retail crime advisory group, chair invoices for $420,000]]></title>
+      <link>https://www.rnz.co.nz/news/politics/3268502/more-than-2-point-3-million-spent-on-retail-crime-advisory-group-chair-invoices-for-420-000</link>
+      <guid isPermaLink="false">https://www.rnz.co.nz/news/politics/3268502/more-than-2-point-3-million-spent-on-retail-crime-advisory-group-chair-invoices-for-420-000</guid>
+      <description><![CDATA[The Ministerial Advisory Group for Victims of Retail Crime wrapped up four months early in May, and under budget, but the amount spent on it has still raised eyebrows.]]></description>
+      <pubDate>Sun, 20 Dec 2026 21:58:20 GMT</pubDate>
       <category><![CDATA[国际]]></category>
       <source>RNZ</source>
     </item>
     <item>
-      <title><![CDATA[Manchester United go bottom of Premier League table after defeat to Arsenal]]></title>
-      <link>https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss</link>
-      <guid isPermaLink="false">https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss</guid>
-      <description><![CDATA[Arsenal beat Manchester United 3-2 for a six-point lead at the top of the league as Pochettino's side sink.]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:33:17 GMT</pubDate>
+      <title><![CDATA[Fuel leak halts launch countdown for SpaceX’s supersized Starship]]></title>
+      <link>https://www.scmp.com/news/world/united-states-canada/article/3378780/fuel-leak-halts-launch-countdown-spacexs-supersized-starship</link>
+      <guid isPermaLink="false">https://www.scmp.com/news/world/united-states-canada/article/3378780/fuel-leak-halts-launch-countdown-spacexs-supersized-starship</guid>
+      <description><![CDATA[A fuel leak foiled SpaceX’s attempt to launch its Starship rocket on Sunday afternoon. The world’s biggest and most powerful rocket was almost half-fuelled when leaking ground equipment at the Texas base automatically halted the countdown. Overcast skies may have prompted a delay anyway. SpaceX said]]></description>
+      <pubDate>Sun, 20 Dec 2026 21:54:25 GMT</pubDate>
       <category><![CDATA[国际]]></category>
-      <source>Al Jazeera</source>
+      <source>SCMP</source>
     </item>
     <item>
-      <title><![CDATA[Blockaid公布BNB Chain上MYTH攻击事件攻击者地址、示例交易及受害者金库]]></title>
-      <link>https://www.odaily.news/zh-CN/newsflash/549182</link>
-      <guid isPermaLink="false">https://www.odaily.news/zh-CN/newsflash/549182</guid>
-      <description><![CDATA[Odaily星球日报讯 据 Blockaid 监测，Blockaid 公布的 BNB Chain 上 MYTH 攻击事件攻击者地址之一为 BSC 地址 0x8578...36B7，示例利用交易哈希为 0x883f...0262，受害者金库地址为 BSC 地址 0x6bBC...6335。]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:31:16 GMT</pubDate>
-      <category><![CDATA[财经]]></category>
-      <source>Odaily快讯</source>
-    </item>
-    <item>
-      <title><![CDATA[[OpenAI] 让 Astra 审核一个大型代码库，每一轮都可以找出新的 P2 P3 问题，你遇到这种情况你怎么办？]]></title>
-      <link>https://www.v2ex.com/t/1266111#reply13</link>
-      <guid isPermaLink="false">https://www.v2ex.com/t/1266111#reply13</guid>
-      <description><![CDATA[]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:30:00 GMT</pubDate>
+      <title><![CDATA[[推广] [产品自荐] XClaude 独享 VPS ¥238/月起，支持 Magpie 代理（Proxy）、网页版和桌面端，另有 Mac mini 租用]]></title>
+      <link>https://www.v2ex.com/t/1266137#reply0</link>
+      <guid isPermaLink="false">https://www.v2ex.com/t/1266137#reply0</guid>
+      <description><![CDATA[XClaude 独享 VPS｜圣诞月付价 Pro 1X ¥238 / 月起 （原价 ¥249） Max 5X ¥919 / 月起 （原价 ¥959） Ultra 10X ¥1,899 / 月起 （原价 ¥2,065） 截至 2026 年 12 月 26 日 23:59（北京时间） 。以上为新客户选整台 1 核 1 GB VPS 的月付起价，升级配置另计，老客户按原约定执行。 大家好，我们是 XClaude 团队。上面的三档价格都包含整台 VPS、独享 Claude 账号、XClaude 工作台和中文配置支持。 Claude Code 怎么用？ Magpie 代理（Proxy）模式 ：项目留在自]]></description>
+      <pubDate>Sun, 20 Dec 2026 21:38:20 GMT</pubDate>
       <category><![CDATA[开发]]></category>
       <source>V2EX</source>
     </item>
     <item>
-      <title><![CDATA[3 ways to reduce cord clutter in your car]]></title>
-      <link>https://www.engadget.com/2337875/car-cord-clutter-management-tips/</link>
-      <guid isPermaLink="false">https://www.engadget.com/2337875/car-cord-clutter-management-tips/</guid>
-      <description><![CDATA[You can tell a lot about a person by how organized the inside of their car is. Here are some ways to make a more put-together first impression.]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:30:00 GMT</pubDate>
-      <category><![CDATA[科技]]></category>
-      <source>Engadget</source>
+      <title><![CDATA[Government takes $500 from man's bank account to pay someone else's fine]]></title>
+      <link>https://www.abc.net.au/news/2026-12-21/wa-govt-takes-record-amount-from-bank-accounts-for-unpaid-fines/107513824</link>
+      <guid isPermaLink="false">https://www.abc.net.au/news/2026-12-21/wa-govt-takes-record-amount-from-bank-accounts-for-unpaid-fines/107513824</guid>
+      <description><![CDATA[The WA government seizes $2.3 million people's bank accounts without their permission for unpaid fines — more than double the amount taken in the previous year. But what happens when they get it wrong?]]></description>
+      <pubDate>Sun, 20 Dec 2026 21:11:22 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>ABC Australia</source>
     </item>
     <item>
-      <title><![CDATA[3 big things we're watching in the holiday-shortened trading week ahead]]></title>
-      <link>https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html</link>
-      <guid isPermaLink="false">https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html</guid>
-      <description><![CDATA[The Fed's preferred inflation gauge is due out. Plus, we'll get updates on the housing and labor markets.]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:18:35 GMT</pubDate>
+      <title><![CDATA[DexFinance在Base、Arbitrum和Robinhood Chain遭攻击，约120万美元用户LP仓位被转至攻击者钱包]]></title>
+      <link>https://www.odaily.news/zh-CN/newsflash/549193</link>
+      <guid isPermaLink="false">https://www.odaily.news/zh-CN/newsflash/549193</guid>
+      <description><![CDATA[Odaily星球日报讯 据 Blockaid 监测，DexFinance 在 Base、Arbitrum 和 Robinhood Chain 上正遭遇持续攻击。各链上 DexFi 用户金库背后的 beacon 已被升级为攻击者代码，该代码将用户的 Uniswap V3 和 Aerodrome LP 仓位紧急转出至一个攻击者钱包。目前约 120 万美元以上的用户 LP 仓位已被提取，攻击仍在持续。]]></description>
+      <pubDate>Sun, 20 Dec 2026 21:08:47 GMT</pubDate>
       <category><![CDATA[财经]]></category>
-      <source>CNBC</source>
+      <source>Odaily快讯</source>
     </item>
     <item>
-      <title><![CDATA[A 17 year old macOS bug]]></title>
-      <link>https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug</link>
-      <guid isPermaLink="false">https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug</guid>
-      <description><![CDATA[Comments]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:11:16 GMT</pubDate>
-      <category><![CDATA[开发]]></category>
-      <source>Hacker News</source>
+      <title><![CDATA[US Senate passes new chip export controls]]></title>
+      <link>https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/</link>
+      <guid isPermaLink="false">https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/</guid>
+      <description><![CDATA[The House could take up the bill on Monday.]]></description>
+      <pubDate>Sun, 20 Dec 2026 21:05:06 GMT</pubDate>
+      <category><![CDATA[科技]]></category>
+      <source>TechCrunch</source>
     </item>
     <item>
-      <title><![CDATA[Drone strike halts oil pumping in Basra as IRGC reports tanker blasts in the Strait of Hormuz]]></title>
-      <link>https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor</link>
-      <guid isPermaLink="false">https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor</guid>
-      <description><![CDATA[Crude oil pumping in Basra was temporarily suspended after a drone struck a tanker in Iraqi waters, with debris hitting a second vessel. Separately, Iran’s Revolutionary Guards reported explosions and fires on two other tankers in the Strait of Hormuz.]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:04:32 GMT</pubDate>
+      <title><![CDATA[France to levy new €1.07 tax on Paris-CDG flights to fund CDG Express rail link]]></title>
+      <link>https://www.euronews.com/2026/12/20/france-to-levy-new-107-tax-on-paris-cdg-flights-to-fund-cdg-express-rail-link</link>
+      <guid isPermaLink="false">https://www.euronews.com/2026/12/20/france-to-levy-new-107-tax-on-paris-cdg-flights-to-fund-cdg-express-rail-link</guid>
+      <description><![CDATA[From 1 April 2027, passengers on flights to or from Paris-Charles de Gaulle will pay a €1.07 tax to help finance a new rail link to the city centre.]]></description>
+      <pubDate>Sun, 20 Dec 2026 20:55:31 GMT</pubDate>
       <category><![CDATA[国际]]></category>
       <source>Euronews</source>
     </item>
     <item>
-      <title><![CDATA[In vivo phage display uncovers distinct peptide organization in whole organs and tissues]]></title>
-      <link>https://phys.org/news/2026-12-vivo-phage-display-uncovers-distinct.html</link>
-      <guid isPermaLink="false">https://phys.org/news/2026-12-vivo-phage-display-uncovers-distinct.html</guid>
-      <description><![CDATA[Peptides are naturally occurring chains of amino acids that can be used to treat various diseases. The discovery of new peptides facilitates the development of new therapies, and research has usually focused on identifying individual sequences recovered from target organs.]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:00:01 GMT</pubDate>
-      <category><![CDATA[科学]]></category>
-      <source>Phys.org</source>
+      <title><![CDATA[Iskierka – programming language for synthetic data generation]]></title>
+      <link>https://github.com/wojfil/iskierka</link>
+      <guid isPermaLink="false">https://github.com/wojfil/iskierka</guid>
+      <description><![CDATA[Comments]]></description>
+      <pubDate>Sun, 20 Dec 2026 20:53:11 GMT</pubDate>
+      <category><![CDATA[开发]]></category>
+      <source>Hacker News</source>
+    </item>
+    <item>
+      <title><![CDATA[Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war]]></title>
+      <link>https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss</link>
+      <guid isPermaLink="false">https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss</guid>
+      <description><![CDATA[Jerusalem's Latin Patriarch Cardinal Pizzaballa led Gaza's pre-Christmas Mass.]]></description>
+      <pubDate>Sun, 20 Dec 2026 20:47:08 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>Al Jazeera</source>
+    </item>
+    <item>
+      <title><![CDATA[Apple's iOS won't autocorrect certain words and phrases for you — here's why]]></title>
+      <link>https://www.engadget.com/2345327/why-apple-ios-wont-autocorrect-certain-words-phrases-gray-list/</link>
+      <guid isPermaLink="false">https://www.engadget.com/2345327/why-apple-ios-wont-autocorrect-certain-words-phrases-gray-list/</guid>
+      <description><![CDATA[A researcher found a secret list inside iOS that keeps your iPhone from predicting certain words and phrases. Here's what we know about it so far.]]></description>
+      <pubDate>Sun, 20 Dec 2026 20:30:00 GMT</pubDate>
+      <category><![CDATA[科技]]></category>
+      <source>Engadget</source>
+    </item>
+    <item>
+      <title><![CDATA[Israel Gives Hamas Three Months to Disarm or Face Action]]></title>
+      <link>https://www.bloomberg.com/news/articles/2026-12-20/israel-gives-hamas-three-months-to-disarm-or-face-action</link>
+      <guid isPermaLink="false">https://www.bloomberg.com/news/articles/2026-12-20/israel-gives-hamas-three-months-to-disarm-or-face-action</guid>
+      <description><![CDATA[Israeli Defense Minister Avigdor Liberman gave Hamas three months to disarm itself or face potential military action.]]></description>
+      <pubDate>Sun, 20 Dec 2026 20:23:06 GMT</pubDate>
+      <category><![CDATA[财经]]></category>
+      <source>Bloomberg</source>
+    </item>
+    <item>
+      <title><![CDATA[Senate approves AI chip export control bills amid Nvidia scandal, sends to House]]></title>
+      <link>https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html</link>
+      <guid isPermaLink="false">https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html</guid>
+      <description><![CDATA[The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act]]></description>
+      <pubDate>Sun, 20 Dec 2026 20:06:14 GMT</pubDate>
+      <category><![CDATA[财经]]></category>
+      <source>CNBC</source>
+    </item>
+    <item>
+      <title><![CDATA[Avengers: Doomsday sets film box office record despite bad reviews]]></title>
+      <link>https://www.cbc.ca/news/entertainment/avengers-doomsday-dune-part-three-box-office-record-9.7469680?cmp=rss</link>
+      <guid isPermaLink="false">https://www.cbc.ca/news/entertainment/avengers-doomsday-dune-part-three-box-office-record-9.7469680?cmp=rss</guid>
+      <description><![CDATA[Marvel's Avengers: Doomsday shrugged off poor reviews to notch the highest-grossing opening of all time, collecting $365 million US in North American theatres and combining with Dune: Part Three to set a record for weekend moviegoing.]]></description>
+      <pubDate>Sun, 20 Dec 2026 19:55:57 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>CBC</source>
+    </item>
+    <item>
+      <title><![CDATA[Hizbollah supporters mobilise in central Beirut, deepening government stand-off]]></title>
+      <link>https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a?syn-25a6b1a6=1</link>
+      <guid isPermaLink="false">https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a?syn-25a6b1a6=1</guid>
+      <description><![CDATA[One man was killed after a gunman opened fire on the Iran-backed militant group’s followers]]></description>
+      <pubDate>Sun, 20 Dec 2026 19:36:20 GMT</pubDate>
+      <category><![CDATA[财经]]></category>
+      <source>FT</source>
+    </item>
+    <item>
+      <title><![CDATA[Ukrainian Holodomor survivor, 102, remembers losing family to famine]]></title>
+      <link>https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf</link>
+      <guid isPermaLink="false">https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-rdf</guid>
+      <description><![CDATA[It's been more than 90 years since the Holodomor in Ukraine, a famine that killed almost 4 million people. Mykhailo Rudenko, 102, can still recall the hunger and death, and how his family only just survived.]]></description>
+      <pubDate>Sun, 20 Dec 2026 19:05:00 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>DW English</source>
+    </item>
+    <item>
+      <title><![CDATA[Geneviève Bujold, Actress of Delicacy and Steel, Dies at 84]]></title>
+      <link>https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html</link>
+      <guid isPermaLink="false">https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html</guid>
+      <description><![CDATA[She was nominated for an Oscar for her portrayal of Anne Boleyn in “Anne of the Thousand Days.” She also starred in “King of Hearts” and David Cronenberg’s “Dead Ringers.”]]></description>
+      <pubDate>Sun, 20 Dec 2026 18:45:50 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>NYT World</source>
+    </item>
+    <item>
+      <title><![CDATA[Drone strikes kill dozens in Sudan displacement camp, UN says]]></title>
+      <link>https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says</link>
+      <guid isPermaLink="false">https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says</guid>
+      <description><![CDATA[Drone strikes on a displacement camp near the Sudanese city of Nyala reportedly killed dozens of people, including several children, the United Nations said on Sunday. Nyala, the capital of Sudan's South Darfur state, is controlled by the paramilitary Rapid Support Forces (RSF) and has come under re]]></description>
+      <pubDate>Sun, 20 Dec 2026 17:53:47 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>France 24</source>
     </item>
     <item>
       <title><![CDATA[微软力推8GB内存Windows 11笔记本 称多任务最高快40% 网友不买账]]></title>
@@ -615,33 +678,6 @@
       <source>Washington Post</source>
     </item>
     <item>
-      <title><![CDATA[US Senate passes chip export restrictions in wake of Nvidia scandal]]></title>
-      <link>https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal</link>
-      <guid isPermaLink="false">https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal</guid>
-      <description><![CDATA[US senators on Sunday passed three bills aimed at tightening controls on chip exports in the wake of the Nvidia scandal, risking retaliation from China and a fresh flare-up in trade tensions between the two powers. The legislation has also raised concerns among Washington’s allies, some of which wou]]></description>
-      <pubDate>Sun, 20 Dec 2026 17:31:13 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>SCMP</source>
-    </item>
-    <item>
-      <title><![CDATA[Timothée Chalamet closes SNL with a plea for AI guardrails]]></title>
-      <link>https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/</link>
-      <guid isPermaLink="false">https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/</guid>
-      <description><![CDATA[Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.]]></description>
-      <pubDate>Sun, 20 Dec 2026 17:26:34 GMT</pubDate>
-      <category><![CDATA[科技]]></category>
-      <source>TechCrunch</source>
-    </item>
-    <item>
-      <title><![CDATA[Local governments in Upstate New York sue Trump over Lake Ontario name change]]></title>
-      <link>https://www.cbc.ca/news/world/rochester-monroe-county-sue-trump-lake-ontario-9.7469589?cmp=rss</link>
-      <guid isPermaLink="false">https://www.cbc.ca/news/world/rochester-monroe-county-sue-trump-lake-ontario-9.7469589?cmp=rss</guid>
-      <description><![CDATA[The City of Rochester and Monroe County in upstate New York sued U.S. President Donald Trump on Friday over his decision to change the name of Lake Ontario to Lake America, alleging the move has harmed the region financially and is a sign of "blatant disrespect" toward Indigenous people.]]></description>
-      <pubDate>Sun, 20 Dec 2026 17:26:14 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>CBC</source>
-    </item>
-    <item>
       <title><![CDATA[First Lady Melania Trump calls Republican's Epstein allegations 'lies']]></title>
       <link>https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&amp;amp;at_campaign=rss</link>
       <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&amp;amp;at_campaign=rss</guid>
@@ -651,24 +687,6 @@
       <source>BBC World</source>
     </item>
     <item>
-      <title><![CDATA[JD Vance Criticized for Midterm Losses, Market Looking Ahead for 2027]]></title>
-      <link>https://www.bloomberg.com/news/videos/2026-12-20/bloomberg-this-weekend-12-20-2026-video</link>
-      <guid isPermaLink="false">https://www.bloomberg.com/news/videos/2026-12-20/bloomberg-this-weekend-12-20-2026-video</guid>
-      <description><![CDATA[The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by Jorge Perez, Related Group, Founding Executive Chairman, Tony Crescenzi, Executive VP and Generalis]]></description>
-      <pubDate>Sun, 20 Dec 2026 17:00:29 GMT</pubDate>
-      <category><![CDATA[财经]]></category>
-      <source>Bloomberg</source>
-    </item>
-    <item>
-      <title><![CDATA[Shots fired at Hezbollah supporters in Beirut, at least 1 killed]]></title>
-      <link>https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed</link>
-      <guid isPermaLink="false">https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed</guid>
-      <description><![CDATA[Shots fired at Hezbollah supporters returning from a mass protest against Lebanon's authorities in Beirut killed at least one person on Sunday.]]></description>
-      <pubDate>Sun, 20 Dec 2026 15:37:00 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>France 24</source>
-    </item>
-    <item>
       <title><![CDATA[独立游戏《酒鬼女神的酒诡》销量突破 300 万，开发者称没有发布付费 DLC 的计划]]></title>
       <link>https://www.ithome.com/1/044/840.htm</link>
       <guid isPermaLink="false">https://www.ithome.com/1/044/840.htm</guid>
@@ -676,15 +694,6 @@
       <pubDate>Sun, 20 Dec 2026 15:23:06 GMT</pubDate>
       <category><![CDATA[科技]]></category>
       <source>IT之家</source>
-    </item>
-    <item>
-      <title><![CDATA[Israel: Eisenkot 'won't surrender' after violent far-right protests]]></title>
-      <link>https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf</link>
-      <guid isPermaLink="false">https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf</guid>
-      <description><![CDATA[Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of current PM Gadi Eisenkot. The new PM says he "will not surrender" to violence.]]></description>
-      <pubDate>Sun, 20 Dec 2026 15:15:00 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>DW English</source>
     </item>
     <item>
       <title><![CDATA[伊朗以暴力和裸露为由禁售 GTA 6]]></title>
@@ -714,15 +723,6 @@
       <source>DW 中文</source>
     </item>
     <item>
-      <title><![CDATA[The economics of Manchester United’s decline]]></title>
-      <link>https://www.ft.com/content/b63daae0-adcd-47b0-85c7-ae3bd61925f7?syn-25a6b1a6=1</link>
-      <guid isPermaLink="false">https://www.ft.com/content/b63daae0-adcd-47b0-85c7-ae3bd61925f7?syn-25a6b1a6=1</guid>
-      <description><![CDATA[The fall of a footballing giant reveals the costs of a broken production function]]></description>
-      <pubDate>Sun, 20 Dec 2026 12:00:01 GMT</pubDate>
-      <category><![CDATA[财经]]></category>
-      <source>FT</source>
-    </item>
-    <item>
       <title><![CDATA[This Screen-Free Digital Camera Makes It Painless to Print Photos]]></title>
       <link>https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless/</link>
       <guid isPermaLink="false">https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless/</guid>
@@ -750,6 +750,15 @@
       <source>Politico EU</source>
     </item>
     <item>
+      <title><![CDATA[Flash flooding fuelled by powerful El Nino kills 12 in Ecuador]]></title>
+      <link>https://news.sky.com/story/flash-flooding-fuelled-by-powerful-el-nino-kills-12-along-ecuadors-coast-13626015</link>
+      <guid isPermaLink="false">https://news.sky.com/story/flash-flooding-fuelled-by-powerful-el-nino-kills-12-along-ecuadors-coast-13626015</guid>
+      <description><![CDATA[At least 12 people have died and rescuers continue to search for the dozens missing after intense flooding hit the western Ecuadorian coast, fuelled by a particularly powerful El Nino.]]></description>
+      <pubDate>Sun, 20 Dec 2026 10:18:00 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>Sky News</source>
+    </item>
+    <item>
       <title><![CDATA[当AI不再稀缺，什么才是最值钱的资源？]]></title>
       <link>https://www.tmtpost.com/8247069.html</link>
       <guid isPermaLink="false">https://www.tmtpost.com/8247069.html</guid>
@@ -766,15 +775,6 @@
       <pubDate>Sun, 20 Dec 2026 08:14:52 GMT</pubDate>
       <category><![CDATA[国际]]></category>
       <source>BBC 中文</source>
-    </item>
-    <item>
-      <title><![CDATA[Australia's department for national security hit by cyber attack]]></title>
-      <link>https://news.sky.com/story/australias-department-for-national-security-hit-by-cyber-attack-13625974</link>
-      <guid isPermaLink="false">https://news.sky.com/story/australias-department-for-national-security-hit-by-cyber-attack-13625974</guid>
-      <description><![CDATA[Australia's Department of Home Affairs says it is responding to a cyber attack, marking the latest incident in a spate of online hacks in the country.]]></description>
-      <pubDate>Sun, 20 Dec 2026 04:30:00 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>Sky News</source>
     </item>
     <item>
       <title><![CDATA[Review: With Dune Part III, we have a sci-fi trilogy for the ages]]></title>
@@ -939,11 +939,11 @@
       <source>界面新闻</source>
     </item>
     <item>
-      <title><![CDATA[从模仿到自我纠错：Keeta客服模型的RSI实践]]></title>
-      <link>https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html</link>
-      <guid isPermaLink="false">https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html</guid>
-      <description><![CDATA[一个客服模型，能不能越用越聪明？递归自我改进（RSI）的难点不在“学”，而在“判”：错没错、错在谁、按哪一版规则算错。我们团队的闭环是：上线服务 → 巡检找错 → 归因定责 → 构造修复 → 在线自蒸馏（OPSD）→ 评估上线，周而复始。]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:58:02 GMT</pubDate>
+      <title><![CDATA[美团正式发布 LongCat-2.5：面向智能体任务的原生多模态模型]]></title>
+      <link>https://tech.meituan.com/2026/11/02/Meituan-LongCat-2.5.html</link>
+      <guid isPermaLink="false">https://tech.meituan.com/2026/11/02/Meituan-LongCat-2.5.html</guid>
+      <description><![CDATA[美团发布 LongCat-2.5，一个面向长程智能体任务的原生多模态模型。模型总参数量为 1.6 万亿，每个 token 激活约 480 亿参数，在 LongCat-2.0 的基础上进一步强化原生视觉理解与智能体编程能力。]]></description>
+      <pubDate>Sun, 20 Dec 2026 22:04:20 GMT</pubDate>
       <category><![CDATA[开发]]></category>
       <source>美团技术</source>
     </item>
@@ -952,108 +952,162 @@
       <link>http://china.chinadaily.com.cn/a/202612/20/WS6b27d4f3e4b0e14252fd2774.html</link>
       <guid isPermaLink="false">http://china.chinadaily.com.cn/a/202612/20/WS6b27d4f3e4b0e14252fd2774.html</guid>
       <description><![CDATA[点击图片 观看视频 澳门，根植岭南，向海而生。传承中华文化，融汇欧陆风情，生长出多元共生的独特魅力。 回归祖国27载，“一国两制”下的澳门，正着力建设以中华文化为主流、多元文化共存的交流合作基地，打造中西文明交流互鉴的重要窗口。在这里，不同不是隔阂，而是彼此的风景。多元共生，美美与共——这，就是澳门！ 主创人员 策划：詹勇、刘加文 统筹：袁韵 执行：李雪姣 编导：张静 剪辑：田健锴 设计：刘晓磊、魏欣悦 素材来源 新华社、中新社、视觉中国 澳门特别行政区政府新闻局 澳门特别行政区政府旅游局 （新华网原创新闻作品） 【责任编辑：李朋辉】]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:58:00 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 22:04:16 GMT</pubDate>
       <category><![CDATA[新闻]]></category>
       <source>中国日报</source>
     </item>
     <item>
-      <title><![CDATA[Dozens of firefighters battle overnight blaze at south Auckland warehouse]]></title>
-      <link>https://www.rnz.co.nz/news/emergencies_local/3288225/dozens-of-firefighters-battle-overnight-blaze-at-south-auckland-warehouse</link>
-      <guid isPermaLink="false">https://www.rnz.co.nz/news/emergencies_local/3288225/dozens-of-firefighters-battle-overnight-blaze-at-south-auckland-warehouse</guid>
-      <description><![CDATA[Multiple gas cylinders also caught fire, Fire and Emergency says.]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:39:51 GMT</pubDate>
+      <title><![CDATA[Grief and anger mount as death toll rises to 50 in India mine blast]]></title>
+      <link>https://www.rnz.co.nz/news/world/3279083/grief-and-anger-mount-as-death-toll-rises-to-50-in-india-mine-blast</link>
+      <guid isPermaLink="false">https://www.rnz.co.nz/news/world/3279083/grief-and-anger-mount-as-death-toll-rises-to-50-in-india-mine-blast</guid>
+      <description><![CDATA[Rescuers are still struggling to access the mine's farthest reaches, hobbled by water and pockets of toxic gases as around eight workers remained missing.]]></description>
+      <pubDate>Sun, 20 Dec 2026 21:52:20 GMT</pubDate>
       <category><![CDATA[国际]]></category>
       <source>RNZ</source>
     </item>
     <item>
-      <title><![CDATA[Blockaid监测到MYTH正遭攻击，攻击者通过闪电贷操纵MYTH/USDT池价格，从金库转出约77.7万美元USDT]]></title>
-      <link>https://www.odaily.news/zh-CN/newsflash/549181</link>
-      <guid isPermaLink="false">https://www.odaily.news/zh-CN/newsflash/549181</guid>
-      <description><![CDATA[Odaily星球日报讯 据 Blockaid 监测，BNB Chain 上的 MYTH 正在遭遇攻击。攻击者通过闪电贷借入 USDT，并通过 MYTH 交易金库推高 MYTH/USDT 池价格，随后以被推高后的价格将 MYTH 卖回该金库。约 77.7 万美元 USDT 在 1 笔交易中从该金库转出。]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:30:52 GMT</pubDate>
-      <category><![CDATA[财经]]></category>
-      <source>Odaily快讯</source>
-    </item>
-    <item>
-      <title><![CDATA[[分享发现] 自荐一款桌面截图工具 ShotMint]]></title>
-      <link>https://www.v2ex.com/t/1266132#reply0</link>
-      <guid isPermaLink="false">https://www.v2ex.com/t/1266132#reply0</guid>
-      <description><![CDATA[下载地址： shotmint.cc ： 无需登录微信、QQ，无需注册登录，启动后安静待在系统托盘，通过快捷键启动截图，支持标注、滚动截图、快捷键自定义、在线自动更新。 欢迎使用以及反馈问题和建议。 github 地址 (目前暂未开源，但可以通过 github 提交 issue)]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:29:54 GMT</pubDate>
-      <category><![CDATA[开发]]></category>
-      <source>V2EX</source>
-    </item>
-    <item>
-      <title><![CDATA[Jerusalem Daily: Israeli protests against Eisenkot government intensify]]></title>
-      <link>https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss</link>
-      <guid isPermaLink="false">https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss</guid>
-      <description><![CDATA[Protests in Israel against the new government intensify, with over 7,000 protestors blocking Tel Aviv’s Ayalon highway.]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:25:29 GMT</pubDate>
+      <title><![CDATA[2026 has exposed America as a giant with feet of clay]]></title>
+      <link>https://www.scmp.com/opinion/world-opinion/article/3378517/2026-has-exposed-america-giant-feet-clay</link>
+      <guid isPermaLink="false">https://www.scmp.com/opinion/world-opinion/article/3378517/2026-has-exposed-america-giant-feet-clay</guid>
+      <description><![CDATA[The US-Israeli war against Iran, launched in February, has turned into a disaster. That much is obvious. Now, the Trump administration is said to be touting a plan to topple the regime in Cuba. Such a move would prove to be a watershed moment in the decline of Pax Americana, whatever the result. The]]></description>
+      <pubDate>Sun, 20 Dec 2026 21:30:05 GMT</pubDate>
       <category><![CDATA[国际]]></category>
-      <source>Al Jazeera</source>
+      <source>SCMP</source>
     </item>
     <item>
-      <title><![CDATA['Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations]]></title>
-      <link>https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html</link>
-      <guid isPermaLink="false">https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html</guid>
-      <description><![CDATA[Disney and Marvel's "Avengers: Doomsday" and Warner Bros.' "Dune: Part Three" boosted the weekend box office to an estimated record of $460.2 million.]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:18:29 GMT</pubDate>
-      <category><![CDATA[财经]]></category>
-      <source>CNBC</source>
-    </item>
-    <item>
-      <title><![CDATA[Law and order top of the agenda as Victorian parliament resumes]]></title>
-      <link>https://www.abc.net.au/news/2026-12-21/victorian-parliament-resumes-with-law-and-order-focus/107521008</link>
-      <guid isPermaLink="false">https://www.abc.net.au/news/2026-12-21/victorian-parliament-resumes-with-law-and-order-focus/107521008</guid>
-      <description><![CDATA[Victoria's new premier Jess Wilson has laid out her legislative agenda as the state's parliament resumes, but integrity advocates have concerns about the speed at which the new government is moving.]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:16:42 GMT</pubDate>
+      <title><![CDATA[Skier gives up maiden podium after 'vile, hurtful and devastating' comments]]></title>
+      <link>https://www.abc.net.au/news/2026-12-21/french-skier-antoine-azzolin-gives-up-world-cup-podium/107522722</link>
+      <guid isPermaLink="false">https://www.abc.net.au/news/2026-12-21/french-skier-antoine-azzolin-gives-up-world-cup-podium/107522722</guid>
+      <description><![CDATA[French skier Antoine Azzolin has surrendered the first World Cup podium of his career after video footage showed he straddled a gate in last weekend's Val d'Isere slalom, a decision he said he made reluctantly after intense online harassment.]]></description>
+      <pubDate>Sun, 20 Dec 2026 21:10:26 GMT</pubDate>
       <category><![CDATA[国际]]></category>
       <source>ABC Australia</source>
     </item>
     <item>
-      <title><![CDATA[What are those white squares on top of traffic lights actually for?]]></title>
-      <link>https://www.engadget.com/2345408/traffic-light-white-squares-purpose/</link>
-      <guid isPermaLink="false">https://www.engadget.com/2345408/traffic-light-white-squares-purpose/</guid>
-      <description><![CDATA[You might assume the mysterious white squares on top of traffic lights are watching us. And in a way, they are, but not for the reasons you think.]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:15:00 GMT</pubDate>
+      <title><![CDATA[[分享创造] Unscreen 关停后，我做了一个免包月、免费无水印的在线 AI 视频去背景工具（支持透明 WebM / ProRes 4444）]]></title>
+      <link>https://www.v2ex.com/t/1266135#reply0</link>
+      <guid isPermaLink="false">https://www.v2ex.com/t/1266135#reply0</guid>
+      <description><![CDATA[之前需要临时给短视频抠个透明背景，顺手就会打开 Unscreen。今年 6 月 Unscreen 正式关停并入 Canva 后，找了一圈替代品，发现要么强制 $15~$25/月的视频剪辑套件订阅，要么免费版带水印、或者只支持替换成普通 MP4 而不导出真正的 Alpha 透明通道。 于是自己做了一个专注「视频去背景」的独立浏览器工作台，刚上线，欢迎各位 V 友体验拍砖： 地址： https://videobgremoverai.com/ 主要做了这几个自己剪辑时觉得痛的点： 免费版真正无水印：游客每天 1 次、登录每天最多 2 次免费处理（10 秒内 / 720p），无角落水印，用来做短视频片]]></description>
+      <pubDate>Sun, 20 Dec 2026 21:09:13 GMT</pubDate>
+      <category><![CDATA[开发]]></category>
+      <source>V2EX</source>
+    </item>
+    <item>
+      <title><![CDATA[France: Two teenagers charged over alleged plot to attack LFI HQ]]></title>
+      <link>https://www.euronews.com/2026/12/20/france-two-teenagers-charged-over-alleged-plot-to-attack-lfi-hq</link>
+      <guid isPermaLink="false">https://www.euronews.com/2026/12/20/france-two-teenagers-charged-over-alleged-plot-to-attack-lfi-hq</guid>
+      <description><![CDATA[Information revealed in the press has been confirmed by Interior Minister Laurent Nuñez, who says the suspects appear to support ideologies close to the far right and Islamic State.]]></description>
+      <pubDate>Sun, 20 Dec 2026 20:48:46 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>Euronews</source>
+    </item>
+    <item>
+      <title><![CDATA[Local New York governments sue Trump over Lake Ontario name change]]></title>
+      <link>https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss</link>
+      <guid isPermaLink="false">https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss</guid>
+      <description><![CDATA[The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century.]]></description>
+      <pubDate>Sun, 20 Dec 2026 20:40:02 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>Al Jazeera</source>
+    </item>
+    <item>
+      <title><![CDATA[Thousands of new potential planets outside the solar system announced with one huge data drop from t]]></title>
+      <link>https://phys.org/news/2026-12-thousands-potential-planets-solar-huge.html</link>
+      <guid isPermaLink="false">https://phys.org/news/2026-12-thousands-potential-planets-solar-huge.html</guid>
+      <description><![CDATA[Every year, astronomers use observatories in space to discover hundreds of exoplanets—planets outside our solar system. But on Dec. 2, 2026, something special happened.]]></description>
+      <pubDate>Sun, 20 Dec 2026 20:30:01 GMT</pubDate>
+      <category><![CDATA[科学]]></category>
+      <source>Phys.org</source>
+    </item>
+    <item>
+      <title><![CDATA[客户姓名邮箱及订单详情或再泄露，Ledger已暂停Yotpo集成]]></title>
+      <link>https://www.odaily.news/zh-CN/newsflash/549189</link>
+      <guid isPermaLink="false">https://www.odaily.news/zh-CN/newsflash/549189</guid>
+      <description><![CDATA[Odaily星球日报讯 Ledger 周末告知客户，其商品评论服务商 Yotpo 遭未授权第三方访问，部分客户记录被获取。记录可能包含姓名、邮箱及订单日期、编号、产品等信息，但不含支付数据。Ledger 称自有网站与系统未受影响，设备、软件及助记词安全。Ledger 已暂停 Yotpo 集成、更换访问凭证并向法国数据保护机构报告，提醒客户警惕引用订单信息的钓鱼信息与深度伪造。这是 Ledger 一周内第二次发出安全警告。]]></description>
+      <pubDate>Sun, 20 Dec 2026 20:09:15 GMT</pubDate>
+      <category><![CDATA[财经]]></category>
+      <source>Odaily快讯</source>
+    </item>
+    <item>
+      <title><![CDATA[5 signs you need to replace your home security camera]]></title>
+      <link>https://www.engadget.com/2345339/signs-you-need-to-replace-security-camera/</link>
+      <guid isPermaLink="false">https://www.engadget.com/2345339/signs-you-need-to-replace-security-camera/</guid>
+      <description><![CDATA[Is your security camera actually protecting you? Grainy video and critical security gaps are five clear signs it's time to upgrade your system.]]></description>
+      <pubDate>Sun, 20 Dec 2026 20:00:00 GMT</pubDate>
       <category><![CDATA[科技]]></category>
       <source>Engadget</source>
     </item>
     <item>
-      <title><![CDATA[Luxir: Open-source, Full-text, vector and faceted search with analytics engine]]></title>
-      <link>https://luxir.org/</link>
-      <guid isPermaLink="false">https://luxir.org/</guid>
+      <title><![CDATA[Bond Traders Look to January Data With 2027 Fed Bets at Stake]]></title>
+      <link>https://www.bloomberg.com/news/articles/2026-12-20/bond-traders-look-to-january-data-with-2027-fed-bets-at-stake</link>
+      <guid isPermaLink="false">https://www.bloomberg.com/news/articles/2026-12-20/bond-traders-look-to-january-data-with-2027-fed-bets-at-stake</guid>
+      <description><![CDATA[The US Treasuries market is looking past the year-end holidays to fresh inflation and jobs data next month to determine whether 10-year yields remain anchored around 5%, not far below multidecade highs.]]></description>
+      <pubDate>Sun, 20 Dec 2026 20:00:00 GMT</pubDate>
+      <category><![CDATA[财经]]></category>
+      <source>Bloomberg</source>
+    </item>
+    <item>
+      <title><![CDATA[I Got a Live Feed of Everyone's Gemini Chat Titles]]></title>
+      <link>https://paul.koeck.dev/writeups/gemini-chat-titles</link>
+      <guid isPermaLink="false">https://paul.koeck.dev/writeups/gemini-chat-titles</guid>
       <description><![CDATA[Comments]]></description>
-      <pubDate>Sun, 20 Dec 2026 17:54:24 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 19:52:05 GMT</pubDate>
       <category><![CDATA[开发]]></category>
       <source>Hacker News</source>
     </item>
     <item>
-      <title><![CDATA[Hezbollah Supporters Protest Lebanese Government in Beirut]]></title>
-      <link>https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html</link>
-      <guid isPermaLink="false">https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html</guid>
-      <description><![CDATA[The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iranian-backed militia’s supporters.]]></description>
-      <pubDate>Sun, 20 Dec 2026 17:45:26 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>NYT World</source>
+      <title><![CDATA[Anthropic to block Claude from being used to pretrain new AI models]]></title>
+      <link>https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html</link>
+      <guid isPermaLink="false">https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html</guid>
+      <description><![CDATA[Anthropic has also been closely associated with the AI safety movement since its founding.]]></description>
+      <pubDate>Sun, 20 Dec 2026 19:30:58 GMT</pubDate>
+      <category><![CDATA[财经]]></category>
+      <source>CNBC</source>
     </item>
     <item>
-      <title><![CDATA[Missing air ambulance carrying 4 Canadians had reported electrical problem: TSB]]></title>
-      <link>https://www.cbc.ca/news/canada/hamilton/hamilton-ontario-air-ambulance-bermuda-9.7469591?cmp=rss</link>
-      <guid isPermaLink="false">https://www.cbc.ca/news/canada/hamilton/hamilton-ontario-air-ambulance-bermuda-9.7469591?cmp=rss</guid>
-      <description><![CDATA[The Transportation Safety Board of Canada says an air ambulance carrying six people reported an electrical problem moments before losing communication and disappearing earlier this year.]]></description>
-      <pubDate>Sun, 20 Dec 2026 17:25:22 GMT</pubDate>
+      <title><![CDATA[Raptors' Scottie Barnes has no structural damage in knee, will miss at least a week]]></title>
+      <link>https://www.cbc.ca/sports/basketball/nba/raptors-scottie-barnes-injury-update-9.7469684?cmp=rss</link>
+      <guid isPermaLink="false">https://www.cbc.ca/sports/basketball/nba/raptors-scottie-barnes-injury-update-9.7469684?cmp=rss</guid>
+      <description><![CDATA[Two-time all-star Scottie Barnes will be out at least a week for the Toronto Raptors. Head coach Darko Rajakovic says that further tests found no structural damage to Barnes's knee after he hyperextended it on Wednesday.]]></description>
+      <pubDate>Sun, 20 Dec 2026 19:30:39 GMT</pubDate>
       <category><![CDATA[国际]]></category>
       <source>CBC</source>
     </item>
     <item>
-      <title><![CDATA[New and long-lost sea slug species discovered beneath the waters of a busy Sicilian port]]></title>
-      <link>https://phys.org/news/2026-12-lost-sea-slug-species-beneath.html</link>
-      <guid isPermaLink="false">https://phys.org/news/2026-12-lost-sea-slug-species-beneath.html</guid>
-      <description><![CDATA[Syracuse is a busy port on the southeastern coast of Sicily with commercial ships, pleasure yachts and fishing boats all passing through its waters. There is plenty going on beneath the waves too, as a recent survey of the port's sea slugs revealed.]]></description>
-      <pubDate>Sun, 20 Dec 2026 17:10:01 GMT</pubDate>
-      <category><![CDATA[科学]]></category>
-      <source>Phys.org</source>
+      <title><![CDATA[Ukraine says fresh strikes on Crimean Bridge have fully cut transport]]></title>
+      <link>https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf</link>
+      <guid isPermaLink="false">https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf</guid>
+      <description><![CDATA[Ukraine says its latest attacks have helped fully cut transport links between Russia and Russian-occupied Crimea.]]></description>
+      <pubDate>Sun, 20 Dec 2026 19:04:00 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>DW English</source>
+    </item>
+    <item>
+      <title><![CDATA[How Pride and Politics Contributed to Nepal’s Flood Catastrophe]]></title>
+      <link>https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html</link>
+      <guid isPermaLink="false">https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html</guid>
+      <description><![CDATA[A Times investigation found that Nepal rejected help for days, while China did not respond to a request for information before the flood killed thousands.]]></description>
+      <pubDate>Sun, 20 Dec 2026 18:41:30 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>NYT World</source>
+    </item>
+    <item>
+      <title><![CDATA[The underrated pleasures of an internet radio]]></title>
+      <link>https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/</link>
+      <guid isPermaLink="false">https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/</guid>
+      <description><![CDATA[For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide]]></description>
+      <pubDate>Sun, 20 Dec 2026 18:34:00 GMT</pubDate>
+      <category><![CDATA[科技]]></category>
+      <source>TechCrunch</source>
+    </item>
+    <item>
+      <title><![CDATA[US intelligence points to Russia in deadly Serbian blast]]></title>
+      <link>https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562?syn-25a6b1a6=1</link>
+      <guid isPermaLink="false">https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562?syn-25a6b1a6=1</guid>
+      <description><![CDATA[Belgrade is reluctant to blame its traditional ally Moscow for the explosion ahead of presidential elections on December 27]]></description>
+      <pubDate>Sun, 20 Dec 2026 18:28:16 GMT</pubDate>
+      <category><![CDATA[财经]]></category>
+      <source>FT</source>
     </item>
     <item>
       <title><![CDATA[Windows 11 27H2 预览版中仍藏有 Windows 10 时代的安装界面]]></title>
@@ -1063,33 +1117,6 @@
       <pubDate>Sun, 20 Dec 2026 17:05:23 GMT</pubDate>
       <category><![CDATA[科技]]></category>
       <source>cnBeta</source>
-    </item>
-    <item>
-      <title><![CDATA[TechCrunch Mobility: From a beer run to a driverless truck business]]></title>
-      <link>https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/</link>
-      <guid isPermaLink="false">https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/</guid>
-      <description><![CDATA[Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.]]></description>
-      <pubDate>Sun, 20 Dec 2026 17:05:00 GMT</pubDate>
-      <category><![CDATA[科技]]></category>
-      <source>TechCrunch</source>
-    </item>
-    <item>
-      <title><![CDATA[Latest news bulletin | December 20th, 2026 – Evening]]></title>
-      <link>https://www.euronews.com/video/2026/12/20/latest-news-bulletin-december-20th-2026-evening</link>
-      <guid isPermaLink="false">https://www.euronews.com/video/2026/12/20/latest-news-bulletin-december-20th-2026-evening</guid>
-      <description><![CDATA[Catch up with the most important stories from around Europe and beyond this December 20th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.]]></description>
-      <pubDate>Sun, 20 Dec 2026 17:00:26 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>Euronews</source>
-    </item>
-    <item>
-      <title><![CDATA[Treasury Needs Better Leadership, Lutnick ‘Needs to Go,’ says Rep. Ivey]]></title>
-      <link>https://www.bloomberg.com/news/videos/2026-12-20/lutnick-needs-to-go-says-rep-ivey-video</link>
-      <guid isPermaLink="false">https://www.bloomberg.com/news/videos/2026-12-20/lutnick-needs-to-go-says-rep-ivey-video</guid>
-      <description><![CDATA[Rep. Glenn Ivey (D-MD) joins Bloomberg This Weekend to call for Commerce Secretary Howard Lutnick’s departure, stronger AI chip export controls and greater corporate accountability amid the Nvidia controversy. Speaking with hosts David Gura and Christina Ruffini, Ivey also calls for congressional ov]]></description>
-      <pubDate>Sun, 20 Dec 2026 16:41:45 GMT</pubDate>
-      <category><![CDATA[财经]]></category>
-      <source>Bloomberg</source>
     </item>
     <item>
       <title><![CDATA[Hezbollah supporters protest in Beirut amid stand-off with Lebanese government]]></title>
@@ -1110,11 +1137,11 @@
       <source>Washington Post</source>
     </item>
     <item>
-      <title><![CDATA[France holds teens on terror charges over suspected plot against hard-left]]></title>
-      <link>https://www.france24.com/en/france-holds-teens-on-terror-charges-over-suspected-plot-against-hard-left</link>
-      <guid isPermaLink="false">https://www.france24.com/en/france-holds-teens-on-terror-charges-over-suspected-plot-against-hard-left</guid>
-      <description><![CDATA[French prosecutors have charged two teenagers with terror offences over a suspected plot to attack targets including the headquarters of the hard-left France Unbowed (LFI) party, a judicial source said on Sunday.]]></description>
-      <pubDate>Sun, 20 Dec 2026 15:35:27 GMT</pubDate>
+      <title><![CDATA[Shots fired at Hezbollah supporters in Beirut, at least 1 killed]]></title>
+      <link>https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed</link>
+      <guid isPermaLink="false">https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed</guid>
+      <description><![CDATA[Shots fired at Hezbollah supporters returning from a mass protest against Lebanon's authorities in Beirut killed at least one person on Sunday.]]></description>
+      <pubDate>Sun, 20 Dec 2026 15:37:00 GMT</pubDate>
       <category><![CDATA[国际]]></category>
       <source>France 24</source>
     </item>
@@ -1128,15 +1155,6 @@
       <source>IT之家</source>
     </item>
     <item>
-      <title><![CDATA[Bangladesh tensions mount as Hasina’s Awami League rally for ousted PM]]></title>
-      <link>https://www.scmp.com/news/asia/south-asia/article/3378774/bangladesh-tensions-mount-hasinas-awami-league-rally-ousted-pm</link>
-      <guid isPermaLink="false">https://www.scmp.com/news/asia/south-asia/article/3378774/bangladesh-tensions-mount-hasinas-awami-league-rally-ousted-pm</guid>
-      <description><![CDATA[Bangladesh deployed thousands of security personnel on Sunday after eight people were killed in clashes involving supporters of ousted prime minister Sheikh Hasina ahead of her possible return from exile. Tensions have mounted since Hasina vowed to return from neighbouring India this month despite b]]></description>
-      <pubDate>Sun, 20 Dec 2026 15:07:48 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>SCMP</source>
-    </item>
-    <item>
       <title><![CDATA[乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车]]></title>
       <link>https://www.qbitai.com/2026/12/518072.html</link>
       <guid isPermaLink="false">https://www.qbitai.com/2026/12/518072.html</guid>
@@ -1144,15 +1162,6 @@
       <pubDate>Sun, 20 Dec 2026 12:53:41 GMT</pubDate>
       <category><![CDATA[AI]]></category>
       <source>量子位</source>
-    </item>
-    <item>
-      <title><![CDATA[Companies exploit lack of labor rights for remote workers in Pakistan]]></title>
-      <link>https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-all-1573-rdf</link>
-      <guid isPermaLink="false">https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-all-1573-rdf</guid>
-      <description><![CDATA[International companies use IT staff in Pakistan to keep labor costs low. It helps that many of these workers can be fired without notice and with no legal recourse.]]></description>
-      <pubDate>Sun, 20 Dec 2026 12:52:00 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>DW English</source>
     </item>
     <item>
       <title><![CDATA[大部分 985 高校研究生新生人数超过本科]]></title>
@@ -1171,15 +1180,6 @@
       <pubDate>Sun, 20 Dec 2026 11:30:00 GMT</pubDate>
       <category><![CDATA[科技]]></category>
       <source>Wired</source>
-    </item>
-    <item>
-      <title><![CDATA[OpenAI faces harsher demands from lenders as doubts about its future grow]]></title>
-      <link>https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1</link>
-      <guid isPermaLink="false">https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1</guid>
-      <description><![CDATA[ChatGPT maker is being offered stricter terms because of ballooning losses and spending]]></description>
-      <pubDate>Sun, 20 Dec 2026 11:00:01 GMT</pubDate>
-      <category><![CDATA[财经]]></category>
-      <source>FT</source>
     </item>
     <item>
       <title><![CDATA[梁杰财事件唤起美国亚裔集体痛苦记忆 或成民权运动分水岭]]></title>
@@ -1218,11 +1218,11 @@
       <source>BBC 中文</source>
     </item>
     <item>
-      <title><![CDATA[Dozens of protesters arrested and police injured in Israel clashes]]></title>
-      <link>https://news.sky.com/story/dozens-of-protesters-arrested-and-police-officers-injured-in-violent-clashes-in-israel-13625972</link>
-      <guid isPermaLink="false">https://news.sky.com/story/dozens-of-protesters-arrested-and-police-officers-injured-in-violent-clashes-in-israel-13625972</guid>
-      <description><![CDATA[At least 45 protesters were arrested and dozens of police officers were injured following anti-government demonstrations in Israel.]]></description>
-      <pubDate>Sun, 20 Dec 2026 01:55:00 GMT</pubDate>
+      <title><![CDATA[Australia's department for national security hit by cyber attack]]></title>
+      <link>https://news.sky.com/story/australias-department-for-national-security-hit-by-cyber-attack-13625974</link>
+      <guid isPermaLink="false">https://news.sky.com/story/australias-department-for-national-security-hit-by-cyber-attack-13625974</guid>
+      <description><![CDATA[Australia's Department of Home Affairs says it is responding to a cyber attack, marking the latest incident in a spate of online hacks in the country.]]></description>
+      <pubDate>Sun, 20 Dec 2026 04:30:00 GMT</pubDate>
       <category><![CDATA[国际]]></category>
       <source>Sky News</source>
     </item>
@@ -1398,11 +1398,11 @@
       <source>界面新闻</source>
     </item>
     <item>
-      <title><![CDATA[EMNLP 2026 | 美团技术团队学术论文精选]]></title>
-      <link>https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html</link>
-      <guid isPermaLink="false">https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html</guid>
-      <description><![CDATA[2026 年，美团技术团队共计 20 余篇论文被 EMNLP 2026 收录，我们从中精选了 12 篇主会论文（Long Paper）分享给大家。]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:58:02 GMT</pubDate>
+      <title><![CDATA[如何在“不能出错”的系统里使用 AI Coding？分布式存储实践与边界]]></title>
+      <link>https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html</link>
+      <guid isPermaLink="false">https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html</guid>
+      <description><![CDATA[本文结合美团基础技术部在 AI 评审、问题排查和自动化开发中的真实实践，分享 AI 能帮上什么忙、容易在哪些地方犯错，以及哪些地方仍需要人来把关。比「多写代码」更重要的，是让代码和结论经得起验证。]]></description>
+      <pubDate>Sun, 20 Dec 2026 22:04:20 GMT</pubDate>
       <category><![CDATA[开发]]></category>
       <source>美团技术</source>
     </item>
@@ -1411,90 +1411,144 @@
       <link>http://china.chinadaily.com.cn/a/202612/20/WS6b27d4f9e4b0e14252fd2776.html</link>
       <guid isPermaLink="false">http://china.chinadaily.com.cn/a/202612/20/WS6b27d4f9e4b0e14252fd2776.html</guid>
       <description><![CDATA[日本政府18日在内阁会议上正式通过新版“安保三文件”，进一步推动扩军备武，包括提出未来5年防卫预算增加54％，发展中远程进攻性武器、加强持续作战能力、寻求强化“延伸威慑”等。相关文件还罔顾事实，炒作所谓“中国威胁”，妄称中国为“最大战略挑战”，在台湾问题上粗暴干涉中国内政。中方对此强烈不满、坚决反对，已向日方提出严正交涉。俄罗斯、韩国等国也纷纷谴责日本加速推进“再军事化”的危险动向。 所谓日本“安保三文件”，指的是《国家安全保障战略》《国家防卫战略》和《防卫力量整备计划》。2022年12月，日本政府通过上一版三文件时就首次写入“反击能力”，被认为是日本安保政策“由守转攻”的重大转向。2025年]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:58:00 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 22:04:16 GMT</pubDate>
       <category><![CDATA[新闻]]></category>
       <source>中国日报</source>
     </item>
     <item>
-      <title><![CDATA[[程序员] GPT Pro 哪里买？Pockyt 没有货，是不是只能从苹果官网买礼品卡]]></title>
-      <link>https://www.v2ex.com/t/1266081#reply15</link>
-      <guid isPermaLink="false">https://www.v2ex.com/t/1266081#reply15</guid>
-      <description><![CDATA[GPT 会员，我所知道就这俩靠谱的渠道，以前都是轮着买 后来苹果官网突然一直 404，只能去 Pockyt。最近 Pockyt 也没货了，但是有单独卖 GPT 虚拟卡的，没试过不知道咋样 大家都从哪儿买的呀？]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:26:22 GMT</pubDate>
-      <category><![CDATA[开发]]></category>
-      <source>V2EX</source>
-    </item>
-    <item>
-      <title><![CDATA[SH1 reopens after Dunedin acid spill]]></title>
-      <link>https://www.rnz.co.nz/news/regional/3288658/sh1-reopens-after-dunedin-acid-spill</link>
-      <guid isPermaLink="false">https://www.rnz.co.nz/news/regional/3288658/sh1-reopens-after-dunedin-acid-spill</guid>
-      <description><![CDATA[About 700 litres of sulphuric acid spilled from a truck in central Dunedin on Sunday, with no one injured.]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:20:34 GMT</pubDate>
+      <title><![CDATA[Pike River: Man to appear in court on 29 manslaughter charges this week]]></title>
+      <link>https://www.rnz.co.nz/news/crime-and-justice/3291760/pike-river-man-to-appear-in-court-on-29-manslaughter-charges-this-week</link>
+      <guid isPermaLink="false">https://www.rnz.co.nz/news/crime-and-justice/3291760/pike-river-man-to-appear-in-court-on-29-manslaughter-charges-this-week</guid>
+      <description><![CDATA[It comes after police revealed they had uncovered new evidence about the cause of the explosion.]]></description>
+      <pubDate>Sun, 20 Dec 2026 21:47:12 GMT</pubDate>
       <category><![CDATA[国际]]></category>
       <source>RNZ</source>
     </item>
     <item>
-      <title><![CDATA[Chile suspends Anglo American copper mine after toxic river spill]]></title>
-      <link>https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss</link>
-      <guid isPermaLink="false">https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss</guid>
-      <description><![CDATA[Chile ordered Anglo American's Los Bronces copper mine to suspend its operations after it polluted the Mapocho river.]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:09:55 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>Al Jazeera</source>
-    </item>
-    <item>
-      <title><![CDATA[NZ bank's climate risk policy holds a warning for Australian home owners]]></title>
-      <link>https://www.abc.net.au/news/2026-12-21/westpac-nz-anounces-climate-risk-lending-information/107483976</link>
-      <guid isPermaLink="false">https://www.abc.net.au/news/2026-12-21/westpac-nz-anounces-climate-risk-lending-information/107483976</guid>
-      <description><![CDATA[As the realities of climate change sink in for some Australians through higher home insurance premiums, experts say Westpac NZ's announcement is a sign of other ways climate risk is impacting the property market.]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:00:00 GMT</pubDate>
+      <title><![CDATA[Prince William retrieves Christmas tree in festive family photos]]></title>
+      <link>https://www.abc.net.au/news/2026-12-21/prince-william-princess-catherine-christmas-tree-photos/107522520</link>
+      <guid isPermaLink="false">https://www.abc.net.au/news/2026-12-21/prince-william-princess-catherine-christmas-tree-photos/107522520</guid>
+      <description><![CDATA[The Prince can be seen dragging a Christmas tree down an autumnal forest path alongside his wife, Princess Catherine, and their three children.]]></description>
+      <pubDate>Sun, 20 Dec 2026 21:01:20 GMT</pubDate>
       <category><![CDATA[国际]]></category>
       <source>ABC Australia</source>
     </item>
     <item>
-      <title><![CDATA[Those black boxes mounted near traffic lights serve a little-known purpose]]></title>
-      <link>https://www.engadget.com/2345416/black-boxes-mounted-near-traffic-lights-little-known-purpose/</link>
-      <guid isPermaLink="false">https://www.engadget.com/2345416/black-boxes-mounted-near-traffic-lights-little-known-purpose/</guid>
-      <description><![CDATA[Not every black box near a traffic signal is the same. Get the explanation of how they work, what they detect, where they struggle and how to tell them apart.]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:00:00 GMT</pubDate>
+      <title><![CDATA[Russia kills 4 in Ukraine as Kyiv attacks Crimea’s Kerch Bridge with drones and missiles]]></title>
+      <link>https://www.scmp.com/news/world/russia-central-asia/article/3378779/russia-kills-4-ukraine-kyiv-attacks-crimeas-kerch-bridge-drones-and-missiles</link>
+      <guid isPermaLink="false">https://www.scmp.com/news/world/russia-central-asia/article/3378779/russia-kills-4-ukraine-kyiv-attacks-crimeas-kerch-bridge-drones-and-missiles</guid>
+      <description><![CDATA[Russian attacks killed several people in Ukraine’s southeast, officials said on Sunday, as Kyiv struck Russia’s landmark Kerch Bridge to occupied Crimea for the second time in three days. With the front line at a virtual stalemate, both Russia and Ukraine have bombarded each other with long-range st]]></description>
+      <pubDate>Sun, 20 Dec 2026 20:36:16 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>SCMP</source>
+    </item>
+    <item>
+      <title><![CDATA[Who is Iran’s new oil minister, Hamid Bovard?]]></title>
+      <link>https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss</link>
+      <guid isPermaLink="false">https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss</guid>
+      <description><![CDATA[Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures.]]></description>
+      <pubDate>Sun, 20 Dec 2026 20:19:08 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>Al Jazeera</source>
+    </item>
+    <item>
+      <title><![CDATA[Marine invertebrates offer clues to fertility and aging]]></title>
+      <link>https://phys.org/news/2026-12-marine-invertebrates-clues-fertility-aging.html</link>
+      <guid isPermaLink="false">https://phys.org/news/2026-12-marine-invertebrates-clues-fertility-aging.html</guid>
+      <description><![CDATA[At first glance, you might be surprised—maybe even offended—to learn that you share close to 75% of your genes with a marine invertebrate called Botryllus. After all, it is a spineless creature that forms colonies on the seafloor, reproduces both asexually and sexually, and cycles rapidly through ge]]></description>
+      <pubDate>Sun, 20 Dec 2026 20:00:01 GMT</pubDate>
+      <category><![CDATA[科学]]></category>
+      <source>Phys.org</source>
+    </item>
+    <item>
+      <title><![CDATA[5 underrated Xbox Series X features you'll want to use]]></title>
+      <link>https://www.engadget.com/2345346/underrated-xbox-series-x-features/</link>
+      <guid isPermaLink="false">https://www.engadget.com/2345346/underrated-xbox-series-x-features/</guid>
+      <description><![CDATA[The ability to play GTA6 may be your Xbox Series X's most important feature, but Microsoft's console has a few smaller tricks up its sleeve.]]></description>
+      <pubDate>Sun, 20 Dec 2026 19:45:00 GMT</pubDate>
       <category><![CDATA[科技]]></category>
       <source>Engadget</source>
     </item>
     <item>
-      <title><![CDATA[Lode Runner 2099 (now with online vs/coop play)]]></title>
-      <link>https://loderunner2099.techpique.com</link>
-      <guid isPermaLink="false">https://loderunner2099.techpique.com</guid>
+      <title><![CDATA[奥地利复兴银行与Infobip试点USDC企业跨境支付业务]]></title>
+      <link>https://www.odaily.news/zh-CN/newsflash/549188</link>
+      <guid isPermaLink="false">https://www.odaily.news/zh-CN/newsflash/549188</guid>
+      <description><![CDATA[Odaily星球日报讯 奥地利复兴银行（Raiffeisen）与 Infobip 合作开展 USDC 企业跨境支付实时试点，将美元计价的支付从奥地利发送至加拿大和波兰，收款方以当地货币收到款项。该试点金额、所用区块链及结算细节未披露。]]></description>
+      <pubDate>Sun, 20 Dec 2026 19:38:48 GMT</pubDate>
+      <category><![CDATA[财经]]></category>
+      <source>Odaily快讯</source>
+    </item>
+    <item>
+      <title><![CDATA[[OpenAI] 让 Astra 审核一个大型代码库，每一轮都可以找出新的 P2 P3 问题，你遇到这种情况你怎么办？]]></title>
+      <link>https://www.v2ex.com/t/1266111#reply15</link>
+      <guid isPermaLink="false">https://www.v2ex.com/t/1266111#reply15</guid>
+      <description><![CDATA[]]></description>
+      <pubDate>Sun, 20 Dec 2026 19:30:24 GMT</pubDate>
+      <category><![CDATA[开发]]></category>
+      <source>V2EX</source>
+    </item>
+    <item>
+      <title><![CDATA[Two killed after Hezbollah stages huge Beirut rally over disarmament plans]]></title>
+      <link>https://www.euronews.com/2026/12/20/two-killed-after-hezbollah-stages-huge-beirut-rally-over-disarmament-plans</link>
+      <guid isPermaLink="false">https://www.euronews.com/2026/12/20/two-killed-after-hezbollah-stages-huge-beirut-rally-over-disarmament-plans</guid>
+      <description><![CDATA[At least two people died, and five were injured in a shooting after around 200,000 Hezbollah supporters gathered in Beirut to oppose government plans to disarm the group.]]></description>
+      <pubDate>Sun, 20 Dec 2026 19:08:41 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>Euronews</source>
+    </item>
+    <item>
+      <title><![CDATA[3FS: High Performance Distributed Filesystem]]></title>
+      <link>https://github.com/deepseek-ai/3fs</link>
+      <guid isPermaLink="false">https://github.com/deepseek-ai/3fs</guid>
       <description><![CDATA[Comments]]></description>
-      <pubDate>Sun, 20 Dec 2026 17:41:43 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 18:22:56 GMT</pubDate>
       <category><![CDATA[开发]]></category>
       <source>Hacker News</source>
     </item>
     <item>
-      <title><![CDATA[Senate approves chip export control bills amid Nvidia scandal, sends to House]]></title>
-      <link>https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html</link>
-      <guid isPermaLink="false">https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html</guid>
-      <description><![CDATA[The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act]]></description>
-      <pubDate>Sun, 20 Dec 2026 17:39:54 GMT</pubDate>
+      <title><![CDATA[3 big things we're watching in the holiday-shortened trading week ahead]]></title>
+      <link>https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html</link>
+      <guid isPermaLink="false">https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html</guid>
+      <description><![CDATA[The Fed's preferred inflation gauge is due out. Plus, we'll get updates on the housing and labor markets.]]></description>
+      <pubDate>Sun, 20 Dec 2026 18:18:35 GMT</pubDate>
       <category><![CDATA[财经]]></category>
       <source>CNBC</source>
     </item>
     <item>
-      <title><![CDATA[U.K. Court Suspends Wife’s Power of Attorney Over British Explorer Ranulph Fiennes]]></title>
-      <link>https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html</link>
-      <guid isPermaLink="false">https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html</guid>
-      <description><![CDATA[Friends and relatives of Sir Ranulph Fiennes, 82, a national figure diagnosed with Parkinson’s, had accused his wife of concealing his whereabouts.]]></description>
-      <pubDate>Sun, 20 Dec 2026 17:24:19 GMT</pubDate>
+      <title><![CDATA[Record numbers of people fly home for Christmas]]></title>
+      <link>https://www.ft.com/content/3c4f9218-718b-4077-9f1a-16b3df7413c0?syn-25a6b1a6=1</link>
+      <guid isPermaLink="false">https://www.ft.com/content/3c4f9218-718b-4077-9f1a-16b3df7413c0?syn-25a6b1a6=1</guid>
+      <description><![CDATA[Global travellers are undeterred by airlines’ higher prices, but travel through Gulf hubs is likely to remain subdued]]></description>
+      <pubDate>Sun, 20 Dec 2026 18:00:01 GMT</pubDate>
+      <category><![CDATA[财经]]></category>
+      <source>FT</source>
+    </item>
+    <item>
+      <title><![CDATA[Hezbollah Supporters Protest Lebanese Government in Beirut]]></title>
+      <link>https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html</link>
+      <guid isPermaLink="false">https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html</guid>
+      <description><![CDATA[The capital, Beirut, hosted one of the largest demonstrations in weeks of protests by the Iranian-backed militia’s supporters.]]></description>
+      <pubDate>Sun, 20 Dec 2026 17:45:26 GMT</pubDate>
       <category><![CDATA[国际]]></category>
       <source>NYT World</source>
     </item>
     <item>
-      <title><![CDATA[Blockaid披露Doge攻击者地址、利用交易哈希和受害者代币合约]]></title>
-      <link>https://www.odaily.news/zh-CN/newsflash/549176</link>
-      <guid isPermaLink="false">https://www.odaily.news/zh-CN/newsflash/549176</guid>
-      <description><![CDATA[Odaily星球日报讯 据 Blockaid 监测，Doge 代币攻击事件攻击者地址为 0xd903ecf8f49e7b04f7af4890040b6553ee328580，示例利用交易哈希为 0x6c83933ae749819110a34be2045e18d81b2d919de7da3c63f7ddfb7827a62b56，受害者代币合约为 0x4206931337dc273a630d328da6441786bfad668f。]]></description>
-      <pubDate>Sun, 20 Dec 2026 17:12:53 GMT</pubDate>
-      <category><![CDATA[财经]]></category>
-      <source>Odaily快讯</source>
+      <title><![CDATA[Second teen charged with murder of Toronto musician during home invasion: police]]></title>
+      <link>https://www.cbc.ca/news/canada/toronto/2nd-youth-charged-toronto-home-invasion-musician-killed-9.7469620?cmp=rss</link>
+      <guid isPermaLink="false">https://www.cbc.ca/news/canada/toronto/2nd-youth-charged-toronto-home-invasion-musician-killed-9.7469620?cmp=rss</guid>
+      <description><![CDATA[A 16-year-old boy has been arrested in connection with the death of a 39-year-old musician, who was killed during a midtown Toronto home invasion last month, police say.]]></description>
+      <pubDate>Sun, 20 Dec 2026 17:41:30 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>CBC</source>
+    </item>
+    <item>
+      <title><![CDATA[Timothée Chalamet closes SNL with a plea for AI guardrails]]></title>
+      <link>https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/</link>
+      <guid isPermaLink="false">https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/</guid>
+      <description><![CDATA[Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.]]></description>
+      <pubDate>Sun, 20 Dec 2026 17:26:34 GMT</pubDate>
+      <category><![CDATA[科技]]></category>
+      <source>TechCrunch</source>
     </item>
     <item>
       <title><![CDATA[Alphabet欧洲销售额1000亿美元 在爱尔兰以外欧盟地区仅缴纳3.62亿美元税款]]></title>
@@ -1506,40 +1560,13 @@
       <source>cnBeta</source>
     </item>
     <item>
-      <title><![CDATA[Second delay for global climate framework for shipping]]></title>
-      <link>https://phys.org/news/2026-12-delay-global-climate-framework-shipping.html</link>
-      <guid isPermaLink="false">https://phys.org/news/2026-12-delay-global-climate-framework-shipping.html</guid>
-      <description><![CDATA[The shipping industry is still waiting on a new global climate framework. This is the second postponement, as member states of the International Maritime Organization (IMO) have yet again been unable to agree. At the recent session of the IMO's Marine Environment Protection Committee (MEPC 85) in Lo]]></description>
-      <pubDate>Sun, 20 Dec 2026 17:00:04 GMT</pubDate>
-      <category><![CDATA[科学]]></category>
-      <source>Phys.org</source>
-    </item>
-    <item>
-      <title><![CDATA[Thailand finds more than 120 migrants on island as human trafficking probe widens]]></title>
-      <link>https://www.euronews.com/2026/12/20/thailand-finds-more-than-120-migrants-on-island-as-human-trafficking-probe-widens</link>
-      <guid isPermaLink="false">https://www.euronews.com/2026/12/20/thailand-finds-more-than-120-migrants-on-island-as-human-trafficking-probe-widens</guid>
-      <description><![CDATA[The discovery of 122 people from Bangladesh and Myanmar comes after authorities uncovered a makeshift camp where migrants said they had been held against their will.]]></description>
-      <pubDate>Sun, 20 Dec 2026 16:42:17 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>Euronews</source>
-    </item>
-    <item>
-      <title><![CDATA[US Employers Rethink Spousal Health Benefits]]></title>
-      <link>https://www.bloomberg.com/news/videos/2026-12-20/us-employers-rethink-spousal-health-benefits-video</link>
-      <guid isPermaLink="false">https://www.bloomberg.com/news/videos/2026-12-20/us-employers-rethink-spousal-health-benefits-video</guid>
-      <description><![CDATA[Bloomberg’s Taylor Nicole Rogers joins Bloomberg This Weekend to discuss how rising health care costs are prompting nearly a third of large US employers to impose surcharges or restrict coverage for spouses who have access to insurance through their own jobs. Speaking with hosts David Gura and Chris]]></description>
-      <pubDate>Sun, 20 Dec 2026 16:20:42 GMT</pubDate>
+      <title><![CDATA[Bookmarked: News Stories On Our Reading List]]></title>
+      <link>https://www.bloomberg.com/news/videos/2026-12-20/bookmarked-news-stories-on-our-reading-list-video</link>
+      <guid isPermaLink="false">https://www.bloomberg.com/news/videos/2026-12-20/bookmarked-news-stories-on-our-reading-list-video</guid>
+      <description><![CDATA[Declining mistletoe sales in the UK, L’Oréal’s expansion into cosmetic injectables, American Airlines’ plans for a new entry-level loyalty tier and a recent outage at restaurant reservation platform Resy. Join hosts David Gura, Christina Ruffini and Lisa Mateo on Bloomberg This Weekend for Bookmarke]]></description>
+      <pubDate>Sun, 20 Dec 2026 17:01:56 GMT</pubDate>
       <category><![CDATA[财经]]></category>
       <source>Bloomberg</source>
-    </item>
-    <item>
-      <title><![CDATA[a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld]]></title>
-      <link>https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/</link>
-      <guid isPermaLink="false">https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/</guid>
-      <description><![CDATA[Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a "Weird Science" home.]]></description>
-      <pubDate>Sun, 20 Dec 2026 16:10:00 GMT</pubDate>
-      <category><![CDATA[科技]]></category>
-      <source>TechCrunch</source>
     </item>
     <item>
       <title><![CDATA[Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says]]></title>
@@ -1549,6 +1576,24 @@
       <pubDate>Sun, 20 Dec 2026 15:50:30 GMT</pubDate>
       <category><![CDATA[国际]]></category>
       <source>BBC World</source>
+    </item>
+    <item>
+      <title><![CDATA[Lebanon: Hezbollah stages large anti-government protest in Beirut]]></title>
+      <link>https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf</link>
+      <guid isPermaLink="false">https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf</guid>
+      <description><![CDATA[The Iran-backed group is resisting government moves to disarm it. One person was reportedly killed and several were injured after gunfire at the end of the rally.]]></description>
+      <pubDate>Sun, 20 Dec 2026 15:40:00 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>DW English</source>
+    </item>
+    <item>
+      <title><![CDATA[France holds teens on terror charges over suspected plot against hard-left]]></title>
+      <link>https://www.france24.com/en/france-holds-teens-on-terror-charges-over-suspected-plot-against-hard-left</link>
+      <guid isPermaLink="false">https://www.france24.com/en/france-holds-teens-on-terror-charges-over-suspected-plot-against-hard-left</guid>
+      <description><![CDATA[French prosecutors have charged two teenagers with terror offences over a suspected plot to attack targets including the headquarters of the hard-left France Unbowed (LFI) party, a judicial source said on Sunday.]]></description>
+      <pubDate>Sun, 20 Dec 2026 15:35:27 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>France 24</source>
     </item>
     <item>
       <title><![CDATA[Rubio brands Cuba a failed state, says U.S. will accelerate change]]></title>
@@ -1569,33 +1614,6 @@
       <source>IT之家</source>
     </item>
     <item>
-      <title><![CDATA[Tops and flops: Which AI predictions came true in 2026?]]></title>
-      <link>https://www.france24.com/en/tops-and-flops-which-ai-predictions-came-true-in-2026</link>
-      <guid isPermaLink="false">https://www.france24.com/en/tops-and-flops-which-ai-predictions-came-true-in-2026</guid>
-      <description><![CDATA[Genius machines, mass unemployment, the end of the world: AI has no shortage of prophets, some selling hype, some selling fear. For the last Tech 24 of the year, Peter O'Brien takes stock of who got 2026 right.]]></description>
-      <pubDate>Sun, 20 Dec 2026 14:58:21 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>France 24</source>
-    </item>
-    <item>
-      <title><![CDATA[Hot brake grounds Cathay Pacific flight to New Delhi at Hong Kong airport]]></title>
-      <link>https://www.scmp.com/news/hong-kong/transport/article/3378773/hot-brake-grounds-cathay-pacific-flight-new-delhi-hong-kong-airport</link>
-      <guid isPermaLink="false">https://www.scmp.com/news/hong-kong/transport/article/3378773/hot-brake-grounds-cathay-pacific-flight-new-delhi-hong-kong-airport</guid>
-      <description><![CDATA[A Cathay Pacific flight bound for New Delhi was unable to take off from Hong Kong airport on Sunday evening because of a brake problem, with firefighters dispatched to the scene. Police said they received a report at 6.29pm that flight CX695 – operated by a Boeing 777-300ER – could not take off beca]]></description>
-      <pubDate>Sun, 20 Dec 2026 14:55:38 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>SCMP</source>
-    </item>
-    <item>
-      <title><![CDATA[Antti Niemi, 1st Finland-born goalie to win Stanley Cup, dead at 43]]></title>
-      <link>https://www.cbc.ca/sports/hockey/nhl/antti-niemi-obit-9.7469464?cmp=rss</link>
-      <guid isPermaLink="false">https://www.cbc.ca/sports/hockey/nhl/antti-niemi-obit-9.7469464?cmp=rss</guid>
-      <description><![CDATA[Antti Niemi, who was the first Finland-born goalie to win the Stanley Cup, has died. He was 43.]]></description>
-      <pubDate>Sun, 20 Dec 2026 14:30:40 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>CBC</source>
-    </item>
-    <item>
       <title><![CDATA[马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速]]></title>
       <link>https://www.qbitai.com/2026/12/518024.html</link>
       <guid isPermaLink="false">https://www.qbitai.com/2026/12/518024.html</guid>
@@ -1603,15 +1621,6 @@
       <pubDate>Sun, 20 Dec 2026 12:47:42 GMT</pubDate>
       <category><![CDATA[AI]]></category>
       <source>量子位</source>
-    </item>
-    <item>
-      <title><![CDATA[JD Vance booed by young conservatives at Turning Point event]]></title>
-      <link>https://www.dw.com/en/jd-vance-booed-by-young-conservatives-at-turning-point-event/a-80267729?maca=en-rss-en-all-1573-rdf</link>
-      <guid isPermaLink="false">https://www.dw.com/en/jd-vance-booed-by-young-conservatives-at-turning-point-event/a-80267729?maca=en-rss-en-all-1573-rdf</guid>
-      <description><![CDATA[The US vice president was heckled while speaking to young conservatives at a Turning Point USA event on Saturday. Vance is a frontrunner for the 2028 Republican presidential nomination but is disliked by many in the GOP.]]></description>
-      <pubDate>Sun, 20 Dec 2026 12:02:00 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>DW English</source>
     </item>
     <item>
       <title><![CDATA[The Best Aer Deals (2026): 15% Off Travel Backpacks, Slings, and More]]></title>
@@ -1641,15 +1650,6 @@
       <source>钛媒体</source>
     </item>
     <item>
-      <title><![CDATA[Dozens injured in Israel as anti-government protests turn violent]]></title>
-      <link>https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95?syn-25a6b1a6=1</link>
-      <guid isPermaLink="false">https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95?syn-25a6b1a6=1</guid>
-      <description><![CDATA[Supporters of Benjamin Netanyahu clash with police, block major highway and start fires]]></description>
-      <pubDate>Sun, 20 Dec 2026 08:41:59 GMT</pubDate>
-      <category><![CDATA[财经]]></category>
-      <source>FT</source>
-    </item>
-    <item>
       <title><![CDATA[電影《沙丘3》中國首映禮取消]]></title>
       <link>https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/trad?at_medium=RSS&amp;amp;at_campaign=rss</link>
       <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/trad?at_medium=RSS&amp;amp;at_campaign=rss</guid>
@@ -1659,6 +1659,15 @@
       <source>BBC 中文</source>
     </item>
     <item>
+      <title><![CDATA[Dozens of protesters arrested and police injured in Israel clashes]]></title>
+      <link>https://news.sky.com/story/dozens-of-protesters-arrested-and-police-officers-injured-in-violent-clashes-in-israel-13625972</link>
+      <guid isPermaLink="false">https://news.sky.com/story/dozens-of-protesters-arrested-and-police-officers-injured-in-violent-clashes-in-israel-13625972</guid>
+      <description><![CDATA[At least 45 protesters were arrested and dozens of police officers were injured following anti-government demonstrations in Israel.]]></description>
+      <pubDate>Sun, 20 Dec 2026 01:55:00 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>Sky News</source>
+    </item>
+    <item>
       <title><![CDATA[Our favorite Installer things of 2026]]></title>
       <link>https://www.theverge.com/tech/1059462/best-things-installer-2026</link>
       <guid isPermaLink="false">https://www.theverge.com/tech/1059462/best-things-installer-2026</guid>
@@ -1666,15 +1675,6 @@
       <pubDate>Sat, 19 Dec 2026 18:42:05 GMT</pubDate>
       <category><![CDATA[科技]]></category>
       <source>The Verge</source>
-    </item>
-    <item>
-      <title><![CDATA[Hundreds arrested in French cost-of-living protests]]></title>
-      <link>https://news.sky.com/story/hundreds-arrested-as-protesters-take-to-streets-of-france-for-cost-of-living-demonstrations-13625889</link>
-      <guid isPermaLink="false">https://news.sky.com/story/hundreds-arrested-as-protesters-take-to-streets-of-france-for-cost-of-living-demonstrations-13625889</guid>
-      <description><![CDATA[French police have arrested 662 people nationwide after protesters defied bans to take part in demonstrations over the cost of living.]]></description>
-      <pubDate>Sat, 19 Dec 2026 18:37:00 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>Sky News</source>
     </item>
     <item>
       <title><![CDATA[中国开始允许大学师生合规访问 Google 等网站]]></title>
@@ -1848,11 +1848,11 @@
       <source>界面新闻</source>
     </item>
     <item>
-      <title><![CDATA[《Agent评测白皮书》系列02：商家 AI 助手的评测与优化闭环实践]]></title>
-      <link>https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html</link>
-      <guid isPermaLink="false">https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html</guid>
-      <description><![CDATA[本文以商家 AI 助手的巡检任务为贯穿案例，介绍如何构建业务 Benchmark，通过评测器校准和错误分析，同时推动评测体系完善与 Agent 能力提升，并借助图灵支撑持续回归与模型选型，为上述方法在具体业务中的落地提供参考。]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:58:02 GMT</pubDate>
+      <title><![CDATA[从 LOOP 到图探索 —— 算法模型的 AutoResearch 自进化系统架构演进之路]]></title>
+      <link>https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html</link>
+      <guid isPermaLink="false">https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html</guid>
+      <description><![CDATA[本文分享这套系统的设计理念、架构演进与可信度设计，希望对大家有所帮助或启发。]]></description>
+      <pubDate>Sun, 20 Dec 2026 22:04:20 GMT</pubDate>
       <category><![CDATA[开发]]></category>
       <source>美团技术</source>
     </item>
@@ -1861,126 +1861,171 @@
       <link>http://china.chinadaily.com.cn/a/202612/20/WS6b27d4fae4b0e14252fd2778.html</link>
       <guid isPermaLink="false">http://china.chinadaily.com.cn/a/202612/20/WS6b27d4fae4b0e14252fd2778.html</guid>
       <description><![CDATA[央广网北京12月20日消息（记者冯成 王佐夫）据中央广播电视总台中国之声《新闻和报纸摘要》报道，连日来，湖北遭遇持续低温雨雪冰冻天气，外卖员、快递员摔伤的就诊量明显上升。武汉一家医院开设的“骑手门诊”增派医护人员，为风雪里奔波的骑手提供及时、便捷诊疗服务。 在武汉市第四医院，医生正在为外卖骑手杨昆检查脚踝。雪天路滑，杨昆下楼梯时不慎崴了脚，刚进医院，接诊台上一块醒目的“骑手门诊”提示牌，让他有些意外。 外卖骑手杨昆：过来的时候，突然发现门口有那个骑手门诊，我就觉得蛮惊讶，过去问了一下，优先拿到号，拿了号就直接到指定的位置，整个过程蛮顺畅的。 在骑手门诊，不用提供额外的工作证明，只要身穿工服或出]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:58:00 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 22:04:16 GMT</pubDate>
       <category><![CDATA[新闻]]></category>
       <source>中国日报</source>
     </item>
     <item>
-      <title><![CDATA['We didn't know': Mother advocates for water safety after accidental drowning deaths of husband and ]]></title>
-      <link>https://www.rnz.co.nz/news/regional/3287420/we-didn-t-know-mother-advocates-for-water-safety-after-accidental-drowning-deaths-of-husband-and-son</link>
-      <guid isPermaLink="false">https://www.rnz.co.nz/news/regional/3287420/we-didn-t-know-mother-advocates-for-water-safety-after-accidental-drowning-deaths-of-husband-and-son</guid>
-      <description><![CDATA[Ian and Samuel Cruickshank were the 24th and 25th victims to drown at Ōpoutere Beach and the surrounding area since 2011.]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:14:57 GMT</pubDate>
+      <title><![CDATA[Coastguard scraps fixed-wing aerial search and rescue service]]></title>
+      <link>https://www.rnz.co.nz/news/emergency/3282548/coastguard-scraps-fixed-wing-aerial-search-and-rescue-service</link>
+      <guid isPermaLink="false">https://www.rnz.co.nz/news/emergency/3282548/coastguard-scraps-fixed-wing-aerial-search-and-rescue-service</guid>
+      <description><![CDATA[Coastguard made the final decision last month to axe the air patrol units in Auckland and Northland, which have been grounded since September.]]></description>
+      <pubDate>Sun, 20 Dec 2026 21:46:13 GMT</pubDate>
       <category><![CDATA[国际]]></category>
       <source>RNZ</source>
     </item>
     <item>
-      <title><![CDATA[How the cost of Christmas has changed since COVID]]></title>
-      <link>https://www.abc.net.au/news/2026-12-21/how-the-cost-of-christmas-has-changed-since-covid/107519658</link>
-      <guid isPermaLink="false">https://www.abc.net.au/news/2026-12-21/how-the-cost-of-christmas-has-changed-since-covid/107519658</guid>
-      <description><![CDATA[The increased cost of living has dominated many conversations in 2026. So consider this my Christmas gift to you: a price guide on how the cost of Christmas has changed.]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:00:00 GMT</pubDate>
+      <title><![CDATA[9yo helps teenager open up about poking croc in the eye to survive attack]]></title>
+      <link>https://www.abc.net.au/news/2026-12-21/girl-wins-humanitarian-award-for-helping-crocodile-attack-victim/107476948</link>
+      <guid isPermaLink="false">https://www.abc.net.au/news/2026-12-21/girl-wins-humanitarian-award-for-helping-crocodile-attack-victim/107476948</guid>
+      <description><![CDATA[A nine-year-old Darwin girl has been recognised with a humanitarian award for helping a crocodile attack survivor, aged 13, open up about the trauma of his ordeal.]]></description>
+      <pubDate>Sun, 20 Dec 2026 20:41:20 GMT</pubDate>
       <category><![CDATA[国际]]></category>
       <source>ABC Australia</source>
     </item>
     <item>
-      <title><![CDATA[Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk]]></title>
-      <link>https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss</link>
-      <guid isPermaLink="false">https://www.aljazeera.com/news/2026/12/20/bipartisan-compromise-clears-us-spy-powers-renewal-heads-to-trumps-desk?traffic_source=rss</guid>
-      <description><![CDATA[US Senate approves FISA renewal, extending spy powers amid heated debates over privacy and national security concerns.]]></description>
-      <pubDate>Sun, 20 Dec 2026 17:55:17 GMT</pubDate>
+      <title><![CDATA[US Senate fails to pass defence policy budget maybe breaking 65-year streak]]></title>
+      <link>https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss</link>
+      <guid isPermaLink="false">https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss</guid>
+      <description><![CDATA[Lawmakers rejected the $1.15 trillion defence bill, marking its fourth congressional defeat this month.]]></description>
+      <pubDate>Sun, 20 Dec 2026 20:01:23 GMT</pubDate>
       <category><![CDATA[国际]]></category>
       <source>Al Jazeera</source>
     </item>
     <item>
-      <title><![CDATA[[Local LLM] cohere 是新的 sota ASR 模型]]></title>
-      <link>https://www.v2ex.com/t/1266130#reply5</link>
-      <guid isPermaLink="false">https://www.v2ex.com/t/1266130#reply5</guid>
-      <description><![CDATA[测试了下最近 Cohere 的两个新 ASR 模型，大部分场景都优于 qwen 并且速度是 qwen 的 3-4 倍基本可以无脑替换了。例外是流式的场景， cohere 没有优化资源占用基本持平 Qwen3-ASR 0.6B Qwen3-ASR 1.7B Cohere Nano Cohere 2B Japanese conversations (CER) 14.3% 11.1% 8.5% 7.2% Japanese, FLEURS (CER) 9.6% 6.0% 5.3% 3.3% Korean, FLEURS (CER) 4.9% 3.7% 3.1% 2.2% Chinese, FLEURS]]></description>
-      <pubDate>Sun, 20 Dec 2026 17:55:00 GMT</pubDate>
-      <category><![CDATA[开发]]></category>
-      <source>V2EX</source>
+      <title><![CDATA[French police detain 2 teenagers over ‘terror’ plot targeting Melenchon’s far-left party]]></title>
+      <link>https://www.scmp.com/news/world/europe/article/3378778/french-police-detain-2-teenagers-over-terror-plot-targeting-melenchons-far-left-party</link>
+      <guid isPermaLink="false">https://www.scmp.com/news/world/europe/article/3378778/french-police-detain-2-teenagers-over-terror-plot-targeting-melenchons-far-left-party</guid>
+      <description><![CDATA[Two teenagers have ⁠been detained in ⁠France over an ⁠alleged terror plot that included plans to send poison to the headquarters of Jean-Luc Melenchon’s far-left France Unbowed party (LFI), Le Monde newspaper reported on Sunday. Anti-terrorism prosecutors confirmed the case but did not specify the i]]></description>
+      <pubDate>Sun, 20 Dec 2026 19:39:55 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>SCMP</source>
     </item>
     <item>
-      <title><![CDATA[Change these settings on your Blink security cameras right away]]></title>
-      <link>https://www.engadget.com/2345423/change-these-settings-blink-security-cameras-right-away/</link>
-      <guid isPermaLink="false">https://www.engadget.com/2345423/change-these-settings-blink-security-cameras-right-away/</guid>
-      <description><![CDATA[Ensure your footage is secure, and stop your camera from draining its battery.]]></description>
-      <pubDate>Sun, 20 Dec 2026 17:45:00 GMT</pubDate>
-      <category><![CDATA[科技]]></category>
-      <source>Engadget</source>
-    </item>
-    <item>
-      <title><![CDATA[Rozz Games quits the game industry after someone used ChatGPT to clone his game]]></title>
-      <link>https://twitter.com/IndieGameJoe/status/2134655237818294442</link>
-      <guid isPermaLink="false">https://twitter.com/IndieGameJoe/status/2134655237818294442</guid>
-      <description><![CDATA[Comments]]></description>
-      <pubDate>Sun, 20 Dec 2026 17:35:58 GMT</pubDate>
-      <category><![CDATA[开发]]></category>
-      <source>Hacker News</source>
-    </item>
-    <item>
-      <title><![CDATA[套现约208万美元，Doge代币桥攻击者出售约1000亿枚铸造DOGE]]></title>
-      <link>https://www.odaily.news/zh-CN/newsflash/549175</link>
-      <guid isPermaLink="false">https://www.odaily.news/zh-CN/newsflash/549175</guid>
-      <description><![CDATA[Odaily星球日报讯 据 Blockaid 监测，以太坊和 BSC 上的 Doge 代币桥正遭受持续攻击，该 Doge 并非 Dogecoin。同一铸造者签名路径被使用两次：UTC 14:50，约 1 亿亿亿枚无抵押封装 DOGE 被铸造；32 分钟后，另有约 8.856 亿枚被铸造至第二个地址。通过铸造和出售两笔交易，约 1000 亿枚铸造出的 DOGE 被卖出，套现约 208 万美元，约合 1353 枚 ETH。攻击仍在持续。]]></description>
-      <pubDate>Sun, 20 Dec 2026 17:12:33 GMT</pubDate>
+      <title><![CDATA[第三次尝试，亚利桑那州参议员Wendy Rogers预提交公共资金投资比特币法案]]></title>
+      <link>https://www.odaily.news/zh-CN/newsflash/549187</link>
+      <guid isPermaLink="false">https://www.odaily.news/zh-CN/newsflash/549187</guid>
+      <description><![CDATA[Odaily星球日报讯 Bitcoin News 在 X 平台发文表示，亚利桑那州参议员 Wendy Rogers 已预提交 SB 1050，这是她第三次尝试让该州将公共资金投入比特币。该法案允许州财政部长和公共退休系统将其控制的资金最多 10%投资于虚拟货币，包括比特币和合规稳定币。若美国财政部设立战略比特币储备，亚利桑那州可将其比特币存放在该储备内的隔离账户中。州长 Katie Hobbs 于 2025 年 5 月否决了第一版，上一会期的法案 6 月在众议院以 27 票赞成、30 票反对未获通过。]]></description>
+      <pubDate>Sun, 20 Dec 2026 19:34:00 GMT</pubDate>
       <category><![CDATA[财经]]></category>
       <source>Odaily快讯</source>
     </item>
     <item>
-      <title><![CDATA[Ukraine Launches Fresh Strikes on Key Crimean Bridge]]></title>
-      <link>https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html</link>
-      <guid isPermaLink="false">https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html</guid>
-      <description><![CDATA[Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine’s main objectives.]]></description>
-      <pubDate>Sun, 20 Dec 2026 16:54:43 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>NYT World</source>
+      <title><![CDATA[3 cool AI features you can try on your Apple Watch]]></title>
+      <link>https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/</link>
+      <guid isPermaLink="false">https://www.engadget.com/2345350/cool-ai-features-for-apple-watch/</guid>
+      <description><![CDATA[Apple Intelligence has made its way to the Apple Watch. Here are three AI features to try on the latest models and what you need to run them.]]></description>
+      <pubDate>Sun, 20 Dec 2026 19:30:00 GMT</pubDate>
+      <category><![CDATA[科技]]></category>
+      <source>Engadget</source>
     </item>
     <item>
-      <title><![CDATA[I retired at 40 and felt like I lost my identity—the cure was returning to what I loved at 16]]></title>
-      <link>https://www.cnbc.com/make-it/2026/12/20/early-retirement-40-rediscovering-teenage-passions.html</link>
-      <guid isPermaLink="false">https://www.cnbc.com/make-it/2026/12/20/early-retirement-40-rediscovering-teenage-passions.html</guid>
-      <description><![CDATA[When Bernadette Joy retired at 40, she didn't know who she was without her work. She says returning to her teenage passions helped her find a sense of purpose.]]></description>
-      <pubDate>Sun, 20 Dec 2026 16:30:02 GMT</pubDate>
-      <category><![CDATA[财经]]></category>
-      <source>CNBC</source>
+      <title><![CDATA[Studying spotted lanternflies' pee could help researchers devise ways to control these invasive inse]]></title>
+      <link>https://phys.org/news/2026-12-lanternflies-pee-ways-invasive-insects.html</link>
+      <guid isPermaLink="false">https://phys.org/news/2026-12-lanternflies-pee-ways-invasive-insects.html</guid>
+      <description><![CDATA[We know you're supposed to squash these guys if you ever happen to meet one. But not here, at a U.S. Department of Agriculture lab in Massachusetts, where our high-speed cameras with high-magnification lenses focused on spotted lanternflies. These enigmatic red, white and black bugs, native to Asia ]]></description>
+      <pubDate>Sun, 20 Dec 2026 19:00:01 GMT</pubDate>
+      <category><![CDATA[科学]]></category>
+      <source>Phys.org</source>
     </item>
     <item>
-      <title><![CDATA[South East Water Mulls Funding Options Including New Investors]]></title>
-      <link>https://www.bloomberg.com/news/articles/2026-12-20/south-east-water-mulls-funding-options-including-new-investors</link>
-      <guid isPermaLink="false">https://www.bloomberg.com/news/articles/2026-12-20/south-east-water-mulls-funding-options-including-new-investors</guid>
-      <description><![CDATA[South East Water’s shareholders are exploring options including introducing new investors into the business, the company said on Sunday.]]></description>
-      <pubDate>Sun, 20 Dec 2026 16:05:59 GMT</pubDate>
-      <category><![CDATA[财经]]></category>
-      <source>Bloomberg</source>
+      <title><![CDATA[[宽带症候群] 关于上海精品网的疑问]]></title>
+      <link>https://www.v2ex.com/t/1266084#reply6</link>
+      <guid isPermaLink="false">https://www.v2ex.com/t/1266084#reply6</guid>
+      <description><![CDATA[想问问各位开了精品网的大佬,直接用精品网访问国内 APP 会卡吗,之前有看到说精品网只有访问海外有加速,国内访问还要绕路走骨干网才能访问,延迟还会变高,这是真的吗🫪]]></description>
+      <pubDate>Sun, 20 Dec 2026 18:47:55 GMT</pubDate>
+      <category><![CDATA[开发]]></category>
+      <source>V2EX</source>
     </item>
     <item>
-      <title><![CDATA[Japan's $410bn defence overhaul wins US and European support as China and Russia object]]></title>
-      <link>https://www.euronews.com/2026/12/20/japans-410bn-defence-overhaul-wins-us-and-european-support-as-china-and-russia-object</link>
-      <guid isPermaLink="false">https://www.euronews.com/2026/12/20/japans-410bn-defence-overhaul-wins-us-and-european-support-as-china-and-russia-object</guid>
-      <description><![CDATA[Tokyo's new security strategy aims to prepare the country for prolonged conflicts, drawing lessons from the war in Ukraine, as regional powers offer sharply different responses.]]></description>
-      <pubDate>Sun, 20 Dec 2026 16:01:23 GMT</pubDate>
+      <title><![CDATA[Dushanbe World Judo Masters delivers a spectacular finale to 2026]]></title>
+      <link>https://www.euronews.com/2026/12/20/dushanbe-world-judo-masters-delivers-a-spectacular-finale-to-2026</link>
+      <guid isPermaLink="false">https://www.euronews.com/2026/12/20/dushanbe-world-judo-masters-delivers-a-spectacular-finale-to-2026</guid>
+      <description><![CDATA[Goki Tajima and Mizuki Sugimura struck gold for Japan, while Ilia Sulamanidze added another Masters title to his collection. Celia Cancan defeated the reigning world champion, and Muzaffarbek Turoboyev closed the 2026 World Judo Tour with a spectacular ippon.]]></description>
+      <pubDate>Sun, 20 Dec 2026 18:26:39 GMT</pubDate>
       <category><![CDATA[国际]]></category>
       <source>Euronews</source>
     </item>
     <item>
-      <title><![CDATA[The cursed cow and the unlucky charm: The conviction of England's last 'witch']]></title>
-      <link>https://phys.org/news/2026-12-cursed-cow-unlucky-charm-conviction.html</link>
-      <guid isPermaLink="false">https://phys.org/news/2026-12-cursed-cow-unlucky-charm-conviction.html</guid>
-      <description><![CDATA[The last witchcraft execution to take place in England might have been almost half a century later than previously thought, according to new research by emeritus Professor Bernard Capp of the University of Warwick.]]></description>
-      <pubDate>Sun, 20 Dec 2026 16:00:02 GMT</pubDate>
-      <category><![CDATA[科学]]></category>
-      <source>Phys.org</source>
+      <title><![CDATA['Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations]]></title>
+      <link>https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html</link>
+      <guid isPermaLink="false">https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html</guid>
+      <description><![CDATA[Disney and Marvel's "Avengers: Doomsday" and Warner Bros.' "Dune: Part Three" boosted the weekend box office to an estimated record of $460.2 million.]]></description>
+      <pubDate>Sun, 20 Dec 2026 18:18:29 GMT</pubDate>
+      <category><![CDATA[财经]]></category>
+      <source>CNBC</source>
+    </item>
+    <item>
+      <title><![CDATA[A 17 year old macOS bug]]></title>
+      <link>https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug</link>
+      <guid isPermaLink="false">https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug</guid>
+      <description><![CDATA[Comments]]></description>
+      <pubDate>Sun, 20 Dec 2026 18:11:16 GMT</pubDate>
+      <category><![CDATA[开发]]></category>
+      <source>Hacker News</source>
+    </item>
+    <item>
+      <title><![CDATA[Local governments in Upstate New York sue Trump over Lake Ontario name change]]></title>
+      <link>https://www.cbc.ca/news/world/rochester-monroe-county-sue-trump-lake-ontario-9.7469589?cmp=rss</link>
+      <guid isPermaLink="false">https://www.cbc.ca/news/world/rochester-monroe-county-sue-trump-lake-ontario-9.7469589?cmp=rss</guid>
+      <description><![CDATA[The City of Rochester and Monroe County in upstate New York sued U.S. President Donald Trump on Friday over his decision to change the name of Lake Ontario to Lake America, alleging the move has harmed the region financially and is a sign of "blatant disrespect" toward Indigenous people.]]></description>
+      <pubDate>Sun, 20 Dec 2026 17:26:14 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>CBC</source>
+    </item>
+    <item>
+      <title><![CDATA[U.K. Court Suspends Wife’s Power of Attorney Over British Explorer Ranulph Fiennes]]></title>
+      <link>https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html</link>
+      <guid isPermaLink="false">https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html</guid>
+      <description><![CDATA[Friends and relatives of Sir Ranulph Fiennes, 82, a national figure diagnosed with Parkinson’s, had accused his wife of concealing his whereabouts.]]></description>
+      <pubDate>Sun, 20 Dec 2026 17:24:19 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>NYT World</source>
+    </item>
+    <item>
+      <title><![CDATA[TechCrunch Mobility: From a beer run to a driverless truck business]]></title>
+      <link>https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/</link>
+      <guid isPermaLink="false">https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/</guid>
+      <description><![CDATA[Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.]]></description>
+      <pubDate>Sun, 20 Dec 2026 17:05:00 GMT</pubDate>
+      <category><![CDATA[科技]]></category>
+      <source>TechCrunch</source>
+    </item>
+    <item>
+      <title><![CDATA[JD Vance Criticized for Midterm Losses, Market Looking Ahead for 2027]]></title>
+      <link>https://www.bloomberg.com/news/videos/2026-12-20/bloomberg-this-weekend-12-20-2026-video</link>
+      <guid isPermaLink="false">https://www.bloomberg.com/news/videos/2026-12-20/bloomberg-this-weekend-12-20-2026-video</guid>
+      <description><![CDATA[The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by Jorge Perez, Related Group, Founding Executive Chairman, Tony Crescenzi, Executive VP and Generalis]]></description>
+      <pubDate>Sun, 20 Dec 2026 17:00:29 GMT</pubDate>
+      <category><![CDATA[财经]]></category>
+      <source>Bloomberg</source>
     </item>
     <item>
       <title><![CDATA[Vance calls out hecklers as he's booed at conservative conference]]></title>
       <link>https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&amp;amp;at_campaign=rss</link>
       <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&amp;amp;at_campaign=rss</guid>
-      <description><![CDATA[The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.]]></description>
+      <description><![CDATA[The vice-president hits out at "ankle-biters" as protesters in the crowd chant against the Iran war.]]></description>
       <pubDate>Sun, 20 Dec 2026 15:29:13 GMT</pubDate>
       <category><![CDATA[国际]]></category>
       <source>BBC World</source>
+    </item>
+    <item>
+      <title><![CDATA[Israel: Eisenkot 'won't surrender' after violent far-right protests]]></title>
+      <link>https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf</link>
+      <guid isPermaLink="false">https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf</guid>
+      <description><![CDATA[Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of current PM Gadi Eisenkot. The new PM says he "will not surrender" to violence.]]></description>
+      <pubDate>Sun, 20 Dec 2026 15:15:00 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>DW English</source>
+    </item>
+    <item>
+      <title><![CDATA[Tops and flops: Which AI predictions came true in 2026?]]></title>
+      <link>https://www.france24.com/en/tops-and-flops-which-ai-predictions-came-true-in-2026</link>
+      <guid isPermaLink="false">https://www.france24.com/en/tops-and-flops-which-ai-predictions-came-true-in-2026</guid>
+      <description><![CDATA[Genius machines, mass unemployment, the end of the world: AI has no shortage of prophets, some selling hype, some selling fear. For the last Tech 24 of the year, Peter O'Brien takes stock of who got 2026 right.]]></description>
+      <pubDate>Sun, 20 Dec 2026 14:58:21 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>France 24</source>
     </item>
     <item>
       <title><![CDATA[PS5 独占惊悚游戏《直到黎明 2》开发完成进厂压盘，2027 年 1 月 28 日发售]]></title>
@@ -1992,33 +2037,6 @@
       <source>IT之家</source>
     </item>
     <item>
-      <title><![CDATA[Timothée Chalamet drops F-bomb in plea for AI guardrails during SNL closing monologue]]></title>
-      <link>https://www.cbc.ca/news/entertainment/chalamet-artificial-intelligence-guardrails-9.7469453?cmp=rss</link>
-      <guid isPermaLink="false">https://www.cbc.ca/news/entertainment/chalamet-artificial-intelligence-guardrails-9.7469453?cmp=rss</guid>
-      <description><![CDATA[Four-time Oscar nominee and Dune: Part Three star Timothée Chalamet interrupted his goodbye monologue on Saturday Night Live this weekend to plead for guardrails on artificial intelligence.]]></description>
-      <pubDate>Sun, 20 Dec 2026 14:28:12 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>CBC</source>
-    </item>
-    <item>
-      <title><![CDATA[US Senate confirms more than 100 Trump nominees before GOP loses majority]]></title>
-      <link>https://www.france24.com/en/americas/20261220-us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority-to-democrats</link>
-      <guid isPermaLink="false">https://www.france24.com/en/americas/20261220-us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority-to-democrats</guid>
-      <description><![CDATA[The US Senate on Sunday confirmed more than 100 of President Donald Trump’s executive branch nominees, as Republicans rush to fill posts before losing control of the chamber to Democrats in January of next year. Democrats have so far been largely quiet about their strategy for handling Trump nominee]]></description>
-      <pubDate>Sun, 20 Dec 2026 14:28:03 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>France 24</source>
-    </item>
-    <item>
-      <title><![CDATA[Suspected Chinese spy satellite survived collision with space rock, study says]]></title>
-      <link>https://www.scmp.com/news/china/science/article/3378748/suspected-chinese-spy-satellite-survived-collision-space-rock-study-says</link>
-      <guid isPermaLink="false">https://www.scmp.com/news/china/science/article/3378748/suspected-chinese-spy-satellite-survived-collision-space-rock-study-says</guid>
-      <description><![CDATA[An alleged Chinese military satellite survived a collision with a space rock despite earlier reports that it had broken apart, a new study has concluded. Researchers from Xian Jiaotong University said the Yaogan-50 02 satellite had shed 62 small pieces, mostly from its skin. The exact date of the co]]></description>
-      <pubDate>Sun, 20 Dec 2026 14:00:08 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>SCMP</source>
-    </item>
-    <item>
       <title><![CDATA[2026年11月国内显卡渠道出货量同比降约56%]]></title>
       <link>https://m.cnbeta.com.tw/view/1591690.htm</link>
       <guid isPermaLink="false">https://m.cnbeta.com.tw/view/1591690.htm</guid>
@@ -2028,6 +2046,15 @@
       <source>cnBeta</source>
     </item>
     <item>
+      <title><![CDATA[The economics of Manchester United’s decline]]></title>
+      <link>https://www.ft.com/content/b63daae0-adcd-47b0-85c7-ae3bd61925f7?syn-25a6b1a6=1</link>
+      <guid isPermaLink="false">https://www.ft.com/content/b63daae0-adcd-47b0-85c7-ae3bd61925f7?syn-25a6b1a6=1</guid>
+      <description><![CDATA[The fall of a footballing giant reveals the costs of a broken production function]]></description>
+      <pubDate>Sun, 20 Dec 2026 12:00:01 GMT</pubDate>
+      <category><![CDATA[财经]]></category>
+      <source>FT</source>
+    </item>
+    <item>
       <title><![CDATA[10 Best Coffee Subscriptions (2026), Tested by Caffeine Hounds]]></title>
       <link>https://www.wired.com/story/best-coffee-subscription/</link>
       <guid isPermaLink="false">https://www.wired.com/story/best-coffee-subscription/</guid>
@@ -2035,15 +2062,6 @@
       <pubDate>Sun, 20 Dec 2026 11:06:00 GMT</pubDate>
       <category><![CDATA[科技]]></category>
       <source>Wired</source>
-    </item>
-    <item>
-      <title><![CDATA[Germany news: Magdeburg marks 2 years since Christmas market attack]]></title>
-      <link>https://www.dw.com/en/germany-news-magdeburg-marks-2-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-all-1573-rdf</link>
-      <guid isPermaLink="false">https://www.dw.com/en/germany-news-magdeburg-marks-2-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-all-1573-rdf</guid>
-      <description><![CDATA[This weekend, Germany is honoring the victims of terror attacks on two Christmas markets: 10 years ago in Berlin and two years ago in Magdeburg. DW has more.]]></description>
-      <pubDate>Sun, 20 Dec 2026 10:16:00 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>DW English</source>
     </item>
     <item>
       <title><![CDATA[Trump wants a Venezuela gold rush, but armed groups control the mining regions]]></title>
@@ -2082,15 +2100,6 @@
       <source>钛媒体</source>
     </item>
     <item>
-      <title><![CDATA[Foie gras, turkey and politics: France gears up for divisive Christmas]]></title>
-      <link>https://www.ft.com/content/25f78881-262a-4393-836e-08d777bb4e1b?syn-25a6b1a6=1</link>
-      <guid isPermaLink="false">https://www.ft.com/content/25f78881-262a-4393-836e-08d777bb4e1b?syn-25a6b1a6=1</guid>
-      <description><![CDATA[Presidential candidates arm supporters for festive dinner table debates ahead of wide-open 2027 presidential election]]></description>
-      <pubDate>Sun, 20 Dec 2026 05:00:11 GMT</pubDate>
-      <category><![CDATA[财经]]></category>
-      <source>FT</source>
-    </item>
-    <item>
       <title><![CDATA[從農民工到零零後派對：「殺馬特」為何在中國重新流行？]]></title>
       <link>https://www.bbc.com/zhongwen/articles/cqkgrrd7lv1po/trad?at_medium=RSS&amp;amp;at_campaign=rss</link>
       <guid isPermaLink="false">https://www.bbc.com/zhongwen/articles/cqkgrrd7lv1po/trad?at_medium=RSS&amp;amp;at_campaign=rss</guid>
@@ -2100,13 +2109,13 @@
       <source>BBC 中文</source>
     </item>
     <item>
-      <title><![CDATA[Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban]]></title>
-      <link>https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/</link>
-      <guid isPermaLink="false">https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/</guid>
-      <description><![CDATA[NYC passed a separate ban on December 12.]]></description>
-      <pubDate>Sat, 19 Dec 2026 21:26:42 GMT</pubDate>
-      <category><![CDATA[科技]]></category>
-      <source>TechCrunch</source>
+      <title><![CDATA[Hundreds arrested in French cost-of-living protests]]></title>
+      <link>https://news.sky.com/story/hundreds-arrested-as-protesters-take-to-streets-of-france-for-cost-of-living-demonstrations-13625889</link>
+      <guid isPermaLink="false">https://news.sky.com/story/hundreds-arrested-as-protesters-take-to-streets-of-france-for-cost-of-living-demonstrations-13625889</guid>
+      <description><![CDATA[French police have arrested 662 people nationwide after protesters defied bans to take part in demonstrations over the cost of living.]]></description>
+      <pubDate>Sat, 19 Dec 2026 18:37:00 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>Sky News</source>
     </item>
     <item>
       <title><![CDATA[These are our favorite on-sale gifts you can still grab ahead of Christmas]]></title>
@@ -2134,15 +2143,6 @@
       <pubDate>Sat, 19 Dec 2026 04:05:00 GMT</pubDate>
       <category><![CDATA[国际]]></category>
       <source>Politico EU</source>
-    </item>
-    <item>
-      <title><![CDATA[US soldier who bet over $400k on Maduro's capture found guilty of wire fraud]]></title>
-      <link>https://news.sky.com/story/us-soldier-who-helped-capture-nicolas-maduro-guilty-of-wire-fraud-after-betting-over-400k-on-his-removal-13625528</link>
-      <guid isPermaLink="false">https://news.sky.com/story/us-soldier-who-helped-capture-nicolas-maduro-guilty-of-wire-fraud-after-betting-over-400k-on-his-removal-13625528</guid>
-      <description><![CDATA[A US soldier who was on the team that captured Nicolas Maduro has been found guilty of wire fraud after betting on the Venezuelan leader's removal on Polymarket.]]></description>
-      <pubDate>Sat, 19 Dec 2026 01:51:00 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>Sky News</source>
     </item>
     <item>
       <title><![CDATA[PBS station learned “important lessons” after losing access to 50TB of data]]></title>
@@ -2298,112 +2298,148 @@
       <source>界面新闻</source>
     </item>
     <item>
-      <title><![CDATA[美团 LongCat-2.5 正式开源：从看见，到抵达]]></title>
-      <link>https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html</link>
-      <guid isPermaLink="false">https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html</guid>
-      <description><![CDATA[美团正式开源 LongCat-2.5，采用MIT协议，支持商用推理部署与二次训练，无需额外授权。]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:58:02 GMT</pubDate>
+      <title><![CDATA[SLM 生成式高并发推理引擎：延迟约束下的有效吞吐优化]]></title>
+      <link>https://tech.meituan.com/2026/10/15/Small-Language-Model-in-meituan.html</link>
+      <guid isPermaLink="false">https://tech.meituan.com/2026/10/15/Small-Language-Model-in-meituan.html</guid>
+      <description><![CDATA[本文为SLM（Small Language Model， 小参数量语言模型0.5~1B）在搜推场景的大规模落地提供了一套高性能、可复用的工程实践。]]></description>
+      <pubDate>Sun, 20 Dec 2026 22:04:20 GMT</pubDate>
       <category><![CDATA[开发]]></category>
       <source>美团技术</source>
     </item>
     <item>
-      <title><![CDATA[Mothers get 'triple whammy' with undermining of Equal Pay Act - Jobs For Mums]]></title>
-      <link>https://www.rnz.co.nz/news/political/3288385/mothers-get-triple-whammy-with-undermining-of-equal-pay-act-jobs-for-mums</link>
-      <guid isPermaLink="false">https://www.rnz.co.nz/news/political/3288385/mothers-get-triple-whammy-with-undermining-of-equal-pay-act-jobs-for-mums</guid>
-      <description><![CDATA[The government's decision to double down on its pay equity changes will cost everyone, says Mela Lush.]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:06:10 GMT</pubDate>
+      <title><![CDATA[Christopher Luxon turns down Chris Hipkins' offer to bring Parliament back before Christmas]]></title>
+      <link>https://www.rnz.co.nz/news/politics_election-2026/3291526/christopher-luxon-turns-down-chris-hipkins-offer-to-bring-parliament-back-before-christmas</link>
+      <guid isPermaLink="false">https://www.rnz.co.nz/news/politics_election-2026/3291526/christopher-luxon-turns-down-chris-hipkins-offer-to-bring-parliament-back-before-christmas</guid>
+      <description><![CDATA[Labour offered National an opportunity for Parliament to sit this week, to get MPs sworn in and give staff certainty before Christmas.]]></description>
+      <pubDate>Sun, 20 Dec 2026 21:37:52 GMT</pubDate>
       <category><![CDATA[国际]]></category>
       <source>RNZ</source>
     </item>
     <item>
-      <title><![CDATA[Britain’s PM wants to axe a resplendently bonkers institution. What could go wrong?]]></title>
-      <link>https://www.abc.net.au/news/2026-12-21/burnham-plan-to-remove-house-of-lords-for-sentate/107521228</link>
-      <guid isPermaLink="false">https://www.abc.net.au/news/2026-12-21/burnham-plan-to-remove-house-of-lords-for-sentate/107521228</guid>
-      <description><![CDATA[There are many enjoyable comedic elements to Burnham's plan to abolish the House of Lords and install in its place ... a Senate.]]></description>
-      <pubDate>Sun, 20 Dec 2026 18:00:00 GMT</pubDate>
+      <title><![CDATA[The NT EPA worried about carcinogens. Then it gave Santos extra polluting days]]></title>
+      <link>https://www.abc.net.au/news/2026-12-21/santos-darwin-lng-foi-shows-nt-epa-pollution-concerns/107506804</link>
+      <guid isPermaLink="false">https://www.abc.net.au/news/2026-12-21/santos-darwin-lng-foi-shows-nt-epa-pollution-concerns/107506804</guid>
+      <description><![CDATA[FOI documents show the Northern Territory's environmental regulator repeatedly raised concerns about a carcinogenic chemical pumping out of Santos's gas export hub on Darwin Harbour — before ultimately approving dozens of extra polluting days.]]></description>
+      <pubDate>Sun, 20 Dec 2026 20:34:05 GMT</pubDate>
       <category><![CDATA[国际]]></category>
       <source>ABC Australia</source>
     </item>
     <item>
-      <title><![CDATA[Cuba ‘ready for dialogue’, ambassador to UN says]]></title>
-      <link>https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss</link>
-      <guid isPermaLink="false">https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss</guid>
-      <description><![CDATA[The remarks come as speculation grows Washington is planning a military operation to overthrow Cuban government.]]></description>
-      <pubDate>Sun, 20 Dec 2026 17:46:07 GMT</pubDate>
+      <title><![CDATA[Beirut shooting leaves one person dead after Hezbollah rally]]></title>
+      <link>https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss</link>
+      <guid isPermaLink="false">https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss</guid>
+      <description><![CDATA[Gunfire erupted in Beirut after a mass rally by Hezbollah supporters, leaving one person dead and many others wounded.]]></description>
+      <pubDate>Sun, 20 Dec 2026 19:32:57 GMT</pubDate>
       <category><![CDATA[国际]]></category>
       <source>Al Jazeera</source>
     </item>
     <item>
-      <title><![CDATA[[推广] 智友社回馈 V 站新老客户，抽送第 18 波 10 个智友社的 Grok Plus 稳定特殊渠道月卡独享成品号 1]]></title>
-      <link>https://www.v2ex.com/t/1266131#reply0</link>
-      <guid isPermaLink="false">https://www.v2ex.com/t/1266131#reply0</guid>
-      <description><![CDATA[各位 V 友好，感谢大家一直以来对我们智友社的支持和关注。 我们智友社的初衷是帮大家寻找市面上稳定的主流 AI 特价渠道，鉴于目前国外主流 AI 的正价订购价格昂贵，我们发现市面上有不少的价格实惠的特殊渠道 AI 产品，可惜质量参差不齐，为了节省大家的时间跟金钱，我们花了不少精力对各个渠道商的特价 AI 进行了购买评测，再从中选取稳定的渠道上架出售，我们也欢迎各位佬友跟我们推荐稳定的特殊渠道 AI，我们会自费购买进行稳定性测试，测试通过后也能让更多的人能受益！ 由于目前国外 AI 并不能上架国内主流购物平台，所以我们只能把店铺开在了链动小铺，您有问题可以随时联系我们 QQ 客服，我们会协助您一]]></description>
-      <pubDate>Sun, 20 Dec 2026 17:46:01 GMT</pubDate>
-      <category><![CDATA[开发]]></category>
-      <source>V2EX</source>
-    </item>
-    <item>
-      <title><![CDATA[How to turn off the MacBook Pro glowing LED logo]]></title>
-      <link>https://www.engadget.com/2345429/how-to-turn-off-macbook-pro-proled-xdr-display-led-logo/</link>
-      <guid isPermaLink="false">https://www.engadget.com/2345429/how-to-turn-off-macbook-pro-proled-xdr-display-led-logo/</guid>
-      <description><![CDATA[After a decade of non-glowing Apple logos, the back of the new MacBook Pro lights up again. But if you find that a bit flashy, there's a solution.]]></description>
-      <pubDate>Sun, 20 Dec 2026 17:30:00 GMT</pubDate>
+      <title><![CDATA[Before you replace your Wi-Fi router, do this first]]></title>
+      <link>https://www.engadget.com/2345356/before-replace-wifi-router-do-this-first/</link>
+      <guid isPermaLink="false">https://www.engadget.com/2345356/before-replace-wifi-router-do-this-first/</guid>
+      <description><![CDATA[Don't replace your Wi-Fi router yet. Learn how placement, frequency bands, channel congestion and traffic settings can fix dead zones and slow speeds.]]></description>
+      <pubDate>Sun, 20 Dec 2026 19:15:00 GMT</pubDate>
       <category><![CDATA[科技]]></category>
       <source>Engadget</source>
     </item>
     <item>
-      <title><![CDATA[Eating blueberries increases blood flow to brain regions linked to cognition]]></title>
-      <link>https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html</link>
-      <guid isPermaLink="false">https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html</guid>
-      <description><![CDATA[Comments]]></description>
-      <pubDate>Sun, 20 Dec 2026 16:57:50 GMT</pubDate>
+      <title><![CDATA[[推广] 智友社回馈 V 站新老客户，抽送第 18 波 10 个智友社的 Grok Plus 稳定特殊渠道月卡独享成品号 1]]></title>
+      <link>https://www.v2ex.com/t/1266131#reply1</link>
+      <guid isPermaLink="false">https://www.v2ex.com/t/1266131#reply1</guid>
+      <description><![CDATA[各位 V 友好，感谢大家一直以来对我们智友社的支持和关注。 我们智友社的初衷是帮大家寻找市面上稳定的主流 AI 特价渠道，鉴于目前国外主流 AI 的正价订购价格昂贵，我们发现市面上有不少的价格实惠的特殊渠道 AI 产品，可惜质量参差不齐，为了节省大家的时间跟金钱，我们花了不少精力对各个渠道商的特价 AI 进行了购买评测，再从中选取稳定的渠道上架出售，我们也欢迎各位佬友跟我们推荐稳定的特殊渠道 AI，我们会自费购买进行稳定性测试，测试通过后也能让更多的人能受益！ 由于目前国外 AI 并不能上架国内主流购物平台，所以我们只能把店铺开在了链动小铺，您有问题可以随时联系我们 QQ 客服，我们会协助您一]]></description>
+      <pubDate>Sun, 20 Dec 2026 18:46:01 GMT</pubDate>
       <category><![CDATA[开发]]></category>
-      <source>Hacker News</source>
+      <source>V2EX</source>
     </item>
     <item>
-      <title><![CDATA[Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again]]></title>
-      <link>https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html</link>
-      <guid isPermaLink="false">https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html</guid>
-      <description><![CDATA[Right-wing opponents of Gadi Eisenkot’s government clashed with the police and chanted anti-Arab slogans. Since losing power, Benjamin Netanyahu has urged his supporters onto the streets.]]></description>
-      <pubDate>Sun, 20 Dec 2026 16:34:34 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>NYT World</source>
-    </item>
-    <item>
-      <title><![CDATA[Solana核心开发者目标2027年2月实现后量子资产安全与共识安全]]></title>
-      <link>https://www.odaily.news/zh-CN/newsflash/549171</link>
-      <guid isPermaLink="false">https://www.odaily.news/zh-CN/newsflash/549171</guid>
-      <description><![CDATA[Odaily星球日报讯 Solana 在 X 平台发文表示，Solana 核心开发者将后量子资产安全与共识安全的共同目标时间定在 2027 年 2 月。已上线进展包括 2026 年 7 月 Quantumglow 提案发布、2026 年 10 月 PQC Agave 原型集群、2026 年 12 月 PQC Agave 公共测试网及主网 PQC 多重签名。即将上线的事项包括 2027 年 2 月主网 PQC 签名上线，以及 2027 年 2 月主网 PQC 终局性与共识安全上线。]]></description>
-      <pubDate>Sun, 20 Dec 2026 16:18:29 GMT</pubDate>
+      <title><![CDATA[美国参议院以50比47票确认4名SEC及CFTC委员，宣誓就职后两机构将恢复两党代表性]]></title>
+      <link>https://www.odaily.news/zh-CN/newsflash/549183</link>
+      <guid isPermaLink="false">https://www.odaily.news/zh-CN/newsflash/549183</guid>
+      <description><![CDATA[Odaily星球日报讯 Fox Business 加密记者在 X 平台发文表示，美国参议院周日凌晨以 50 比 47 票确认 Steven Levine（共和党）和前 CFTC 委员 Kristin Johnson（民主党）出任 SEC 委员，并确认 Nathan Anonick（共和党）和 Matthew Rowland（民主党）出任 CFTC 委员，作为更广泛提名方案的一部分。宣誓就职后，SEC 委员将达 4 人，CFTC 委员将达 3 人，两机构将恢复两党代表性。]]></description>
+      <pubDate>Sun, 20 Dec 2026 18:32:56 GMT</pubDate>
       <category><![CDATA[财经]]></category>
       <source>Odaily快讯</source>
     </item>
     <item>
-      <title><![CDATA[What It Takes to Rebuild Black Wall Street]]></title>
-      <link>https://www.bloomberg.com/news/videos/2026-12-20/what-it-takes-to-rebuild-black-wall-street-video</link>
-      <guid isPermaLink="false">https://www.bloomberg.com/news/videos/2026-12-20/what-it-takes-to-rebuild-black-wall-street-video</guid>
-      <description><![CDATA[More than a century after the destruction of Black Wall Street, North Tulsa is trying to reverse generations of disinvestment through housing, business development, philanthropy and entrepreneurship. The Greenwood Trust aims to raise $105 million for housing, business loans, scholarships and cultura]]></description>
-      <pubDate>Sun, 20 Dec 2026 16:02:45 GMT</pubDate>
-      <category><![CDATA[财经]]></category>
-      <source>Bloomberg</source>
+      <title><![CDATA[UK PM Burnham says briefings against King Charles over House of Lords abolition must stop]]></title>
+      <link>https://www.scmp.com/news/world/europe/article/3378777/uk-pm-burnham-says-briefings-against-king-charles-over-house-lords-abolition-must-stop</link>
+      <guid isPermaLink="false">https://www.scmp.com/news/world/europe/article/3378777/uk-pm-burnham-says-briefings-against-king-charles-over-house-lords-abolition-must-stop</guid>
+      <description><![CDATA[UK Prime Minister Andy Burnham’s office has said that “unauthorised briefings” against King Charles must “stop immediately” amid fallout over plans to abolish the House of Lords. Labour leader Burnham announced on Thursday that he wanted to replace parliament’s centuries-old, unelected upper chamber]]></description>
+      <pubDate>Sun, 20 Dec 2026 18:23:43 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>SCMP</source>
     </item>
     <item>
-      <title><![CDATA[Sistine Chapel frescoes threatened by new white patina opposite Last Judgement]]></title>
-      <link>https://www.euronews.com/2026/12/20/sistine-chapel-frescoes-threatened-by-new-white-patina-opposite-last-judgement</link>
-      <guid isPermaLink="false">https://www.euronews.com/2026/12/20/sistine-chapel-frescoes-threatened-by-new-white-patina-opposite-last-judgement</guid>
-      <description><![CDATA[A new whitish film has appeared on the walls of the Sistine Chapel, opposite The Last Judgement. Michelangelo's fresco is unaffected and not at risk; it has already undergone delicate cleaning this year.]]></description>
-      <pubDate>Sun, 20 Dec 2026 15:45:11 GMT</pubDate>
+      <title><![CDATA[What models do when humanity disappears]]></title>
+      <link>https://octopus-os.si/experiments/silent-earth/</link>
+      <guid isPermaLink="false">https://octopus-os.si/experiments/silent-earth/</guid>
+      <description><![CDATA[Comments]]></description>
+      <pubDate>Sun, 20 Dec 2026 18:09:31 GMT</pubDate>
+      <category><![CDATA[开发]]></category>
+      <source>Hacker News</source>
+    </item>
+    <item>
+      <title><![CDATA[Drone strike halts oil pumping in Basra as IRGC reports tanker blasts in the Strait of Hormuz]]></title>
+      <link>https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor</link>
+      <guid isPermaLink="false">https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor</guid>
+      <description><![CDATA[Crude oil pumping in Basra was temporarily suspended after a drone struck a tanker in Iraqi waters, with debris hitting a second vessel. Separately, Iran’s Revolutionary Guards reported explosions and fires on two other tankers in the Strait of Hormuz.]]></description>
+      <pubDate>Sun, 20 Dec 2026 18:04:32 GMT</pubDate>
       <category><![CDATA[国际]]></category>
       <source>Euronews</source>
     </item>
     <item>
-      <title><![CDATA[Wetlands in the Murray-Darling Basin aren't getting enough water: New research]]></title>
-      <link>https://phys.org/news/2026-12-wetlands-murray-darling-basin.html</link>
-      <guid isPermaLink="false">https://phys.org/news/2026-12-wetlands-murray-darling-basin.html</guid>
-      <description><![CDATA[The Murray-Darling Basin is brimming with impressive and diverse landscapes. This geographical region covers more than 1 million square kilometers (386,000 square miles) of southern Australia—an area bigger than South Australia—from semiarid Queensland down to Victoria's alpine peaks.]]></description>
-      <pubDate>Sun, 20 Dec 2026 15:30:01 GMT</pubDate>
+      <title><![CDATA[Spotted lanternfly whips its sticky waste away with a built-in catapult]]></title>
+      <link>https://phys.org/news/2026-12-lanternfly-sticky-built-catapult.html</link>
+      <guid isPermaLink="false">https://phys.org/news/2026-12-lanternfly-sticky-built-catapult.html</guid>
+      <description><![CDATA[The spotted lanternfly, one of the most wanted invasive insects in the United States, has a remarkable way of peeing. By whipping an appendage on its behind with greater acceleration than a cheetah can muster in a sprint, the bug uses a mechanism similar to a catapult to fling its sticky liquid wast]]></description>
+      <pubDate>Sun, 20 Dec 2026 18:00:03 GMT</pubDate>
       <category><![CDATA[科学]]></category>
       <source>Phys.org</source>
+    </item>
+    <item>
+      <title><![CDATA[Air ambulance carrying 4 Canadians reported electrical problem before disappearing: TSB]]></title>
+      <link>https://www.cbc.ca/news/canada/hamilton/hamilton-ontario-air-ambulance-bermuda-9.7469591?cmp=rss</link>
+      <guid isPermaLink="false">https://www.cbc.ca/news/canada/hamilton/hamilton-ontario-air-ambulance-bermuda-9.7469591?cmp=rss</guid>
+      <description><![CDATA[The Transportation Safety Board of Canada says an air ambulance carrying six people reported an electrical problem moments before losing communication and disappearing earlier this year.]]></description>
+      <pubDate>Sun, 20 Dec 2026 17:25:22 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>CBC</source>
+    </item>
+    <item>
+      <title><![CDATA[Ukraine Launches Fresh Strikes on Key Crimean Bridge]]></title>
+      <link>https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html</link>
+      <guid isPermaLink="false">https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html</guid>
+      <description><![CDATA[Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine’s main objectives.]]></description>
+      <pubDate>Sun, 20 Dec 2026 16:54:43 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>NYT World</source>
+    </item>
+    <item>
+      <title><![CDATA[Treasury Needs Better Leadership, Lutnick ‘Needs to Go,’ says Rep. Ivey]]></title>
+      <link>https://www.bloomberg.com/news/videos/2026-12-20/lutnick-needs-to-go-says-rep-ivey-video</link>
+      <guid isPermaLink="false">https://www.bloomberg.com/news/videos/2026-12-20/lutnick-needs-to-go-says-rep-ivey-video</guid>
+      <description><![CDATA[Rep. Glenn Ivey (D-MD) joins Bloomberg This Weekend to call for Commerce Secretary Howard Lutnick’s departure, stronger AI chip export controls and greater corporate accountability amid the Nvidia controversy. Speaking with hosts David Gura and Christina Ruffini, Ivey also calls for congressional ov]]></description>
+      <pubDate>Sun, 20 Dec 2026 16:41:45 GMT</pubDate>
+      <category><![CDATA[财经]]></category>
+      <source>Bloomberg</source>
+    </item>
+    <item>
+      <title><![CDATA[I retired at 40 and felt like I lost my identity—the cure was returning to what I loved at 16]]></title>
+      <link>https://www.cnbc.com/make-it/2026/12/20/early-retirement-40-rediscovering-teenage-passions.html</link>
+      <guid isPermaLink="false">https://www.cnbc.com/make-it/2026/12/20/early-retirement-40-rediscovering-teenage-passions.html</guid>
+      <description><![CDATA[When Bernadette Joy retired at 40, she didn't know who she was without her work. She says returning to her teenage passions helped her find a sense of purpose.]]></description>
+      <pubDate>Sun, 20 Dec 2026 16:30:02 GMT</pubDate>
+      <category><![CDATA[财经]]></category>
+      <source>CNBC</source>
+    </item>
+    <item>
+      <title><![CDATA[a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld]]></title>
+      <link>https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/</link>
+      <guid isPermaLink="false">https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/</guid>
+      <description><![CDATA[Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a "Weird Science" home.]]></description>
+      <pubDate>Sun, 20 Dec 2026 16:10:00 GMT</pubDate>
+      <category><![CDATA[科技]]></category>
+      <source>TechCrunch</source>
     </item>
     <item>
       <title><![CDATA[Anthropic 宣布限制 AI 研究后，英伟达官号发文称“试图限制研究让我们感到困惑”]]></title>
@@ -2415,20 +2451,11 @@
       <source>IT之家</source>
     </item>
     <item>
-      <title><![CDATA[Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to]]></title>
-      <link>https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html</link>
-      <guid isPermaLink="false">https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html</guid>
-      <description><![CDATA[Federal student loan borrowers have until Dec. 31 to sign up for autopay and benefit from a temporary 1 percentage point discount on their interest rate.]]></description>
-      <pubDate>Sun, 20 Dec 2026 14:30:01 GMT</pubDate>
-      <category><![CDATA[财经]]></category>
-      <source>CNBC</source>
-    </item>
-    <item>
-      <title><![CDATA[🔴 French authorities foiled attack targeting political figures and media outlets, interior minister ]]></title>
-      <link>https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets</link>
-      <guid isPermaLink="false">https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets</guid>
-      <description><![CDATA[]]></description>
-      <pubDate>Sun, 20 Dec 2026 13:44:40 GMT</pubDate>
+      <title><![CDATA[US Senate confirms more than 100 Trump nominees before GOP loses majority]]></title>
+      <link>https://www.france24.com/en/americas/20261220-us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority-to-democrats</link>
+      <guid isPermaLink="false">https://www.france24.com/en/americas/20261220-us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority-to-democrats</guid>
+      <description><![CDATA[The US Senate on Sunday confirmed more than 100 of President Donald Trump’s executive branch nominees, as Republicans rush to fill posts before losing control of the chamber to Democrats in January of next year. Democrats have so far been largely quiet about their strategy for handling Trump nominee]]></description>
+      <pubDate>Sun, 20 Dec 2026 14:28:03 GMT</pubDate>
       <category><![CDATA[国际]]></category>
       <source>France 24</source>
     </item>
@@ -2442,15 +2469,6 @@
       <source>cnBeta</source>
     </item>
     <item>
-      <title><![CDATA[Unvaccinated girl, 6, critical with flu as Hong Kong warns of winter surge]]></title>
-      <link>https://www.scmp.com/news/hong-kong/health-environment/article/3378771/unvaccinated-girl-6-critical-flu-hong-kong-warns-winter-surge</link>
-      <guid isPermaLink="false">https://www.scmp.com/news/hong-kong/health-environment/article/3378771/unvaccinated-girl-6-critical-flu-hong-kong-warns-winter-surge</guid>
-      <description><![CDATA[An unvaccinated six-year-old girl is in critical condition with influenza, as Hong Kong authorities warn of a spike in flu activity during cold weather that could prolong the season’s impact. The Department of Health’s Centre for Health Protection said on Sunday evening that the girl, who had previo]]></description>
-      <pubDate>Sun, 20 Dec 2026 13:23:52 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>SCMP</source>
-    </item>
-    <item>
       <title><![CDATA[Maldives says it has documents showing historic claim to Chagos Islands]]></title>
       <link>https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&amp;amp;at_campaign=rss</link>
       <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&amp;amp;at_campaign=rss</guid>
@@ -2460,13 +2478,22 @@
       <source>BBC World</source>
     </item>
     <item>
-      <title><![CDATA[Rocky View Schools to remove Pride crosswalks, murals to comply with Alberta’s legislation]]></title>
-      <link>https://www.cbc.ca/news/canada/calgary/rocky-view-pride-murals-9.7467695?cmp=rss</link>
-      <guid isPermaLink="false">https://www.cbc.ca/news/canada/calgary/rocky-view-pride-murals-9.7467695?cmp=rss</guid>
-      <description><![CDATA[Pride murals and crosswalks at an Airdrie middle school, a Cochrane K-8 school and the Rocky View Schools Education Centre are all slated for removal, as the school authority said it intends to comply with the Alberta government's amendment to the Education Act.]]></description>
-      <pubDate>Sun, 20 Dec 2026 11:00:00 GMT</pubDate>
+      <title><![CDATA[Companies exploit lack of labor rights for remote workers in Pakistan]]></title>
+      <link>https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-all-1573-rdf</link>
+      <guid isPermaLink="false">https://www.dw.com/en/companies-exploit-lack-of-labor-rights-for-remote-workers-in-pakistan/a-80253549?maca=en-rss-en-all-1573-rdf</guid>
+      <description><![CDATA[International companies use IT staff in Pakistan to keep labor costs low. It helps that many of these workers can be fired without notice and with no legal recourse.]]></description>
+      <pubDate>Sun, 20 Dec 2026 12:52:00 GMT</pubDate>
       <category><![CDATA[国际]]></category>
-      <source>CBC</source>
+      <source>DW English</source>
+    </item>
+    <item>
+      <title><![CDATA[OpenAI faces harsher demands from lenders as doubts about its future grow]]></title>
+      <link>https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1</link>
+      <guid isPermaLink="false">https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1</guid>
+      <description><![CDATA[ChatGPT maker is being offered stricter terms because of ballooning losses and spending]]></description>
+      <pubDate>Sun, 20 Dec 2026 11:00:01 GMT</pubDate>
+      <category><![CDATA[财经]]></category>
+      <source>FT</source>
     </item>
     <item>
       <title><![CDATA[I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up]]></title>
@@ -2496,15 +2523,6 @@
       <source>DW 中文</source>
     </item>
     <item>
-      <title><![CDATA[Austrian aid group supports Romania's poorest children]]></title>
-      <link>https://www.dw.com/en/austrian-aid-group-supports-romania-s-poorest-children/a-80266729?maca=en-rss-en-all-1573-rdf</link>
-      <guid isPermaLink="false">https://www.dw.com/en/austrian-aid-group-supports-romania-s-poorest-children/a-80266729?maca=en-rss-en-all-1573-rdf</guid>
-      <description><![CDATA[Romania has largely ended its notorious system of institutional childcare, but poverty and lack of education continue to be a problem for more than a million children. An Austrian aid organization is trying to help.]]></description>
-      <pubDate>Sun, 20 Dec 2026 08:07:00 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>DW English</source>
-    </item>
-    <item>
       <title><![CDATA[“不务正业”曾毓群：电池之外又造了一个千亿帝国]]></title>
       <link>https://www.tmtpost.com/8246981.html</link>
       <guid isPermaLink="false">https://www.tmtpost.com/8246981.html</guid>
@@ -2512,15 +2530,6 @@
       <pubDate>Sun, 20 Dec 2026 06:23:33 GMT</pubDate>
       <category><![CDATA[商业]]></category>
       <source>钛媒体</source>
-    </item>
-    <item>
-      <title><![CDATA[Europe warned of threat to tax revenues from AI revolution]]></title>
-      <link>https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1</link>
-      <guid isPermaLink="false">https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1</guid>
-      <description><![CDATA[Governments must ‘urgently’ game-plan how they would replace income from labour if more jobs are automated, experts warn]]></description>
-      <pubDate>Sun, 20 Dec 2026 05:00:02 GMT</pubDate>
-      <category><![CDATA[财经]]></category>
-      <source>FT</source>
     </item>
     <item>
       <title><![CDATA[預訂假期時你的個人資料有多安全？我們請教了專家]]></title>
@@ -2541,15 +2550,6 @@
       <source>Washington Post</source>
     </item>
     <item>
-      <title><![CDATA[FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’]]></title>
-      <link>https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/</link>
-      <guid isPermaLink="false">https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/</guid>
-      <description><![CDATA[An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”]]></description>
-      <pubDate>Sat, 19 Dec 2026 20:43:28 GMT</pubDate>
-      <category><![CDATA[科技]]></category>
-      <source>TechCrunch</source>
-    </item>
-    <item>
       <title><![CDATA[YouTube 将电视端视频队列功能设为付费会员专用]]></title>
       <link>https://www.solidot.org/story?sid=86211</link>
       <guid isPermaLink="false">https://www.solidot.org/story?sid=86211</guid>
@@ -2568,6 +2568,15 @@
       <source>The Verge</source>
     </item>
     <item>
+      <title><![CDATA[US soldier who bet over $400k on Maduro's capture found guilty of wire fraud]]></title>
+      <link>https://news.sky.com/story/us-soldier-who-helped-capture-nicolas-maduro-guilty-of-wire-fraud-after-betting-over-400k-on-his-removal-13625528</link>
+      <guid isPermaLink="false">https://news.sky.com/story/us-soldier-who-helped-capture-nicolas-maduro-guilty-of-wire-fraud-after-betting-over-400k-on-his-removal-13625528</guid>
+      <description><![CDATA[A US soldier who was on the team that captured Nicolas Maduro has been found guilty of wire fraud after betting on the Venezuelan leader's removal on Polymarket.]]></description>
+      <pubDate>Sat, 19 Dec 2026 01:51:00 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>Sky News</source>
+    </item>
+    <item>
       <title><![CDATA[Mom sues Google, says Gemini urged teen daughter to run away]]></title>
       <link>https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/</link>
       <guid isPermaLink="false">https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/</guid>
@@ -2584,15 +2593,6 @@
       <pubDate>Fri, 18 Dec 2026 20:29:27 GMT</pubDate>
       <category><![CDATA[国际]]></category>
       <source>Politico EU</source>
-    </item>
-    <item>
-      <title><![CDATA[German states back motion which could lead to ban of far-right AfD party]]></title>
-      <link>https://news.sky.com/story/german-states-back-motion-which-could-lead-to-ban-of-far-right-afd-party-13625362</link>
-      <guid isPermaLink="false">https://news.sky.com/story/german-states-back-motion-which-could-lead-to-ban-of-far-right-afd-party-13625362</guid>
-      <description><![CDATA[Germany’s upper house of parliament has backed a non-binding motion which could lead to a ban on the far-right Alternative for Germany (AfD) party.]]></description>
-      <pubDate>Fri, 18 Dec 2026 15:46:00 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>Sky News</source>
     </item>
     <item>
       <title><![CDATA[GPT-6.3 Astra封神视频，被打假了？]]></title>
