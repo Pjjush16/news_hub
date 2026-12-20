@@ -1,19 +1,28 @@
 [
   {
-    "title": "EMNLP 2026 | 美团技术团队学术论文精选",
-    "link": "https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html",
-    "description": "2026 年，美团技术团队共计 20 余篇论文被 EMNLP 2026 收录，我们从中精选了 12 篇主会论文（Long Paper）分享给大家。",
-    "pubDate": "2026-12-20T12:37:28.694Z",
+    "title": "让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践",
+    "link": "https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html",
+    "description": "本文分享在服务零售搜索运营 Agent 中引入本体（Ontology）的探索与实践：通过实体、关系与指标口径建模，让 Agent 理解业务数据，能够自主完成取数、异动诊断、归因分析等任务；同时搭建面向长程任务的分层评测体系，以评测驱动本体持续优化。",
+    "pubDate": "2026-12-20T12:40:01.682Z",
     "source": "美团技术",
     "category": "开发"
   },
   {
-    "title": "芯片是在中国台湾生产的，就是在中国生产的",
-    "link": "http://china.chinadaily.com.cn/a/202612/20/WS6b2793abe4b0e14252fd2747.html",
-    "description": "当地时间18日，美国总统特朗普在被问及美国先进半导体出口管制问题时，多次强调芯片是在中国生产的。 特朗普表示，美国几乎不生产芯片，准确地说，芯片是在中国台湾生产的。 特朗普说：“我们在讨论不把芯片卖给那个生产芯片的地方，这种情况相当荒唐。” 点击图片 观看视频 特朗普公开表态后，在岛内引起高度关注。多家台湾主流媒体以“特朗普将台湾制造称为中国制造”为题进行报道。 台湾资深媒体人谢寒冰在岛内政论节目上表示，特朗普受访时一直不断强调“芯片是在中国制造”，他在内心认为“台湾就是中国一部分”。台湾时事评论员杨永明认为，特朗普并非口误，他已经接受了中国大陆对于台湾问题的立场。 来源/经济日报微信综合央视",
-    "pubDate": "2026-12-20T12:37:23.922Z",
+    "title": "从闭塞山村到打卡地 这条路把好风景变成好生意",
+    "link": "http://china.chinadaily.com.cn/a/202612/20/WS6b279398e4b0e14252fd2741.html",
+    "description": "沸水翻滚，云吞下锅。在广东省惠州市龙门县麻榨镇中心村，千年古榕树旁，返乡青年张世忠的小店又忙碌了起来。 摩旅骑手、自驾游客纷纷来到店里，先吃一碗现包现煮的云吞，临走还不忘捎上两袋红薯、腐竹和土猪肉等土特产。 “既能稳定增收，又能陪伴家人，还能帮家乡农产品找销路，现在的日子真的很舒服。”张世忠的底气，来自村外那条蜿蜒穿行于南昆山与罗浮山之间的218公里旅游公路。2025年6月公路通车后，自驾车队和骑行人群，沿着村道涌进了这座曾经安静的村庄。 一条路，究竟能给山村带来什么？沿着这条公路走一圈，答案就藏在一碗云吞、一间民宿、一个驿站和一户户村民的日子里。 驿站成链，过路客变成“过夜客” 218旅游公",
+    "pubDate": "2026-12-20T12:39:51.140Z",
     "source": "中国日报",
     "category": "新闻"
+  },
+  {
+    "title": "File:Fanal (Madeira, Portugal), Lorbeerwald -- 2025 -- 1532.jpg",
+    "link": "https://commons.wikimedia.org/wiki/File:Fanal_(Madeira,_Portugal),_Lorbeerwald_--_2025_--_1532.jpg",
+    "description": "Laurel trees (Ocotea foetens) in the laurel forest “Fanal”, Madeira, Portugal",
+    "pubDate": "2026-12-20T12:39:49.579Z",
+    "source": "维基每日图片",
+    "category": "图片",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/Fanal_%28Madeira%2C_Portugal%29%2C_Lorbeerwald_--_2025_--_1532.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
   },
   {
     "title": "[程序员] 观察到最近非常流行各种语音转文字：音频转文字、视频字幕制作、语音输入法、实时字幕等，我放弃了",
@@ -22,6 +31,14 @@
     "pubDate": "2026-12-20T12:36:21.000Z",
     "source": "V2EX",
     "category": "开发"
+  },
+  {
+    "title": "Drone attack in Sudan kills 13 civilians, rights group says",
+    "link": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss",
+    "description": "Emergency Lawyers blames Sudan’s army for deadly drone attack on displacement camp football field in Nyala.",
+    "pubDate": "2026-12-20T12:33:11.000Z",
+    "source": "Al Jazeera",
+    "category": "国际"
   },
   {
     "title": "New Berkshire buys push its Delta stake above 10%",
@@ -48,20 +65,20 @@
     "category": "科技"
   },
   {
-    "title": "央视解读“充电宝新规”：过渡期内乘坐境内航班仍可正常随身携带",
-    "link": "https://www.ithome.com/1/044/818.htm",
-    "description": "IT之家 12 月 20 日消息，12 月 11 日，中国民航局就“旅客携带充电宝乘机规定”公开征求意见，其中提到禁止携带未标明额定能量、没有 CCC 标识充电宝等等，所有旅客携带境内购买的充电宝均须符合新国标。 IT之家注意到，央视新闻今日进行了进一步的解读。最主要的一条， 是增加了新国标 3C 认证要求 。新规实施后，只有符合新国标 3C 认证的充电宝才能携带乘机。新国标也就是明年 4 月 1 日将正式实施的《移动电源安全技术规范》，增加了针刺、老化析锂检测、过充锁死、标注安全使用年限等一系列更严苛的考核，瞄准的是充电宝长期使用后，电池老化、内部析出锂结晶，慢慢埋下短路起火的隐患等问题。 ",
-    "pubDate": "2026-12-20T12:29:53.000Z",
-    "source": "IT之家",
-    "category": "科技"
-  },
-  {
     "title": "孙宇晨：已在加州州法院重新起诉WLFI，将主动撤回联邦法院诉讼",
     "link": "https://www.odaily.news/zh-CN/newsflash/549131",
     "description": "Odaily星球日报讯 孙宇晨发文表示，其针对 World Liberty Financial（WLFI）的诉讼仍在继续，目前已于 12 月 9 日在旧金山加州高等法院重新提起诉讼，案号为 CGC-26-643519，并将主动撤回此前在联邦法院提起的诉讼。孙宇晨称，联邦法院 Donato 法官已认定，WLFI 及其律师未披露公司外国公民身份的行为属于鲁莽行为，并要求其承担孙宇晨为反对强制仲裁动议而产生的部分费用。 孙宇晨表示，自己于 2024 年 11 月依据代币购买协议投资 3000 万美元购买 WLFI 代币，后将投资额增加至 4500 万美元，并于今年 4 月起诉 WLFI，指控其通过欺",
     "pubDate": "2026-12-20T12:21:44.000Z",
     "source": "Odaily快讯",
     "category": "财经"
+  },
+  {
+    "title": "全颜色全容量大补货：华为 Pura X View 阔直板手机京东次日达",
+    "link": "https://www.ithome.com/1/044/816.htm",
+    "description": "华为 Pura X View 阔直板手机官方定价 5999 元起，京东自营预售支持 500 元国补，实付 5499 元起 + 12 期免息。 今日京东全颜色、全容量大补货，大部分地区支持次日达： 京东 HUAWEI Pura X View 12GB+512GB 6999 元 直达链接 京东 HUAWEI Pura X View 12GB+256GB 零度白 国补后 5499 元 直达链接 目前仅限 12GB+256GB 支持国补，其他版本暂不支持。 京东 HUAWEI Pura X View 12GB+512GB 6999 元 直达链接",
+    "pubDate": "2026-12-20T12:14:28.000Z",
+    "source": "IT之家",
+    "category": "科技"
   },
   {
     "title": "Off the Record: Great Replacement politics cannibalise the centre ahead of bumper election year",
@@ -117,14 +134,6 @@
     "description": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
     "pubDate": "2026-12-20T11:32:25.000Z",
     "source": "BBC World",
-    "category": "国际"
-  },
-  {
-    "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
-    "link": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
-    "description": "Supporters gather in Riad al-Solh Square before a televised address by Hezbollah Secretary-General Naim Qassem.",
-    "pubDate": "2026-12-20T11:22:57.000Z",
-    "source": "Al Jazeera",
     "category": "国际"
   },
   {
@@ -408,18 +417,18 @@
     "category": "商业"
   },
   {
-    "title": "《Agent评测白皮书》系列02：商家 AI 助手的评测与优化闭环实践",
-    "link": "https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html",
-    "description": "本文以商家 AI 助手的巡检任务为贯穿案例，介绍如何构建业务 Benchmark，通过评测器校准和错误分析，同时推动评测体系完善与 Agent 能力提升，并借助图灵支撑持续回归与模型选型，为上述方法在具体业务中的落地提供参考。",
-    "pubDate": "2026-12-20T12:37:28.694Z",
+    "title": "从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践",
+    "link": "https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html",
+    "description": "美团 AIDE 将跨多个系统的数据研发工作组织为面向 Agent 的流程，把平台工具、开发规范与业务知识用于需求澄清、方案设计、开发、测试和上线。知识库中的语义层按业务域组织术语、指标口径、实体关系和资产映射，为 Agent 理解业务、选择资产提供依据。数据开发人员的经验经过确认后沉淀，日常反馈与评测用于更新知识和召回策略。任务执行中，业务判断和关键变更保留人工确认，权限、安全与运行状态由平台校验。",
+    "pubDate": "2026-12-20T12:40:01.682Z",
     "source": "美团技术",
     "category": "开发"
   },
   {
-    "title": "让受灾群众温暖过冬——甘肃会宁地震安置点见闻",
-    "link": "http://china.chinadaily.com.cn/a/202612/20/WS6b2793a9e4b0e14252fd2745.html",
-    "description": "光明日报记者 王冰雅 尚杰 12月19日午后，甘肃省会宁县平头川镇柳树沟村安置点，15间板房整齐排开，屋顶升起袅袅炊烟。此时，户外气温接近零下10摄氏度，板房内却暖意融融。 眼下，抗震救灾过渡性安置正有序推进。受灾群众陆续从帐篷搬进板房，安心过冬、重建家园有了坚实依托。 柳树沟村党支部书记魏源守在安置点，脸上带着倦意。连日来，他一直紧盯板房建设进度。“安置点连夜建起来，15间板房每间可容纳4人。”说着，他指了指最靠前的一间值班室，“医护人员、民警、消防员都在，门上贴着手机号，群众有啥问题随时能解决。” 活动板房南北有窗，光线通透，四张床铺整整齐齐。村民郭继军刚和家人搬进来，正忙着归置东西。新被",
-    "pubDate": "2026-12-20T12:37:23.922Z",
+    "title": "《尺牍情深——习近平书信里的故事》明起开播",
+    "link": "http://china.chinadaily.com.cn/a/202612/20/WS6b27ab13e4b0e14252fd274d.html",
+    "description": "鸿雁传书 见字如面 纸短情长 点击图片 观看视频 由中央广播电视总台制作的 特别节目《尺牍情深——习近平书信里的故事》 将于12月21日起在总台央视综合频道晚八点档首播。央视新闻、央视频、央视网同步播出。 “我记得你这个安徽太和的种粮能手。” “祝你全家‘福安’、一生‘长乐’！” “祝你们健康长寿、生活幸福！” “请转达我对你们家人的问候， 祝你们学业有成、实现梦想！” ······ 这些深情的话语， 都出自于习近平总书记的亲切回信。 这些暖心的问候， 都彰显了习近平总书记的人民情怀。 一封封书信，跨越山海，直抵人心。 一段段文字，情真意切，语重心长。 特别节目《尺牍情深——习近平书信里的故事",
+    "pubDate": "2026-12-20T12:39:51.139Z",
     "source": "中国日报",
     "category": "新闻"
   },
@@ -432,12 +441,12 @@
     "category": "开发"
   },
   {
-    "title": "全颜色全容量大补货：华为 Pura X View 阔直板手机京东次日达",
-    "link": "https://www.ithome.com/1/044/816.htm",
-    "description": "华为 Pura X View 阔直板手机官方定价 5999 元起，京东自营预售支持 500 元国补，实付 5499 元起 + 12 期免息。 今日京东全颜色、全容量大补货，大部分地区支持次日达： 京东 HUAWEI Pura X View 12GB+512GB 6999 元 直达链接 京东 HUAWEI Pura X View 12GB+256GB 零度白 国补后 5499 元 直达链接 目前仅限 12GB+256GB 支持国补，其他版本暂不支持。 京东 HUAWEI Pura X View 12GB+512GB 6999 元 直达链接",
-    "pubDate": "2026-12-20T12:14:28.000Z",
-    "source": "IT之家",
-    "category": "科技"
+    "title": "Algerian goalkeeper praised for helping collapsed opponent",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/algerian-goalkeeper-praised-for-helping-collapsed-opponent?traffic_source=rss",
+    "description": "Algerian goalkeeper praised for helping collapsed opponent",
+    "pubDate": "2026-12-20T12:31:29.000Z",
+    "source": "Al Jazeera",
+    "category": "国际"
   },
   {
     "title": "香港证监会原主席梁定邦：金融业应用AI需警惕模型“黑箱”与“羊群效应”",
@@ -446,6 +455,14 @@
     "pubDate": "2026-12-20T12:03:43.000Z",
     "source": "Odaily快讯",
     "category": "财经"
+  },
+  {
+    "title": "消息称三星电子已在测试智能手表用 Micro LED 样品，探索取代 OLED 可行性",
+    "link": "https://www.ithome.com/1/044/815.htm",
+    "description": "IT之家 12 月 20 日消息，韩媒 ETNEWS 当地时间今日报道称， 三星电子 MX（移动体验）业务已在测试用于智能手表的 Micro LED 显示样品 ，以探索在 Galaxy Watch 中取代现有 OLED 面板的可行性。 Micro LED 采用无机材料体系，基本不会出现类似 OLED 的“烧屏”问题，且具备更出色的亮度和对比度，能效也相当优秀。这些特性使得 Micro LED 理论上适合智能手表应用场景，但 大量微米级 LED 制备和装配复杂 ， 阻碍了该技术的广泛商用 。苹果已于 2024 年结束相关开发。 ▲ 三星显示此前展示的 Micro LED 智能手表样品 报道指出，",
+    "pubDate": "2026-12-20T12:01:33.000Z",
+    "source": "IT之家",
+    "category": "科技"
   },
   {
     "title": "This Screen-Free Digital Camera Makes It Painless to Print Photos",
@@ -461,14 +478,6 @@
     "description": "A new trade corridor across Egypt’s Sinai Peninsula would link the Mediterranean with the Gulf of Aqaba, offering an alternative route for goods travelling between Europe and Jordan, Iraq and Syria. It would also give producers in Sinai better access to overseas markets.",
     "pubDate": "2026-12-20T11:51:03.000Z",
     "source": "Euronews",
-    "category": "国际"
-  },
-  {
-    "title": "Weakened but not finished? Lebanon grapples with Hezbollah’s future",
-    "link": "https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future?traffic_source=rss",
-    "description": "Supporters say Hezbollah has filled the state's void, but critics argue the group has undermined state efforts.",
-    "pubDate": "2026-12-20T11:22:43.000Z",
-    "source": "Al Jazeera",
     "category": "国际"
   },
   {
@@ -816,18 +825,18 @@
     "category": "商业"
   },
   {
-    "title": "美团 LongCat-2.5 正式开源：从看见，到抵达",
-    "link": "https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html",
-    "description": "美团正式开源 LongCat-2.5，采用MIT协议，支持商用推理部署与二次训练，无需额外授权。",
-    "pubDate": "2026-12-20T12:37:28.694Z",
+    "title": "从模仿到自我纠错：Keeta客服模型的RSI实践",
+    "link": "https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html",
+    "description": "一个客服模型，能不能越用越聪明？递归自我改进（RSI）的难点不在“学”，而在“判”：错没错、错在谁、按哪一版规则算错。我们团队的闭环是：上线服务 → 巡检找错 → 归因定责 → 构造修复 → 在线自蒸馏（OPSD）→ 评估上线，周而复始。",
+    "pubDate": "2026-12-20T12:40:01.682Z",
     "source": "美团技术",
     "category": "开发"
   },
   {
-    "title": "家长注意！冬季儿童哮喘高发 这些防治重点要上心",
-    "link": "http://china.chinadaily.com.cn/a/202612/20/WS6b2793a8e4b0e14252fd2743.html",
-    "description": "冷空气一刺激就咳，夜里喘得睡不踏实，反复发作总让人揪心。冬季儿童哮喘高发，这份防治要点，建议家长们收藏好。 除了典型发作时喘不上气，哮喘还有很多“面孔”，家长要留心观察。 1 发作先兆及早期表现 咳嗽持续超过4周，以晨起、夜间为主，常为刺激性干咳，少痰。运动、大笑、遇冷空气或刺激性气味后加重。 接触过敏原、冷空气等诱因后，孩子常先出现鼻痒、鼻塞、打喷嚏、流清涕、眼痒等过敏表现，婴幼儿可表现为揉眼、搓鼻，继而咽痒、干咳。这些症状可持续数小时甚至数天。 2 典型发作时期表现 突然发作的喘息是儿童哮喘的主要特征，轻重程度差异较大。患儿可出现高调喘鸣声，不用听诊器或相隔一定距离即可听到“拉风箱”样“咝",
-    "pubDate": "2026-12-20T12:37:23.922Z",
+    "title": "芯片是在中国台湾生产的，就是在中国生产的",
+    "link": "http://china.chinadaily.com.cn/a/202612/20/WS6b2793abe4b0e14252fd2747.html",
+    "description": "当地时间18日，美国总统特朗普在被问及美国先进半导体出口管制问题时，多次强调芯片是在中国生产的。 特朗普表示，美国几乎不生产芯片，准确地说，芯片是在中国台湾生产的。 特朗普说：“我们在讨论不把芯片卖给那个生产芯片的地方，这种情况相当荒唐。” 点击图片 观看视频 特朗普公开表态后，在岛内引起高度关注。多家台湾主流媒体以“特朗普将台湾制造称为中国制造”为题进行报道。 台湾资深媒体人谢寒冰在岛内政论节目上表示，特朗普受访时一直不断强调“芯片是在中国制造”，他在内心认为“台湾就是中国一部分”。台湾时事评论员杨永明认为，特朗普并非口误，他已经接受了中国大陆对于台湾问题的立场。 来源/经济日报微信综合央视",
+    "pubDate": "2026-12-20T12:39:51.139Z",
     "source": "中国日报",
     "category": "新闻"
   },
@@ -840,10 +849,18 @@
     "category": "开发"
   },
   {
-    "title": "消息称三星电子已在测试智能手表用 Micro LED 样品，探索取代 OLED 可行性",
-    "link": "https://www.ithome.com/1/044/815.htm",
-    "description": "IT之家 12 月 20 日消息，韩媒 ETNEWS 当地时间今日报道称， 三星电子 MX（移动体验）业务已在测试用于智能手表的 Micro LED 显示样品 ，以探索在 Galaxy Watch 中取代现有 OLED 面板的可行性。 Micro LED 采用无机材料体系，基本不会出现类似 OLED 的“烧屏”问题，且具备更出色的亮度和对比度，能效也相当优秀。这些特性使得 Micro LED 理论上适合智能手表应用场景，但 大量微米级 LED 制备和装配复杂 ， 阻碍了该技术的广泛商用 。苹果已于 2024 年结束相关开发。 ▲ 三星显示此前展示的 Micro LED 智能手表样品 报道指出，",
-    "pubDate": "2026-12-20T12:01:33.000Z",
+    "title": "How severe is Iran’s energy crisis as winter sets in?",
+    "link": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in?traffic_source=rss",
+    "description": "Iran's president calls to conserve energy as parts of country faced subzero temperature over the weekend.",
+    "pubDate": "2026-12-20T12:08:06.000Z",
+    "source": "Al Jazeera",
+    "category": "国际"
+  },
+  {
+    "title": "消息称小米明年新机有望搭载 3D 人脸识别，数字系列无缘首款",
+    "link": "https://www.ithome.com/1/044/814.htm",
+    "description": "IT之家 12 月 20 日消息，据微博博主“熊猫很秃然” 12 月 18 日发帖爆料，国内厂商小米将是下一个搭载 3D 人脸识别的厂商；博主同时称，首款机型不属于小米数字系列。 爆料细节方面，在回复网友“明年能见到吗”的提问时，博主回复“可以”；在另一则回复中表示“我只知道第一款 不是数字系列 ”。至于新机归属哪条产品线、3D 人脸采用屏下方案还是可见传感器，以及相关技术规格，博主均未披露。 IT之家注意到，小米此前采用 3D 结构光方案的机型为 2018 年推出的小米 8 透明探索版，该机采用编码结构光方案，是首款支持 Face ID 人脸解锁的安卓手机，此后小米旗舰机型未延续该方案。当时",
+    "pubDate": "2026-12-20T12:01:01.000Z",
     "source": "IT之家",
     "category": "科技"
   },
@@ -877,14 +894,6 @@
     "description": "Thai police are investigating possible human trafficking after discovering 122 people from Bangladesh and Myanmar, among them members of the persecuted Rohingya minority, on an island near the tourist hotspot of Krabi. They were found after two men escaped a camp on another island where traffickers ",
     "pubDate": "2026-12-20T11:00:27.000Z",
     "source": "France 24",
-    "category": "国际"
-  },
-  {
-    "title": "New Zealand eye drought-breaking victory in second Test against Australia",
-    "link": "https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia?traffic_source=rss",
-    "description": "Australia would need to complete a record chase of 351 in the fourth innings to snatch an improbable win.",
-    "pubDate": "2026-12-20T10:59:25.000Z",
-    "source": "Al Jazeera",
     "category": "国际"
   },
   {
@@ -1224,18 +1233,18 @@
     "category": "商业"
   },
   {
-    "title": "美团正式发布 LongCat-2.5：面向智能体任务的原生多模态模型",
-    "link": "https://tech.meituan.com/2026/11/02/Meituan-LongCat-2.5.html",
-    "description": "美团发布 LongCat-2.5，一个面向长程智能体任务的原生多模态模型。模型总参数量为 1.6 万亿，每个 token 激活约 480 亿参数，在 LongCat-2.0 的基础上进一步强化原生视觉理解与智能体编程能力。",
-    "pubDate": "2026-12-20T12:37:28.694Z",
+    "title": "EMNLP 2026 | 美团技术团队学术论文精选",
+    "link": "https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html",
+    "description": "2026 年，美团技术团队共计 20 余篇论文被 EMNLP 2026 收录，我们从中精选了 12 篇主会论文（Long Paper）分享给大家。",
+    "pubDate": "2026-12-20T12:40:01.682Z",
     "source": "美团技术",
     "category": "开发"
   },
   {
-    "title": "从闭塞山村到打卡地 这条路把好风景变成好生意",
-    "link": "http://china.chinadaily.com.cn/a/202612/20/WS6b279398e4b0e14252fd2741.html",
-    "description": "沸水翻滚，云吞下锅。在广东省惠州市龙门县麻榨镇中心村，千年古榕树旁，返乡青年张世忠的小店又忙碌了起来。 摩旅骑手、自驾游客纷纷来到店里，先吃一碗现包现煮的云吞，临走还不忘捎上两袋红薯、腐竹和土猪肉等土特产。 “既能稳定增收，又能陪伴家人，还能帮家乡农产品找销路，现在的日子真的很舒服。”张世忠的底气，来自村外那条蜿蜒穿行于南昆山与罗浮山之间的218公里旅游公路。2025年6月公路通车后，自驾车队和骑行人群，沿着村道涌进了这座曾经安静的村庄。 一条路，究竟能给山村带来什么？沿着这条公路走一圈，答案就藏在一碗云吞、一间民宿、一个驿站和一户户村民的日子里。 驿站成链，过路客变成“过夜客” 218旅游公",
-    "pubDate": "2026-12-20T12:37:23.922Z",
+    "title": "让受灾群众温暖过冬——甘肃会宁地震安置点见闻",
+    "link": "http://china.chinadaily.com.cn/a/202612/20/WS6b2793a9e4b0e14252fd2745.html",
+    "description": "光明日报记者 王冰雅 尚杰 12月19日午后，甘肃省会宁县平头川镇柳树沟村安置点，15间板房整齐排开，屋顶升起袅袅炊烟。此时，户外气温接近零下10摄氏度，板房内却暖意融融。 眼下，抗震救灾过渡性安置正有序推进。受灾群众陆续从帐篷搬进板房，安心过冬、重建家园有了坚实依托。 柳树沟村党支部书记魏源守在安置点，脸上带着倦意。连日来，他一直紧盯板房建设进度。“安置点连夜建起来，15间板房每间可容纳4人。”说着，他指了指最靠前的一间值班室，“医护人员、民警、消防员都在，门上贴着手机号，群众有啥问题随时能解决。” 活动板房南北有窗，光线通透，四张床铺整整齐齐。村民郭继军刚和家人搬进来，正忙着归置东西。新被",
+    "pubDate": "2026-12-20T12:39:51.139Z",
     "source": "中国日报",
     "category": "新闻"
   },
@@ -1248,20 +1257,28 @@
     "category": "开发"
   },
   {
-    "title": "消息称小米明年新机有望搭载 3D 人脸识别，数字系列无缘首款",
-    "link": "https://www.ithome.com/1/044/814.htm",
-    "description": "IT之家 12 月 20 日消息，据微博博主“熊猫很秃然” 12 月 18 日发帖爆料，国内厂商小米将是下一个搭载 3D 人脸识别的厂商；博主同时称，首款机型不属于小米数字系列。 爆料细节方面，在回复网友“明年能见到吗”的提问时，博主回复“可以”；在另一则回复中表示“我只知道第一款 不是数字系列 ”。至于新机归属哪条产品线、3D 人脸采用屏下方案还是可见传感器，以及相关技术规格，博主均未披露。 IT之家注意到，小米此前采用 3D 结构光方案的机型为 2018 年推出的小米 8 透明探索版，该机采用编码结构光方案，是首款支持 Face ID 人脸解锁的安卓手机，此后小米旗舰机型未延续该方案。当时",
-    "pubDate": "2026-12-20T12:01:01.000Z",
-    "source": "IT之家",
-    "category": "科技"
-  },
-  {
     "title": "孙宇晨向Symbiotic存入5.92亿枚SPK，价值867万美元",
     "link": "https://www.odaily.news/zh-CN/newsflash/549126",
     "description": "Odaily星球日报讯 据链上分析师 Ai 姨监测，过去一小时，孙宇晨向 Symbiotic 存入 5.92 亿枚 SPK，价值 867 万美元。孙宇晨在 Spark 质押池中的份额为 41.39%，该质押池总质押价值为 2107 万美元。Spark 于 12 月通过的新提案规定，后续每月 SPK 回购量的 70%将用于质押奖励，并通过 Merkl 直接分发给 stSPK 持有者。",
     "pubDate": "2026-12-20T11:54:46.000Z",
     "source": "Odaily快讯",
     "category": "财经"
+  },
+  {
+    "title": "联想小新 14/15 元气版笔记本开售：AMD R5 216 处理器，5299/5699 元",
+    "link": "https://www.ithome.com/1/044/813.htm",
+    "description": "IT之家 12 月 20 日消息，联想小新 14 元气版、小新 15 元气版现已在京东等平台开售，官方指导价 5799 元、6199 元，首发价分别为 5299 元和 5699 元，叠加国补后 4504.2 元起。新机于 12 月 16 日开启预约。 IT之家注意到，两款机型均搭载 AMD 锐龙 5 216 处理器 （2+4 核 Zen4 核心，12 线程，4CU 核显）、16GB DDR5 内存、512GB 固态硬盘（双 M.2 2242 盘位），采用金属机身，提供七彩配色，采用单风扇 + 单热管散热，采用 1200p 120Hz LCD 屏（100% sRGB，400nits，小新 15 ",
+    "pubDate": "2026-12-20T11:40:54.000Z",
+    "source": "IT之家",
+    "category": "科技"
+  },
+  {
+    "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
+    "link": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
+    "description": "Supporters gather in Riad al-Solh Square before a televised address by Hezbollah Secretary-General Naim Qassem.",
+    "pubDate": "2026-12-20T11:22:57.000Z",
+    "source": "Al Jazeera",
+    "category": "国际"
   },
   {
     "title": "The Best Aer Deals (2026): 15% Off Travel Backpacks, Slings, and More",
@@ -1293,14 +1310,6 @@
     "description": "Alex* has left his overseas ATM withdrawal setting switched on since 2016 to make travelling easier. But a recent shock served as a wake-up call: earlier this month, his HSBC account recorded two unauthorised withdrawals in Britain totalling HK$15,397 (US$1,964), even though he had never visited the",
     "pubDate": "2026-12-20T10:44:50.000Z",
     "source": "SCMP",
-    "category": "国际"
-  },
-  {
-    "title": "Pakistan and India summon diplomats over border incident",
-    "link": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss",
-    "description": "Islamabad rejects New Delhi’s claims of cross-border infiltration, claims Indian forces fired on an unarmed civilian.",
-    "pubDate": "2026-12-20T10:38:22.000Z",
-    "source": "Al Jazeera",
     "category": "国际"
   },
   {
@@ -1624,18 +1633,18 @@
     "category": "商业"
   },
   {
-    "title": "如何在“不能出错”的系统里使用 AI Coding？分布式存储实践与边界",
-    "link": "https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html",
-    "description": "本文结合美团基础技术部在 AI 评审、问题排查和自动化开发中的真实实践，分享 AI 能帮上什么忙、容易在哪些地方犯错，以及哪些地方仍需要人来把关。比「多写代码」更重要的，是让代码和结论经得起验证。",
-    "pubDate": "2026-12-20T12:37:28.694Z",
+    "title": "《Agent评测白皮书》系列02：商家 AI 助手的评测与优化闭环实践",
+    "link": "https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html",
+    "description": "本文以商家 AI 助手的巡检任务为贯穿案例，介绍如何构建业务 Benchmark，通过评测器校准和错误分析，同时推动评测体系完善与 Agent 能力提升，并借助图灵支撑持续回归与模型选型，为上述方法在具体业务中的落地提供参考。",
+    "pubDate": "2026-12-20T12:40:01.682Z",
     "source": "美团技术",
     "category": "开发"
   },
   {
-    "title": "内地到巴西最近的距离，是澳门",
-    "link": "http://china.chinadaily.com.cn/a/202612/20/WS6b279394e4b0e14252fd273f.html",
-    "description": "南美，是地理上距离中国最远的大洲，抵达那里需要乘坐全球最长的商业航线，飞行时间超过25小时。一些企业远渡重洋，希望在这里找到发展机遇。 隔着大洋的巴西市场，有着一套完全陌生的规则：行业标准是什么？异国谈判周期有多长？付款模式怎么设计？接踵而至的问题像一道道海浪，阻挡着想靠岸的船。 当然，这里也有一条“近道”：澳门。 点击图片 观看视频 澳门是全球唯一以中文和葡语作为官方语言的地方，与葡语系国家有着悠久的商贸往来历史。2025年，澳门特区政府跟横琴粤澳深度合作区执委会共同筹建了中国—葡语（西语）国家经济贸易服务中心，充当起企业通往拉美市场的摆渡人。 中葡经贸中心总部落于横琴，分公司设在澳门，海外",
-    "pubDate": "2026-12-20T12:37:23.922Z",
+    "title": "家长注意！冬季儿童哮喘高发 这些防治重点要上心",
+    "link": "http://china.chinadaily.com.cn/a/202612/20/WS6b2793a8e4b0e14252fd2743.html",
+    "description": "冷空气一刺激就咳，夜里喘得睡不踏实，反复发作总让人揪心。冬季儿童哮喘高发，这份防治要点，建议家长们收藏好。 除了典型发作时喘不上气，哮喘还有很多“面孔”，家长要留心观察。 1 发作先兆及早期表现 咳嗽持续超过4周，以晨起、夜间为主，常为刺激性干咳，少痰。运动、大笑、遇冷空气或刺激性气味后加重。 接触过敏原、冷空气等诱因后，孩子常先出现鼻痒、鼻塞、打喷嚏、流清涕、眼痒等过敏表现，婴幼儿可表现为揉眼、搓鼻，继而咽痒、干咳。这些症状可持续数小时甚至数天。 2 典型发作时期表现 突然发作的喘息是儿童哮喘的主要特征，轻重程度差异较大。患儿可出现高调喘鸣声，不用听诊器或相隔一定距离即可听到“拉风箱”样“咝",
+    "pubDate": "2026-12-20T12:39:51.139Z",
     "source": "中国日报",
     "category": "新闻"
   },
@@ -1656,12 +1665,20 @@
     "category": "财经"
   },
   {
-    "title": "联想小新 14/15 元气版笔记本开售：AMD R5 216 处理器，5299/5699 元",
-    "link": "https://www.ithome.com/1/044/813.htm",
-    "description": "IT之家 12 月 20 日消息，联想小新 14 元气版、小新 15 元气版现已在京东等平台开售，官方指导价 5799 元、6199 元，首发价分别为 5299 元和 5699 元，叠加国补后 4504.2 元起。新机于 12 月 16 日开启预约。 IT之家注意到，两款机型均搭载 AMD 锐龙 5 216 处理器 （2+4 核 Zen4 核心，12 线程，4CU 核显）、16GB DDR5 内存、512GB 固态硬盘（双 M.2 2242 盘位），采用金属机身，提供七彩配色，采用单风扇 + 单热管散热，采用 1200p 120Hz LCD 屏（100% sRGB，400nits，小新 15 ",
-    "pubDate": "2026-12-20T11:40:54.000Z",
+    "title": "16\" 机型＜1kg：LG 公布 gram Pro 2027 AI (16Z99V) 超轻薄本",
+    "link": "https://www.ithome.com/1/044/812.htm",
+    "description": "IT之家 12 月 20 日消息，LG 电子韩国当地时间今日宣布，该企业将在 CES 2027 正式发布 2027 款 LG gram Pro AI 笔记本电脑，其中 16\" 机型 16Z99V 质量仅 990g 。在此之前，仅有宏碁 Swift Air 16 等个别款式达到了这样的轻量化程度。 LG gram Pro 2027 AI (16Z99V) 基于第 3 代酷睿 Ultra 处理器 \"Panther Lake\" （可选 Ultra X7），配备 2880×1800 OLED 抗反射屏幕，内置 71.34Whr 电池，外部提供 2 个 USB-C、2 个 USB-A、1 个 HDMI、",
+    "pubDate": "2026-12-20T11:39:23.000Z",
     "source": "IT之家",
     "category": "科技"
+  },
+  {
+    "title": "Weakened but not finished? Lebanon grapples with Hezbollah’s future",
+    "link": "https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future?traffic_source=rss",
+    "description": "Supporters say Hezbollah has filled the state's void, but critics argue the group has undermined state efforts.",
+    "pubDate": "2026-12-20T11:22:43.000Z",
+    "source": "Al Jazeera",
+    "category": "国际"
   },
   {
     "title": "10 Best Coffee Subscriptions (2026), Tested by Caffeine Hounds",
@@ -1685,14 +1702,6 @@
     "description": "Paul Hefel-James is live from Beirut.",
     "pubDate": "2026-12-20T10:35:48.000Z",
     "source": "France 24",
-    "category": "国际"
-  },
-  {
-    "title": "JD Vance booed and heckled at conservative conference in Arizona",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss",
-    "description": "US Vice President JD Vance was heckled at the conservative ‘AmericaFest’ conference in Arizona.",
-    "pubDate": "2026-12-20T10:34:46.000Z",
-    "source": "Al Jazeera",
     "category": "国际"
   },
   {
@@ -2024,10 +2033,10 @@
     "category": "商业"
   },
   {
-    "title": "从 LOOP 到图探索 —— 算法模型的 AutoResearch 自进化系统架构演进之路",
-    "link": "https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html",
-    "description": "本文分享这套系统的设计理念、架构演进与可信度设计，希望对大家有所帮助或启发。",
-    "pubDate": "2026-12-20T12:37:28.694Z",
+    "title": "美团 LongCat-2.5 正式开源：从看见，到抵达",
+    "link": "https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html",
+    "description": "美团正式开源 LongCat-2.5，采用MIT协议，支持商用推理部署与二次训练，无需额外授权。",
+    "pubDate": "2026-12-20T12:40:01.682Z",
     "source": "美团技术",
     "category": "开发"
   },
@@ -2048,12 +2057,20 @@
     "category": "财经"
   },
   {
-    "title": "16\" 机型＜1kg：LG 公布 gram Pro 2027 AI (16Z99V) 超轻薄本",
-    "link": "https://www.ithome.com/1/044/812.htm",
-    "description": "IT之家 12 月 20 日消息，LG 电子韩国当地时间今日宣布，该企业将在 CES 2027 正式发布 2027 款 LG gram Pro AI 笔记本电脑，其中 16\" 机型 16Z99V 质量仅 990g 。在此之前，仅有宏碁 Swift Air 16 等个别款式达到了这样的轻量化程度。 LG gram Pro 2027 AI (16Z99V) 基于第 3 代酷睿 Ultra 处理器 \"Panther Lake\" （可选 Ultra X7），配备 2880×1800 OLED 抗反射屏幕，内置 71.34Whr 电池，外部提供 2 个 USB-C、2 个 USB-A、1 个 HDMI、",
-    "pubDate": "2026-12-20T11:39:23.000Z",
+    "title": "微软上调.NET 11 指令集最低要求，处理器需支持 x86-64-v2",
+    "link": "https://www.ithome.com/1/044/810.htm",
+    "description": "IT之家 12 月 20 日消息，据科技媒体 neowin 昨天报道，微软最近更新官方文档，将.NET 11 开发框架的最低硬件配置要求上调，使其与 Windows 11 保持一致。 据报道，此次调整涉及 64 位（IT之家注：AMD64/x86-64）处理器，最低指令集要求从 x86-64-v1 提升至 x86-64-v2， 意味着 .NET 11 将无法在不支持新指令集的老处理器上运行 。 作为参考，x86-64-v2 在 x86-64-v1 原有要求的基础上，增加对 CX16、POPCNT、SSE3、SSSE3、SSE4.1 和 SSE4.2 等指令及指令集的支持。 微软表示，Windo",
+    "pubDate": "2026-12-20T11:28:21.000Z",
     "source": "IT之家",
     "category": "科技"
+  },
+  {
+    "title": "New Zealand eye drought-breaking victory in second Test against Australia",
+    "link": "https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia?traffic_source=rss",
+    "description": "Australia would need to complete a record chase of 351 in the fourth innings to snatch an improbable win.",
+    "pubDate": "2026-12-20T10:59:25.000Z",
+    "source": "Al Jazeera",
+    "category": "国际"
   },
   {
     "title": "Australia's home affairs department hit by cyberattack",
@@ -2077,14 +2094,6 @@
     "description": "Bangladesh deployed thousands of security personnel Sunday after eight people were killed in clashes involving supporters of ousted prime minister Sheikh Hasina ahead of her possible return from exile.",
     "pubDate": "2026-12-20T10:28:20.000Z",
     "source": "France 24",
-    "category": "国际"
-  },
-  {
-    "title": "Huge storm threatening Christmas travel on US East Coast: What to know",
-    "link": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss",
-    "description": "Severe weather is sweeping across the United States, increasing the risk of travel disruptions over the holiday period.",
-    "pubDate": "2026-12-20T10:05:09.000Z",
-    "source": "Al Jazeera",
     "category": "国际"
   },
   {
@@ -2390,13 +2399,5 @@
     "pubDate": "2026-12-10T14:07:34.000Z",
     "source": "Economist",
     "category": "财经"
-  },
-  {
-    "title": "GitHub availability report: November 2026",
-    "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
-    "description": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
-    "pubDate": "2026-12-10T01:36:41.000Z",
-    "source": "GitHub Blog",
-    "category": "开发"
   }
 ]
