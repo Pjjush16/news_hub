@@ -387,6 +387,9 @@ async function build() {
   const escapeXml = (str) => String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&apos;');
   const cdata = (str) => `<![CDATA[${String(str || '').replace(/]]>/g, ']]]]><![CDATA[>')}]]>`;
   
+  // 图片是站内相对路径，写进 RSS 必须是绝对地址，否则阅读器取不到
+  const absUrl = (u) => (/^https?:\/\//i.test(u) ? u : 'https://news.yaonet.de5.net' + (u.startsWith('/') ? u : '/' + u));
+
   const itemsXml = finalItems.map(item => `
     <item>
       <title>${cdata(item.title)}</title>
@@ -398,9 +401,6 @@ async function build() {
       <source>${escapeXml(item.source)}</source>${item.image ? `
       <media:content url="${escapeXml(absUrl(item.image))}" medium="image" />` : ''}
     </item>`).join('');
-
-  // 图片是站内相对路径，写进 RSS 必须是绝对地址，否则阅读器取不到
-  const absUrl = (u) => (/^https?:\/\//i.test(u) ? u : 'https://news.yaonet.de5.net' + (u.startsWith('/') ? u : '/' + u));
 
   const rssXml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
@@ -419,4 +419,4 @@ async function build() {
   console.log(`\n构建完成！共生成 ${finalItems.length} 条新闻。`);
 }
 
-build().catch(console.error);
+build().catch((e) => { console.error(e); process.exit(1); });
