@@ -313,31 +313,35 @@ async function fetchWikiPotd() {
       const dir = path.join(process.cwd(), 'potd');
       fs.mkdirSync(dir, { recursive: true });
       const ext = ((/\.(jpe?g|png|webp|gif)$/i.exec(new URL(src).pathname) || [])[1] || 'jpg').toLowerCase();
-      const grab = async (url, dest) => {
+      const grab = async (url) => {
         const r = await fetch(url, { headers: { 'User-Agent': WIKI_UA }, signal: AbortSignal.timeout(30000) });
         if (!r.ok) throw new Error('HTTP ' + r.status);
-        fs.writeFileSync(dest, Buffer.from(await r.arrayBuffer()));
+        return Buffer.from(await r.arrayBuffer());
       };
 
       let localSrc = src;
       let localFull = '';
       try {
         const file = `${y}-${m}-${d}.${ext}`;
-        await grab(src, path.join(dir, file));
-        localSrc = `/potd/${file}`;
-        // 完整版供点开查看：2048 宽约 400 KB，原图动辄十几 MB，不适合直接托管
-        try {
-          const hd = `${y}-${m}-${d}-full.${ext}`;
-          await grab(thumb(2048) || src, path.join(dir, hd));
-          localFull = `/potd/${hd}`;
-        } catch (e) {
-          localFull = localSrc;
-        }
-        // 只保留最近 7 天，避免仓库无限膨胀
-        const cutoff = Date.now() - 7 * 86400000;
+        const hd = `${y}-${m}-${d}-full.${ext}`;
+
+        // 先把两张都下到内存，成功之后才动磁盘：
+        // 中途失败时旧图原样保留，头条不会变成破图。
+        const small = await grab(src);
+        let big = null;
+        try { big = await grab(thumb(2048) || src); } catch (e) { big = null; }
+
+        // 仓库里只留当次这一张：每次构建先清空 potd/，再写入本次下载结果
         for (const f of fs.readdirSync(dir)) {
-          const fp = path.join(dir, f);
-          try { if (fs.statSync(fp).mtimeMs < cutoff) fs.unlinkSync(fp); } catch (e) {}
+          try { fs.unlinkSync(path.join(dir, f)); } catch (e) {}
+        }
+        fs.writeFileSync(path.join(dir, file), small);
+        localSrc = `/potd/${file}`;
+        if (big) {
+          fs.writeFileSync(path.join(dir, hd), big);
+          localFull = `/potd/${hd}`;
+        } else {
+          localFull = localSrc;
         }
       } catch (e) {
         console.log(`⚠️ 每日图片落地失败，退回外链: ${e.message}`);
