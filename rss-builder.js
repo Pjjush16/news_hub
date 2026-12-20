@@ -379,6 +379,8 @@ async function fetchWikiPotd() {
 }
 
 // 抓取报告：每次构建覆盖写入，只留最近一次，方便回看各源到底拿到多少条
+const LOG_NAME = 'BUILD_REPORT.md';
+
 function writeReport({ startedAt, tookMs, stats, wiki, rawCount, dedupedCount, finalItems, picked }) {
   const fmt = (d) => new Intl.DateTimeFormat('zh-CN', {
     timeZone: 'Asia/Shanghai', year: 'numeric', month: '2-digit', day: '2-digit',
@@ -406,7 +408,7 @@ function writeReport({ startedAt, tookMs, stats, wiki, rawCount, dedupedCount, f
 
   const md = `# 抓取报告
 
-> 本文件由 \`rss-builder.js\` 在每次构建后覆盖写入，**只保留最近一次**运行结果，不参与站点构建。
+> 本文件由 \`rss-builder.js\` 在每次构建后覆盖写入，仓库中**始终只有这一份**，记录最近一次运行结果；不参与站点构建。
 
 - **运行时间**：${fmt(startedAt)}（UTC+8）
 - **抓取耗时**：${(tookMs / 1000).toFixed(1)} 秒
@@ -427,8 +429,18 @@ ${wikiRow}
 ${failBlock}
 `;
 
-  fs.writeFileSync('BUILD_REPORT.md', md);
-  console.log('📄 已生成 BUILD_REPORT.md');
+  // 仓库里只留最新一份报告：清掉历史遗留的同名变体（如 BUILD_REPORT-2026-12-19.md）
+  for (const f of fs.readdirSync(process.cwd())) {
+    if (f === LOG_NAME) continue;
+    if (!/^BUILD_REPORT.*\.md$/i.test(f)) continue;
+    try {
+      const fp = path.join(process.cwd(), f);
+      if (fs.statSync(fp).isFile()) fs.unlinkSync(fp);
+    } catch (e) {}
+  }
+
+  fs.writeFileSync(LOG_NAME, md);
+  console.log(`📄 已生成 ${LOG_NAME}`);
 }
 
 async function build() {
