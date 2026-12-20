@@ -41,7 +41,7 @@ const FEEDS = [
   { name: 'Google AI',    url: 'https://blog.google/technology/ai/rss/',         category: 'AI' },
   { name: 'DeepMind',     url: 'https://deepmind.google/blog/rss.xml',           category: 'AI' },
   { name: 'Hugging Face', url: 'https://huggingface.co/blog/feed.xml',           category: 'AI' },
-  { name: 'arXiv cs.AI',  url: 'https://arxiv.org/rss/cs.AI',                    category: 'AI' },
+  { name: 'arXiv cs.AI',  url: 'https://export.arxiv.org/rss/cs.AI',                    category: 'AI' },
   { name: 'Nature',       url: 'https://www.nature.com/nature.rss',              category: '科学' },
   { name: 'ScienceDaily', url: 'https://www.sciencedaily.com/rss/all.xml',       category: '科学' },
   { name: 'Quanta',       url: 'https://www.quantamagazine.org/feed/',           category: '科学' },
