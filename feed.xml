@@ -5,24 +5,24 @@
     <link>https://news.yaonet.de5.net</link>
     <description>聚合 56 个新闻源，自动去重、按时间排序。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 12:45:35 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 12:47:29 GMT</lastBuildDate>
     <atom:link href="https://news.yaonet.de5.net/feed.xml" rel="self" type="application/rss+xml"/>
     
     <item>
-      <title><![CDATA[从模仿到自我纠错：Keeta客服模型的RSI实践]]></title>
-      <link>https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html</link>
-      <guid isPermaLink="false">https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html</guid>
-      <description><![CDATA[一个客服模型，能不能越用越聪明？递归自我改进（RSI）的难点不在“学”，而在“判”：错没错、错在谁、按哪一版规则算错。我们团队的闭环是：上线服务 → 巡检找错 → 归因定责 → 构造修复 → 在线自蒸馏（OPSD）→ 评估上线，周而复始。]]></description>
-      <pubDate>Sun, 20 Dec 2026 12:45:25 GMT</pubDate>
+      <title><![CDATA[让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践]]></title>
+      <link>https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html</link>
+      <guid isPermaLink="false">https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html</guid>
+      <description><![CDATA[本文分享在服务零售搜索运营 Agent 中引入本体（Ontology）的探索与实践：通过实体、关系与指标口径建模，让 Agent 理解业务数据，能够自主完成取数、异动诊断、归因分析等任务；同时搭建面向长程任务的分层评测体系，以评测驱动本体持续优化。]]></description>
+      <pubDate>Sun, 20 Dec 2026 12:47:20 GMT</pubDate>
       <category><![CDATA[开发]]></category>
       <source>美团技术</source>
     </item>
     <item>
-      <title><![CDATA[家长注意！冬季儿童哮喘高发 这些防治重点要上心]]></title>
-      <link>http://china.chinadaily.com.cn/a/202612/20/WS6b2793a8e4b0e14252fd2743.html</link>
-      <guid isPermaLink="false">http://china.chinadaily.com.cn/a/202612/20/WS6b2793a8e4b0e14252fd2743.html</guid>
-      <description><![CDATA[冷空气一刺激就咳，夜里喘得睡不踏实，反复发作总让人揪心。冬季儿童哮喘高发，这份防治要点，建议家长们收藏好。 除了典型发作时喘不上气，哮喘还有很多“面孔”，家长要留心观察。 1 发作先兆及早期表现 咳嗽持续超过4周，以晨起、夜间为主，常为刺激性干咳，少痰。运动、大笑、遇冷空气或刺激性气味后加重。 接触过敏原、冷空气等诱因后，孩子常先出现鼻痒、鼻塞、打喷嚏、流清涕、眼痒等过敏表现，婴幼儿可表现为揉眼、搓鼻，继而咽痒、干咳。这些症状可持续数小时甚至数天。 2 典型发作时期表现 突然发作的喘息是儿童哮喘的主要特征，轻重程度差异较大。患儿可出现高调喘鸣声，不用听诊器或相隔一定距离即可听到“拉风箱”样“咝]]></description>
-      <pubDate>Sun, 20 Dec 2026 12:45:22 GMT</pubDate>
+      <title><![CDATA[让受灾群众温暖过冬——甘肃会宁地震安置点见闻]]></title>
+      <link>http://china.chinadaily.com.cn/a/202612/20/WS6b2793a9e4b0e14252fd2745.html</link>
+      <guid isPermaLink="false">http://china.chinadaily.com.cn/a/202612/20/WS6b2793a9e4b0e14252fd2745.html</guid>
+      <description><![CDATA[光明日报记者 王冰雅 尚杰 12月19日午后，甘肃省会宁县平头川镇柳树沟村安置点，15间板房整齐排开，屋顶升起袅袅炊烟。此时，户外气温接近零下10摄氏度，板房内却暖意融融。 眼下，抗震救灾过渡性安置正有序推进。受灾群众陆续从帐篷搬进板房，安心过冬、重建家园有了坚实依托。 柳树沟村党支部书记魏源守在安置点，脸上带着倦意。连日来，他一直紧盯板房建设进度。“安置点连夜建起来，15间板房每间可容纳4人。”说着，他指了指最靠前的一间值班室，“医护人员、民警、消防员都在，门上贴着手机号，群众有啥问题随时能解决。” 活动板房南北有窗，光线通透，四张床铺整整齐齐。村民郭继军刚和家人搬进来，正忙着归置东西。新被]]></description>
+      <pubDate>Sun, 20 Dec 2026 12:47:16 GMT</pubDate>
       <category><![CDATA[新闻]]></category>
       <source>中国日报</source>
     </item>
@@ -31,9 +31,18 @@
       <link>https://commons.wikimedia.org/wiki/File:Fanal_(Madeira,_Portugal),_Lorbeerwald_--_2025_--_1532.jpg</link>
       <guid isPermaLink="false">https://commons.wikimedia.org/wiki/File:Fanal_(Madeira,_Portugal),_Lorbeerwald_--_2025_--_1532.jpg</guid>
       <description><![CDATA[Laurel trees (Ocotea foetens) in the laurel forest “Fanal”, Madeira, Portugal]]></description>
-      <pubDate>Sun, 20 Dec 2026 12:45:20 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 12:47:14 GMT</pubDate>
       <category><![CDATA[图片]]></category>
       <source>维基每日图片</source>
+    </item>
+    <item>
+      <title><![CDATA[[问与答] 做了个 Daily Games 网页游戏目录，每天挑 5 个小游戏]]></title>
+      <link>https://www.v2ex.com/t/1266094#reply0</link>
+      <guid isPermaLink="false">https://www.v2ex.com/t/1266094#reply0</guid>
+      <description><![CDATA[玩完今天的 Wordle，还想再找一题，但不一定还想猜单词。我做了个叫 Daily Games 的网站，把猜词、地理、逻辑、电影、音乐等网页小游戏整理到一起，目前收录了 3600 多款。 首页的 Today’s Five 每天从不同类别挑 5 款。比如用 Globle 猜国家、用 Framed 看一帧画面猜电影，或者用 Spotle 猜音乐人。这组不合口味，可以换一组。每打开一款，首页就会勾掉一项，方便看看今天试过哪些。 想自己慢慢找，也可以按类别逛，或者筛出有每日题的游戏和能连续玩的游戏。有些能直接在站内玩，其余可以从详情页跳到原站。碰到想明天再玩的，点个收藏就能在同一个浏览器里找回来。 D]]></description>
+      <pubDate>Sun, 20 Dec 2026 12:46:20 GMT</pubDate>
+      <category><![CDATA[开发]]></category>
+      <source>V2EX</source>
     </item>
     <item>
       <title><![CDATA[Hezbollah rallies in opposition to Lebanese disarmament plans]]></title>
@@ -45,13 +54,22 @@
       <source>SCMP</source>
     </item>
     <item>
-      <title><![CDATA[[Claude] 结帖：Claude 账号无法恢复，在准备新的账号]]></title>
-      <link>https://www.v2ex.com/t/1266049#reply8</link>
-      <guid isPermaLink="false">https://www.v2ex.com/t/1266049#reply8</guid>
-      <description><![CDATA[10 月初开始使用 Claude，见 https://www.v2ex.com/t/1247542 12-17 号晚上账号被 hold，写小作文被回复邮件申诉失败 https://www.v2ex.com/t/1265591 Thank you for taking the time to submit your appeal. After careful review, we decided not to restore your access to Claude because of a violation of our Supported Countries Policy. This d]]></description>
-      <pubDate>Sun, 20 Dec 2026 12:40:42 GMT</pubDate>
+      <title><![CDATA[Block Anthropic traffic from your websites]]></title>
+      <link>https://github.com/LEXUGE/robotic</link>
+      <guid isPermaLink="false">https://github.com/LEXUGE/robotic</guid>
+      <description><![CDATA[Comments]]></description>
+      <pubDate>Sun, 20 Dec 2026 12:37:23 GMT</pubDate>
       <category><![CDATA[开发]]></category>
-      <source>V2EX</source>
+      <source>Hacker News</source>
+    </item>
+    <item>
+      <title><![CDATA[Drone attack in Sudan kills 13 civilians, rights group says]]></title>
+      <link>https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss</link>
+      <guid isPermaLink="false">https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss</guid>
+      <description><![CDATA[Emergency Lawyers blames Sudan’s army for deadly drone attack on displacement camp football field in Nyala.]]></description>
+      <pubDate>Sun, 20 Dec 2026 12:33:11 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>Al Jazeera</source>
     </item>
     <item>
       <title><![CDATA[New Berkshire buys push its Delta stake above 10%]]></title>
@@ -97,15 +115,6 @@
       <pubDate>Sun, 20 Dec 2026 12:11:30 GMT</pubDate>
       <category><![CDATA[国际]]></category>
       <source>Euronews</source>
-    </item>
-    <item>
-      <title><![CDATA[How severe is Iran’s energy crisis as winter sets in?]]></title>
-      <link>https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in?traffic_source=rss</link>
-      <guid isPermaLink="false">https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in?traffic_source=rss</guid>
-      <description><![CDATA[Iran's president calls to conserve energy as parts of country faced subzero temperature over the weekend.]]></description>
-      <pubDate>Sun, 20 Dec 2026 12:08:06 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>Al Jazeera</source>
     </item>
     <item>
       <title><![CDATA[What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.]]></title>
@@ -169,15 +178,6 @@
       <pubDate>Sun, 20 Dec 2026 11:31:22 GMT</pubDate>
       <category><![CDATA[财经]]></category>
       <source>Bloomberg</source>
-    </item>
-    <item>
-      <title><![CDATA[Cloudflare blocks users who try to avoid being fingerprinted]]></title>
-      <link>https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg</link>
-      <guid isPermaLink="false">https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg</guid>
-      <description><![CDATA[Comments]]></description>
-      <pubDate>Sun, 20 Dec 2026 11:13:15 GMT</pubDate>
-      <category><![CDATA[开发]]></category>
-      <source>Hacker News</source>
     </item>
     <item>
       <title><![CDATA[73,000 people rallied across France amid heavy police presence]]></title>
@@ -250,15 +250,6 @@
       <pubDate>Sun, 20 Dec 2026 10:00:00 GMT</pubDate>
       <category><![CDATA[国际]]></category>
       <source>Washington Post</source>
-    </item>
-    <item>
-      <title><![CDATA[多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027]]></title>
-      <link>https://www.qbitai.com/2026/12/518027.html</link>
-      <guid isPermaLink="false">https://www.qbitai.com/2026/12/518027.html</guid>
-      <description><![CDATA[]]></description>
-      <pubDate>Sun, 20 Dec 2026 09:23:58 GMT</pubDate>
-      <category><![CDATA[AI]]></category>
-      <source>量子位</source>
     </item>
     <item>
       <title><![CDATA[Was Modi rally a foreign influence operation that should have been registered?]]></title>
@@ -349,6 +340,15 @@
       <pubDate>Sat, 19 Dec 2026 16:00:00 GMT</pubDate>
       <category><![CDATA[财经]]></category>
       <source>FT中文网</source>
+    </item>
+    <item>
+      <title><![CDATA[清华数学系退学转码做3A，他带着1个亿逐梦游戏圈]]></title>
+      <link>https://www.qbitai.com/2026/12/518011.html</link>
+      <guid isPermaLink="false">https://www.qbitai.com/2026/12/518011.html</guid>
+      <description><![CDATA[想成为死前发财的游戏界梵高。]]></description>
+      <pubDate>Sat, 19 Dec 2026 15:59:08 GMT</pubDate>
+      <category><![CDATA[AI]]></category>
+      <source>量子位</source>
     </item>
     <item>
       <title><![CDATA[从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点]]></title>
@@ -477,31 +477,40 @@
       <source>界面新闻</source>
     </item>
     <item>
-      <title><![CDATA[EMNLP 2026 | 美团技术团队学术论文精选]]></title>
-      <link>https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html</link>
-      <guid isPermaLink="false">https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html</guid>
-      <description><![CDATA[2026 年，美团技术团队共计 20 余篇论文被 EMNLP 2026 收录，我们从中精选了 12 篇主会论文（Long Paper）分享给大家。]]></description>
-      <pubDate>Sun, 20 Dec 2026 12:45:25 GMT</pubDate>
+      <title><![CDATA[从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践]]></title>
+      <link>https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html</link>
+      <guid isPermaLink="false">https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html</guid>
+      <description><![CDATA[美团 AIDE 将跨多个系统的数据研发工作组织为面向 Agent 的流程，把平台工具、开发规范与业务知识用于需求澄清、方案设计、开发、测试和上线。知识库中的语义层按业务域组织术语、指标口径、实体关系和资产映射，为 Agent 理解业务、选择资产提供依据。数据开发人员的经验经过确认后沉淀，日常反馈与评测用于更新知识和召回策略。任务执行中，业务判断和关键变更保留人工确认，权限、安全与运行状态由平台校验。]]></description>
+      <pubDate>Sun, 20 Dec 2026 12:47:20 GMT</pubDate>
       <category><![CDATA[开发]]></category>
       <source>美团技术</source>
     </item>
     <item>
-      <title><![CDATA[从闭塞山村到打卡地 这条路把好风景变成好生意]]></title>
-      <link>http://china.chinadaily.com.cn/a/202612/20/WS6b279398e4b0e14252fd2741.html</link>
-      <guid isPermaLink="false">http://china.chinadaily.com.cn/a/202612/20/WS6b279398e4b0e14252fd2741.html</guid>
-      <description><![CDATA[沸水翻滚，云吞下锅。在广东省惠州市龙门县麻榨镇中心村，千年古榕树旁，返乡青年张世忠的小店又忙碌了起来。 摩旅骑手、自驾游客纷纷来到店里，先吃一碗现包现煮的云吞，临走还不忘捎上两袋红薯、腐竹和土猪肉等土特产。 “既能稳定增收，又能陪伴家人，还能帮家乡农产品找销路，现在的日子真的很舒服。”张世忠的底气，来自村外那条蜿蜒穿行于南昆山与罗浮山之间的218公里旅游公路。2025年6月公路通车后，自驾车队和骑行人群，沿着村道涌进了这座曾经安静的村庄。 一条路，究竟能给山村带来什么？沿着这条公路走一圈，答案就藏在一碗云吞、一间民宿、一个驿站和一户户村民的日子里。 驿站成链，过路客变成“过夜客” 218旅游公]]></description>
-      <pubDate>Sun, 20 Dec 2026 12:45:22 GMT</pubDate>
+      <title><![CDATA[家长注意！冬季儿童哮喘高发 这些防治重点要上心]]></title>
+      <link>http://china.chinadaily.com.cn/a/202612/20/WS6b2793a8e4b0e14252fd2743.html</link>
+      <guid isPermaLink="false">http://china.chinadaily.com.cn/a/202612/20/WS6b2793a8e4b0e14252fd2743.html</guid>
+      <description><![CDATA[冷空气一刺激就咳，夜里喘得睡不踏实，反复发作总让人揪心。冬季儿童哮喘高发，这份防治要点，建议家长们收藏好。 除了典型发作时喘不上气，哮喘还有很多“面孔”，家长要留心观察。 1 发作先兆及早期表现 咳嗽持续超过4周，以晨起、夜间为主，常为刺激性干咳，少痰。运动、大笑、遇冷空气或刺激性气味后加重。 接触过敏原、冷空气等诱因后，孩子常先出现鼻痒、鼻塞、打喷嚏、流清涕、眼痒等过敏表现，婴幼儿可表现为揉眼、搓鼻，继而咽痒、干咳。这些症状可持续数小时甚至数天。 2 典型发作时期表现 突然发作的喘息是儿童哮喘的主要特征，轻重程度差异较大。患儿可出现高调喘鸣声，不用听诊器或相隔一定距离即可听到“拉风箱”样“咝]]></description>
+      <pubDate>Sun, 20 Dec 2026 12:47:16 GMT</pubDate>
       <category><![CDATA[新闻]]></category>
       <source>中国日报</source>
     </item>
     <item>
-      <title><![CDATA[[程序员] 观察到最近非常流行各种语音转文字：音频转文字、视频字幕制作、语音输入法、实时字幕等，我放弃了]]></title>
-      <link>https://www.v2ex.com/t/1266093#reply1</link>
-      <guid isPermaLink="false">https://www.v2ex.com/t/1266093#reply1</guid>
-      <description><![CDATA[我最近两个月也在做这些产品， 本来在做 剪映 那种传视频，自动生成字幕，然后可以导出、编辑、翻译 SRT 文件，直接导出视频， 还想做实时字幕，用户看任何视频网站都可以实时看到翻译， 大概已经消费了 200 元的 token，前后端功能全都跑通了， 就差设计图标、设计内购，考虑如何引导用户看广告， 但现在看到很多人都在做， 突然就觉得这好像就像是 AI 时代的记账三件套，人人都在做，没有任何壁垒， 有些免费，无广告的网站，还提供了浏览器都能跑效果还不错的 whisper 模型， 很多自动生成 SRT 字幕、语音转文字的网站和 App，都给很多次数的免费试用机会， 甚至卸载重装、无痕模式就能无限]]></description>
-      <pubDate>Sun, 20 Dec 2026 12:36:21 GMT</pubDate>
+      <title><![CDATA[[Claude] 结帖：Claude 账号无法恢复，在准备新的账号]]></title>
+      <link>https://www.v2ex.com/t/1266049#reply8</link>
+      <guid isPermaLink="false">https://www.v2ex.com/t/1266049#reply8</guid>
+      <description><![CDATA[10 月初开始使用 Claude，见 https://www.v2ex.com/t/1247542 12-17 号晚上账号被 hold，写小作文被回复邮件申诉失败 https://www.v2ex.com/t/1265591 Thank you for taking the time to submit your appeal. After careful review, we decided not to restore your access to Claude because of a violation of our Supported Countries Policy. This d]]></description>
+      <pubDate>Sun, 20 Dec 2026 12:40:42 GMT</pubDate>
       <category><![CDATA[开发]]></category>
       <source>V2EX</source>
+    </item>
+    <item>
+      <title><![CDATA[Algerian goalkeeper praised for helping collapsed opponent]]></title>
+      <link>https://www.aljazeera.com/video/newsfeed/2026/12/20/algerian-goalkeeper-praised-for-helping-collapsed-opponent?traffic_source=rss</link>
+      <guid isPermaLink="false">https://www.aljazeera.com/video/newsfeed/2026/12/20/algerian-goalkeeper-praised-for-helping-collapsed-opponent?traffic_source=rss</guid>
+      <description><![CDATA[Algerian goalkeeper praised for helping collapsed opponent]]></description>
+      <pubDate>Sun, 20 Dec 2026 12:31:29 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>Al Jazeera</source>
     </item>
     <item>
       <title><![CDATA[America should first answer for its own human rights abuses]]></title>
@@ -549,15 +558,6 @@
       <source>Euronews</source>
     </item>
     <item>
-      <title><![CDATA[Hezbollah rallies near government HQ as Lebanon power struggle intensifies]]></title>
-      <link>https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss</link>
-      <guid isPermaLink="false">https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss</guid>
-      <description><![CDATA[Supporters gather in Riad al-Solh Square before a televised address by Hezbollah Secretary-General Naim Qassem.]]></description>
-      <pubDate>Sun, 20 Dec 2026 11:22:57 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>Al Jazeera</source>
-    </item>
-    <item>
       <title><![CDATA[Israeli PM Eisenkot says government 'will not surrender' as protests turn violent]]></title>
       <link>https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&amp;amp;at_campaign=rss</link>
       <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&amp;amp;at_campaign=rss</guid>
@@ -565,6 +565,15 @@
       <pubDate>Sun, 20 Dec 2026 11:14:22 GMT</pubDate>
       <category><![CDATA[国际]]></category>
       <source>BBC World</source>
+    </item>
+    <item>
+      <title><![CDATA[Cloudflare blocks users who try to avoid being fingerprinted]]></title>
+      <link>https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg</link>
+      <guid isPermaLink="false">https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg</guid>
+      <description><![CDATA[Comments]]></description>
+      <pubDate>Sun, 20 Dec 2026 11:13:15 GMT</pubDate>
+      <category><![CDATA[开发]]></category>
+      <source>Hacker News</source>
     </item>
     <item>
       <title><![CDATA[Paris seeks to revive bilateral relations with Tel Aviv]]></title>
@@ -583,15 +592,6 @@
       <pubDate>Sun, 20 Dec 2026 11:00:01 GMT</pubDate>
       <category><![CDATA[财经]]></category>
       <source>FT</source>
-    </item>
-    <item>
-      <title><![CDATA[US found forever chemicals, sewage sludge in milk, beef; downplayed risk]]></title>
-      <link>https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388</link>
-      <guid isPermaLink="false">https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388</guid>
-      <description><![CDATA[Comments]]></description>
-      <pubDate>Sun, 20 Dec 2026 10:44:11 GMT</pubDate>
-      <category><![CDATA[开发]]></category>
-      <source>Hacker News</source>
     </item>
     <item>
       <title><![CDATA[订单转了四手，谁在分走网约车司机的钱？]]></title>
@@ -628,15 +628,6 @@
       <pubDate>Sun, 20 Dec 2026 10:05:08 GMT</pubDate>
       <category><![CDATA[国际]]></category>
       <source>NYT World</source>
-    </item>
-    <item>
-      <title><![CDATA[4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手]]></title>
-      <link>https://www.qbitai.com/2026/12/518025.html</link>
-      <guid isPermaLink="false">https://www.qbitai.com/2026/12/518025.html</guid>
-      <description><![CDATA[]]></description>
-      <pubDate>Sun, 20 Dec 2026 09:19:59 GMT</pubDate>
-      <category><![CDATA[AI]]></category>
-      <source>量子位</source>
     </item>
     <item>
       <title><![CDATA[打工人自述：WorkBuddy、千问办公、豆包工作，谁更懂我？]]></title>
@@ -792,6 +783,15 @@
       <source>FT中文网</source>
     </item>
     <item>
+      <title><![CDATA[绷，GPT-6.3 Astra学会汽修了，听声就能修。。。]]></title>
+      <link>https://www.qbitai.com/2026/12/518009.html</link>
+      <guid isPermaLink="false">https://www.qbitai.com/2026/12/518009.html</guid>
+      <description><![CDATA[没拍到的东西，也能被AI猜出来了！]]></description>
+      <pubDate>Sat, 19 Dec 2026 15:56:44 GMT</pubDate>
+      <category><![CDATA[AI]]></category>
+      <source>量子位</source>
+    </item>
+    <item>
       <title><![CDATA[装了啥：少数派编辑部的年度应用]]></title>
       <link>https://sspai.com/prime/story/zhuanglesha-261219</link>
       <guid isPermaLink="false">https://sspai.com/prime/story/zhuanglesha-261219</guid>
@@ -936,31 +936,40 @@
       <source>界面新闻</source>
     </item>
     <item>
-      <title><![CDATA[《Agent评测白皮书》系列02：商家 AI 助手的评测与优化闭环实践]]></title>
-      <link>https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html</link>
-      <guid isPermaLink="false">https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html</guid>
-      <description><![CDATA[本文以商家 AI 助手的巡检任务为贯穿案例，介绍如何构建业务 Benchmark，通过评测器校准和错误分析，同时推动评测体系完善与 Agent 能力提升，并借助图灵支撑持续回归与模型选型，为上述方法在具体业务中的落地提供参考。]]></description>
-      <pubDate>Sun, 20 Dec 2026 12:45:25 GMT</pubDate>
+      <title><![CDATA[从模仿到自我纠错：Keeta客服模型的RSI实践]]></title>
+      <link>https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html</link>
+      <guid isPermaLink="false">https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html</guid>
+      <description><![CDATA[一个客服模型，能不能越用越聪明？递归自我改进（RSI）的难点不在“学”，而在“判”：错没错、错在谁、按哪一版规则算错。我们团队的闭环是：上线服务 → 巡检找错 → 归因定责 → 构造修复 → 在线自蒸馏（OPSD）→ 评估上线，周而复始。]]></description>
+      <pubDate>Sun, 20 Dec 2026 12:47:20 GMT</pubDate>
       <category><![CDATA[开发]]></category>
       <source>美团技术</source>
     </item>
     <item>
-      <title><![CDATA[《尺牍情深——习近平书信里的故事》明起开播]]></title>
-      <link>http://china.chinadaily.com.cn/a/202612/20/WS6b27ab13e4b0e14252fd274d.html</link>
-      <guid isPermaLink="false">http://china.chinadaily.com.cn/a/202612/20/WS6b27ab13e4b0e14252fd274d.html</guid>
-      <description><![CDATA[鸿雁传书 见字如面 纸短情长 点击图片 观看视频 由中央广播电视总台制作的 特别节目《尺牍情深——习近平书信里的故事》 将于12月21日起在总台央视综合频道晚八点档首播。央视新闻、央视频、央视网同步播出。 “我记得你这个安徽太和的种粮能手。” “祝你全家‘福安’、一生‘长乐’！” “祝你们健康长寿、生活幸福！” “请转达我对你们家人的问候， 祝你们学业有成、实现梦想！” ······ 这些深情的话语， 都出自于习近平总书记的亲切回信。 这些暖心的问候， 都彰显了习近平总书记的人民情怀。 一封封书信，跨越山海，直抵人心。 一段段文字，情真意切，语重心长。 特别节目《尺牍情深——习近平书信里的故事]]></description>
-      <pubDate>Sun, 20 Dec 2026 12:45:22 GMT</pubDate>
+      <title><![CDATA[从闭塞山村到打卡地 这条路把好风景变成好生意]]></title>
+      <link>http://china.chinadaily.com.cn/a/202612/20/WS6b279398e4b0e14252fd2741.html</link>
+      <guid isPermaLink="false">http://china.chinadaily.com.cn/a/202612/20/WS6b279398e4b0e14252fd2741.html</guid>
+      <description><![CDATA[沸水翻滚，云吞下锅。在广东省惠州市龙门县麻榨镇中心村，千年古榕树旁，返乡青年张世忠的小店又忙碌了起来。 摩旅骑手、自驾游客纷纷来到店里，先吃一碗现包现煮的云吞，临走还不忘捎上两袋红薯、腐竹和土猪肉等土特产。 “既能稳定增收，又能陪伴家人，还能帮家乡农产品找销路，现在的日子真的很舒服。”张世忠的底气，来自村外那条蜿蜒穿行于南昆山与罗浮山之间的218公里旅游公路。2025年6月公路通车后，自驾车队和骑行人群，沿着村道涌进了这座曾经安静的村庄。 一条路，究竟能给山村带来什么？沿着这条公路走一圈，答案就藏在一碗云吞、一间民宿、一个驿站和一户户村民的日子里。 驿站成链，过路客变成“过夜客” 218旅游公]]></description>
+      <pubDate>Sun, 20 Dec 2026 12:47:16 GMT</pubDate>
       <category><![CDATA[新闻]]></category>
       <source>中国日报</source>
     </item>
     <item>
-      <title><![CDATA[[OpenAI] Codex 重置之后，GPT-6.3 Astra 被降智了...]]></title>
-      <link>https://www.v2ex.com/t/1266069#reply16</link>
-      <guid isPermaLink="false">https://www.v2ex.com/t/1266069#reply16</guid>
-      <description><![CDATA[知识库截止日期是 24 年 6 月.. 这是哪个版本的 luna 😂]]></description>
-      <pubDate>Sun, 20 Dec 2026 12:34:28 GMT</pubDate>
+      <title><![CDATA[[程序员] 观察到最近非常流行各种语音转文字：音频转文字、视频字幕制作、语音输入法、实时字幕等，我放弃了]]></title>
+      <link>https://www.v2ex.com/t/1266093#reply1</link>
+      <guid isPermaLink="false">https://www.v2ex.com/t/1266093#reply1</guid>
+      <description><![CDATA[我最近两个月也在做这些产品， 本来在做 剪映 那种传视频，自动生成字幕，然后可以导出、编辑、翻译 SRT 文件，直接导出视频， 还想做实时字幕，用户看任何视频网站都可以实时看到翻译， 大概已经消费了 200 元的 token，前后端功能全都跑通了， 就差设计图标、设计内购，考虑如何引导用户看广告， 但现在看到很多人都在做， 突然就觉得这好像就像是 AI 时代的记账三件套，人人都在做，没有任何壁垒， 有些免费，无广告的网站，还提供了浏览器都能跑效果还不错的 whisper 模型， 很多自动生成 SRT 字幕、语音转文字的网站和 App，都给很多次数的免费试用机会， 甚至卸载重装、无痕模式就能无限]]></description>
+      <pubDate>Sun, 20 Dec 2026 12:36:21 GMT</pubDate>
       <category><![CDATA[开发]]></category>
       <source>V2EX</source>
+    </item>
+    <item>
+      <title><![CDATA[How severe is Iran’s energy crisis as winter sets in?]]></title>
+      <link>https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in?traffic_source=rss</link>
+      <guid isPermaLink="false">https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in?traffic_source=rss</guid>
+      <description><![CDATA[Iran's president calls to conserve energy as parts of country faced subzero temperature over the weekend.]]></description>
+      <pubDate>Sun, 20 Dec 2026 12:08:06 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>Al Jazeera</source>
     </item>
     <item>
       <title><![CDATA[消息称小米明年新机有望搭载 3D 人脸识别，数字系列无缘首款]]></title>
@@ -999,15 +1008,6 @@
       <source>Wired</source>
     </item>
     <item>
-      <title><![CDATA[Weakened but not finished? Lebanon grapples with Hezbollah’s future]]></title>
-      <link>https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future?traffic_source=rss</link>
-      <guid isPermaLink="false">https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future?traffic_source=rss</guid>
-      <description><![CDATA[Supporters say Hezbollah has filled the state's void, but critics argue the group has undermined state efforts.]]></description>
-      <pubDate>Sun, 20 Dec 2026 11:22:43 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>Al Jazeera</source>
-    </item>
-    <item>
       <title><![CDATA[Migrants found on remote Thai island prompt human trafficking probe]]></title>
       <link>https://www.scmp.com/news/asia/southeast-asia/article/3378764/migrants-found-remote-thai-island-prompt-human-trafficking-probe</link>
       <guid isPermaLink="false">https://www.scmp.com/news/asia/southeast-asia/article/3378764/migrants-found-remote-thai-island-prompt-human-trafficking-probe</guid>
@@ -1026,6 +1026,15 @@
       <source>France 24</source>
     </item>
     <item>
+      <title><![CDATA[US found forever chemicals, sewage sludge in milk, beef; downplayed risk]]></title>
+      <link>https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388</link>
+      <guid isPermaLink="false">https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388</guid>
+      <description><![CDATA[Comments]]></description>
+      <pubDate>Sun, 20 Dec 2026 10:44:11 GMT</pubDate>
+      <category><![CDATA[开发]]></category>
+      <source>Hacker News</source>
+    </item>
+    <item>
       <title><![CDATA[日本零售商圣诞前夕大幅降价：RX 9060 XT 16GB仅售约39800日元 转眼即售罄]]></title>
       <link>https://m.cnbeta.com.tw/view/1591676.htm</link>
       <guid isPermaLink="false">https://m.cnbeta.com.tw/view/1591676.htm</guid>
@@ -1033,15 +1042,6 @@
       <pubDate>Sun, 20 Dec 2026 10:35:29 GMT</pubDate>
       <category><![CDATA[科技]]></category>
       <source>cnBeta</source>
-    </item>
-    <item>
-      <title><![CDATA[Google confirms sign-in requirement for extensive search results]]></title>
-      <link>https://www.androidauthority.com/google-search-account-comment-3747661/</link>
-      <guid isPermaLink="false">https://www.androidauthority.com/google-search-account-comment-3747661/</guid>
-      <description><![CDATA[Comments]]></description>
-      <pubDate>Sun, 20 Dec 2026 10:19:42 GMT</pubDate>
-      <category><![CDATA[开发]]></category>
-      <source>Hacker News</source>
     </item>
     <item>
       <title><![CDATA[How Pride and Politics Contributed to Nepal’s Flood Catastrophe]]></title>
@@ -1114,15 +1114,6 @@
       <pubDate>Sun, 20 Dec 2026 08:07:00 GMT</pubDate>
       <category><![CDATA[国际]]></category>
       <source>DW English</source>
-    </item>
-    <item>
-      <title><![CDATA[论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得]]></title>
-      <link>https://www.qbitai.com/2026/12/518022.html</link>
-      <guid isPermaLink="false">https://www.qbitai.com/2026/12/518022.html</guid>
-      <description><![CDATA[]]></description>
-      <pubDate>Sun, 20 Dec 2026 07:11:46 GMT</pubDate>
-      <category><![CDATA[AI]]></category>
-      <source>量子位</source>
     </item>
     <item>
       <title><![CDATA[Coastguard scraps fixed-wing aerial search and rescue service]]></title>
@@ -1249,6 +1240,15 @@
       <pubDate>Sat, 19 Dec 2026 07:45:30 GMT</pubDate>
       <category><![CDATA[科技]]></category>
       <source>少数派</source>
+    </item>
+    <item>
+      <title><![CDATA[A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元]]></title>
+      <link>https://www.qbitai.com/2026/12/517999.html</link>
+      <guid isPermaLink="false">https://www.qbitai.com/2026/12/517999.html</guid>
+      <description><![CDATA[]]></description>
+      <pubDate>Sat, 19 Dec 2026 07:39:59 GMT</pubDate>
+      <category><![CDATA[AI]]></category>
+      <source>量子位</source>
     </item>
     <item>
       <title><![CDATA[Manus 2.0登顶，GPT-6.3 Astra表现跃升，Einsia AI揭示Agent视频剪辑与创作瓶颈]]></title>
@@ -1395,29 +1395,29 @@
       <source>界面新闻</source>
     </item>
     <item>
-      <title><![CDATA[美团 LongCat-2.5 正式开源：从看见，到抵达]]></title>
-      <link>https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html</link>
-      <guid isPermaLink="false">https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html</guid>
-      <description><![CDATA[美团正式开源 LongCat-2.5，采用MIT协议，支持商用推理部署与二次训练，无需额外授权。]]></description>
-      <pubDate>Sun, 20 Dec 2026 12:45:25 GMT</pubDate>
+      <title><![CDATA[EMNLP 2026 | 美团技术团队学术论文精选]]></title>
+      <link>https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html</link>
+      <guid isPermaLink="false">https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html</guid>
+      <description><![CDATA[2026 年，美团技术团队共计 20 余篇论文被 EMNLP 2026 收录，我们从中精选了 12 篇主会论文（Long Paper）分享给大家。]]></description>
+      <pubDate>Sun, 20 Dec 2026 12:47:20 GMT</pubDate>
       <category><![CDATA[开发]]></category>
       <source>美团技术</source>
     </item>
     <item>
-      <title><![CDATA[芯片是在中国台湾生产的，就是在中国生产的]]></title>
-      <link>http://china.chinadaily.com.cn/a/202612/20/WS6b2793abe4b0e14252fd2747.html</link>
-      <guid isPermaLink="false">http://china.chinadaily.com.cn/a/202612/20/WS6b2793abe4b0e14252fd2747.html</guid>
-      <description><![CDATA[当地时间18日，美国总统特朗普在被问及美国先进半导体出口管制问题时，多次强调芯片是在中国生产的。 特朗普表示，美国几乎不生产芯片，准确地说，芯片是在中国台湾生产的。 特朗普说：“我们在讨论不把芯片卖给那个生产芯片的地方，这种情况相当荒唐。” 点击图片 观看视频 特朗普公开表态后，在岛内引起高度关注。多家台湾主流媒体以“特朗普将台湾制造称为中国制造”为题进行报道。 台湾资深媒体人谢寒冰在岛内政论节目上表示，特朗普受访时一直不断强调“芯片是在中国制造”，他在内心认为“台湾就是中国一部分”。台湾时事评论员杨永明认为，特朗普并非口误，他已经接受了中国大陆对于台湾问题的立场。 来源/经济日报微信综合央视]]></description>
-      <pubDate>Sun, 20 Dec 2026 12:45:22 GMT</pubDate>
+      <title><![CDATA[《尺牍情深——习近平书信里的故事》明起开播]]></title>
+      <link>http://china.chinadaily.com.cn/a/202612/20/WS6b27ab13e4b0e14252fd274d.html</link>
+      <guid isPermaLink="false">http://china.chinadaily.com.cn/a/202612/20/WS6b27ab13e4b0e14252fd274d.html</guid>
+      <description><![CDATA[鸿雁传书 见字如面 纸短情长 点击图片 观看视频 由中央广播电视总台制作的 特别节目《尺牍情深——习近平书信里的故事》 将于12月21日起在总台央视综合频道晚八点档首播。央视新闻、央视频、央视网同步播出。 “我记得你这个安徽太和的种粮能手。” “祝你全家‘福安’、一生‘长乐’！” “祝你们健康长寿、生活幸福！” “请转达我对你们家人的问候， 祝你们学业有成、实现梦想！” ······ 这些深情的话语， 都出自于习近平总书记的亲切回信。 这些暖心的问候， 都彰显了习近平总书记的人民情怀。 一封封书信，跨越山海，直抵人心。 一段段文字，情真意切，语重心长。 特别节目《尺牍情深——习近平书信里的故事]]></description>
+      <pubDate>Sun, 20 Dec 2026 12:47:16 GMT</pubDate>
       <category><![CDATA[新闻]]></category>
       <source>中国日报</source>
     </item>
     <item>
-      <title><![CDATA[[宽带症候群] 关于上海精品网的疑问]]></title>
-      <link>https://www.v2ex.com/t/1266084#reply2</link>
-      <guid isPermaLink="false">https://www.v2ex.com/t/1266084#reply2</guid>
-      <description><![CDATA[想问问各位开了精品网的大佬,直接用精品网访问国内 APP 会卡吗,之前有看到说精品网只有访问海外有加速,国内访问还要绕路走骨干网才能访问,延迟还会变高,这是真的吗🫪]]></description>
-      <pubDate>Sun, 20 Dec 2026 12:33:46 GMT</pubDate>
+      <title><![CDATA[[OpenAI] Codex 重置之后，GPT-6.3 Astra 被降智了...]]></title>
+      <link>https://www.v2ex.com/t/1266069#reply16</link>
+      <guid isPermaLink="false">https://www.v2ex.com/t/1266069#reply16</guid>
+      <description><![CDATA[知识库截止日期是 24 年 6 月.. 这是哪个版本的 luna 😂]]></description>
+      <pubDate>Sun, 20 Dec 2026 12:34:28 GMT</pubDate>
       <category><![CDATA[开发]]></category>
       <source>V2EX</source>
     </item>
@@ -1440,6 +1440,15 @@
       <source>IT之家</source>
     </item>
     <item>
+      <title><![CDATA[Hezbollah rallies near government HQ as Lebanon power struggle intensifies]]></title>
+      <link>https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss</link>
+      <guid isPermaLink="false">https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss</guid>
+      <description><![CDATA[Supporters gather in Riad al-Solh Square before a televised address by Hezbollah Secretary-General Naim Qassem.]]></description>
+      <pubDate>Sun, 20 Dec 2026 11:22:57 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>Al Jazeera</source>
+    </item>
+    <item>
       <title><![CDATA[The Best Aer Deals (2026): 15% Off Travel Backpacks, Slings, and More]]></title>
       <link>https://www.wired.com/story/best-aer-deals-december-2026/</link>
       <guid isPermaLink="false">https://www.wired.com/story/best-aer-deals-december-2026/</guid>
@@ -1456,15 +1465,6 @@
       <pubDate>Sun, 20 Dec 2026 11:13:36 GMT</pubDate>
       <category><![CDATA[国际]]></category>
       <source>Euronews</source>
-    </item>
-    <item>
-      <title><![CDATA[New Zealand eye drought-breaking victory in second Test against Australia]]></title>
-      <link>https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia?traffic_source=rss</link>
-      <guid isPermaLink="false">https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia?traffic_source=rss</guid>
-      <description><![CDATA[Australia would need to complete a record chase of 351 in the fourth innings to snatch an improbable win.]]></description>
-      <pubDate>Sun, 20 Dec 2026 10:59:25 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>Al Jazeera</source>
     </item>
     <item>
       <title><![CDATA[The week in pictures: Trump's golden idol, Ukrainian POWs freed, Christmas in Lahore]]></title>
@@ -1494,11 +1494,11 @@
       <source>cnBeta</source>
     </item>
     <item>
-      <title><![CDATA[Show HN: A web browser for going down rabbit holes]]></title>
-      <link>https://news.ycombinator.com/item?id=50975131</link>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50975131</guid>
+      <title><![CDATA[Google confirms sign-in requirement for extensive search results]]></title>
+      <link>https://www.androidauthority.com/google-search-account-comment-3747661/</link>
+      <guid isPermaLink="false">https://www.androidauthority.com/google-search-account-comment-3747661/</guid>
       <description><![CDATA[Comments]]></description>
-      <pubDate>Sun, 20 Dec 2026 09:50:06 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 10:19:42 GMT</pubDate>
       <category><![CDATA[开发]]></category>
       <source>Hacker News</source>
     </item>
@@ -1537,15 +1537,6 @@
       <pubDate>Sun, 20 Dec 2026 07:13:00 GMT</pubDate>
       <category><![CDATA[国际]]></category>
       <source>DW English</source>
-    </item>
-    <item>
-      <title><![CDATA[从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式]]></title>
-      <link>https://www.qbitai.com/2026/12/518015.html</link>
-      <guid isPermaLink="false">https://www.qbitai.com/2026/12/518015.html</guid>
-      <description><![CDATA[优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。]]></description>
-      <pubDate>Sun, 20 Dec 2026 07:04:25 GMT</pubDate>
-      <category><![CDATA[AI]]></category>
-      <source>量子位</source>
     </item>
     <item>
       <title><![CDATA[No snow chain fines handed out in Queenstown Lakes, despite new rules]]></title>
@@ -1690,6 +1681,15 @@
       <pubDate>Sat, 19 Dec 2026 01:51:00 GMT</pubDate>
       <category><![CDATA[国际]]></category>
       <source>Sky News</source>
+    </item>
+    <item>
+      <title><![CDATA[AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027]]></title>
+      <link>https://www.qbitai.com/2026/12/517993.html</link>
+      <guid isPermaLink="false">https://www.qbitai.com/2026/12/517993.html</guid>
+      <description><![CDATA[从预测结构到设计功能，生命科学迎来关键跃迁]]></description>
+      <pubDate>Sat, 19 Dec 2026 00:48:24 GMT</pubDate>
+      <category><![CDATA[AI]]></category>
+      <source>量子位</source>
     </item>
     <item>
       <title><![CDATA[Chemists turn carbon dioxide from the air into recyclable plastic]]></title>
@@ -1845,29 +1845,29 @@
       <source>界面新闻</source>
     </item>
     <item>
-      <title><![CDATA[美团正式发布 LongCat-2.5：面向智能体任务的原生多模态模型]]></title>
-      <link>https://tech.meituan.com/2026/11/02/Meituan-LongCat-2.5.html</link>
-      <guid isPermaLink="false">https://tech.meituan.com/2026/11/02/Meituan-LongCat-2.5.html</guid>
-      <description><![CDATA[美团发布 LongCat-2.5，一个面向长程智能体任务的原生多模态模型。模型总参数量为 1.6 万亿，每个 token 激活约 480 亿参数，在 LongCat-2.0 的基础上进一步强化原生视觉理解与智能体编程能力。]]></description>
-      <pubDate>Sun, 20 Dec 2026 12:45:25 GMT</pubDate>
+      <title><![CDATA[《Agent评测白皮书》系列02：商家 AI 助手的评测与优化闭环实践]]></title>
+      <link>https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html</link>
+      <guid isPermaLink="false">https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html</guid>
+      <description><![CDATA[本文以商家 AI 助手的巡检任务为贯穿案例，介绍如何构建业务 Benchmark，通过评测器校准和错误分析，同时推动评测体系完善与 Agent 能力提升，并借助图灵支撑持续回归与模型选型，为上述方法在具体业务中的落地提供参考。]]></description>
+      <pubDate>Sun, 20 Dec 2026 12:47:20 GMT</pubDate>
       <category><![CDATA[开发]]></category>
       <source>美团技术</source>
     </item>
     <item>
-      <title><![CDATA[让受灾群众温暖过冬——甘肃会宁地震安置点见闻]]></title>
-      <link>http://china.chinadaily.com.cn/a/202612/20/WS6b2793a9e4b0e14252fd2745.html</link>
-      <guid isPermaLink="false">http://china.chinadaily.com.cn/a/202612/20/WS6b2793a9e4b0e14252fd2745.html</guid>
-      <description><![CDATA[光明日报记者 王冰雅 尚杰 12月19日午后，甘肃省会宁县平头川镇柳树沟村安置点，15间板房整齐排开，屋顶升起袅袅炊烟。此时，户外气温接近零下10摄氏度，板房内却暖意融融。 眼下，抗震救灾过渡性安置正有序推进。受灾群众陆续从帐篷搬进板房，安心过冬、重建家园有了坚实依托。 柳树沟村党支部书记魏源守在安置点，脸上带着倦意。连日来，他一直紧盯板房建设进度。“安置点连夜建起来，15间板房每间可容纳4人。”说着，他指了指最靠前的一间值班室，“医护人员、民警、消防员都在，门上贴着手机号，群众有啥问题随时能解决。” 活动板房南北有窗，光线通透，四张床铺整整齐齐。村民郭继军刚和家人搬进来，正忙着归置东西。新被]]></description>
-      <pubDate>Sun, 20 Dec 2026 12:45:22 GMT</pubDate>
+      <title><![CDATA[芯片是在中国台湾生产的，就是在中国生产的]]></title>
+      <link>http://china.chinadaily.com.cn/a/202612/20/WS6b2793abe4b0e14252fd2747.html</link>
+      <guid isPermaLink="false">http://china.chinadaily.com.cn/a/202612/20/WS6b2793abe4b0e14252fd2747.html</guid>
+      <description><![CDATA[当地时间18日，美国总统特朗普在被问及美国先进半导体出口管制问题时，多次强调芯片是在中国生产的。 特朗普表示，美国几乎不生产芯片，准确地说，芯片是在中国台湾生产的。 特朗普说：“我们在讨论不把芯片卖给那个生产芯片的地方，这种情况相当荒唐。” 点击图片 观看视频 特朗普公开表态后，在岛内引起高度关注。多家台湾主流媒体以“特朗普将台湾制造称为中国制造”为题进行报道。 台湾资深媒体人谢寒冰在岛内政论节目上表示，特朗普受访时一直不断强调“芯片是在中国制造”，他在内心认为“台湾就是中国一部分”。台湾时事评论员杨永明认为，特朗普并非口误，他已经接受了中国大陆对于台湾问题的立场。 来源/经济日报微信综合央视]]></description>
+      <pubDate>Sun, 20 Dec 2026 12:47:16 GMT</pubDate>
       <category><![CDATA[新闻]]></category>
       <source>中国日报</source>
     </item>
     <item>
-      <title><![CDATA[[薅羊毛] 招行万事达借记卡小羊毛]]></title>
-      <link>https://www.v2ex.com/t/1266059#reply7</link>
-      <guid isPermaLink="false">https://www.v2ex.com/t/1266059#reply7</guid>
-      <description><![CDATA[一直想为了订阅国外的 AI 去办理张银行卡，但不知道选哪一个张卡， GPT 推荐了我办理：招行万事达人民币 IC 借记卡（普卡）。于是在招行 APP 上预约开卡，没过一会，短信发来，我就打电话去问了一下需要带什么东西，就过去了，很顺利。办完有点惊喜的是 GPT 还提醒我可以尝试领取开卡礼。检查短信通知费。 银行的柜员都没有提到，我去一看结果还真有。还真领到了 30 元立减金。这波又薅到了 有需要的 V 友可以这几天去办理，这个活动 12 月 31 日截至。]]></description>
-      <pubDate>Sun, 20 Dec 2026 12:15:54 GMT</pubDate>
+      <title><![CDATA[[宽带症候群] 关于上海精品网的疑问]]></title>
+      <link>https://www.v2ex.com/t/1266084#reply2</link>
+      <guid isPermaLink="false">https://www.v2ex.com/t/1266084#reply2</guid>
+      <description><![CDATA[想问问各位开了精品网的大佬,直接用精品网访问国内 APP 会卡吗,之前有看到说精品网只有访问海外有加速,国内访问还要绕路走骨干网才能访问,延迟还会变高,这是真的吗🫪]]></description>
+      <pubDate>Sun, 20 Dec 2026 12:33:46 GMT</pubDate>
       <category><![CDATA[开发]]></category>
       <source>V2EX</source>
     </item>
@@ -1888,6 +1888,15 @@
       <pubDate>Sun, 20 Dec 2026 11:39:23 GMT</pubDate>
       <category><![CDATA[科技]]></category>
       <source>IT之家</source>
+    </item>
+    <item>
+      <title><![CDATA[Weakened but not finished? Lebanon grapples with Hezbollah’s future]]></title>
+      <link>https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future?traffic_source=rss</link>
+      <guid isPermaLink="false">https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future?traffic_source=rss</guid>
+      <description><![CDATA[Supporters say Hezbollah has filled the state's void, but critics argue the group has undermined state efforts.]]></description>
+      <pubDate>Sun, 20 Dec 2026 11:22:43 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>Al Jazeera</source>
     </item>
     <item>
       <title><![CDATA[10 Best Coffee Subscriptions (2026), Tested by Caffeine Hounds]]></title>
@@ -1917,15 +1926,6 @@
       <source>SCMP</source>
     </item>
     <item>
-      <title><![CDATA[Pakistan and India summon diplomats over border incident]]></title>
-      <link>https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss</link>
-      <guid isPermaLink="false">https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss</guid>
-      <description><![CDATA[Islamabad rejects New Delhi’s claims of cross-border infiltration, claims Indian forces fired on an unarmed civilian.]]></description>
-      <pubDate>Sun, 20 Dec 2026 10:38:22 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>Al Jazeera</source>
-    </item>
-    <item>
       <title><![CDATA[Hezbollah supporters set for show of force in major Beirut rally]]></title>
       <link>https://www.france24.com/en/hezbollah-supporters-set-for-show-of-force-in-major-beirut-rally</link>
       <guid isPermaLink="false">https://www.france24.com/en/hezbollah-supporters-set-for-show-of-force-in-major-beirut-rally</guid>
@@ -1933,6 +1933,15 @@
       <pubDate>Sun, 20 Dec 2026 10:35:48 GMT</pubDate>
       <category><![CDATA[国际]]></category>
       <source>France 24</source>
+    </item>
+    <item>
+      <title><![CDATA[Show HN: A web browser for going down rabbit holes]]></title>
+      <link>https://news.ycombinator.com/item?id=50975131</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50975131</guid>
+      <description><![CDATA[Comments]]></description>
+      <pubDate>Sun, 20 Dec 2026 09:50:06 GMT</pubDate>
+      <category><![CDATA[开发]]></category>
+      <source>Hacker News</source>
     </item>
     <item>
       <title><![CDATA[英特尔Nova Lake或仅允许计算模块超频 SoC总线与核显被锁定在100MHz]]></title>
@@ -1960,24 +1969,6 @@
       <pubDate>Sun, 20 Dec 2026 08:17:00 GMT</pubDate>
       <category><![CDATA[国际]]></category>
       <source>DW 中文</source>
-    </item>
-    <item>
-      <title><![CDATA[Can Archives Remain Open in the Age of AI?]]></title>
-      <link>https://publicseminar.org/2026/12/archives-in-the-age-of-ai/</link>
-      <guid isPermaLink="false">https://publicseminar.org/2026/12/archives-in-the-age-of-ai/</guid>
-      <description><![CDATA[Comments]]></description>
-      <pubDate>Sun, 20 Dec 2026 07:51:46 GMT</pubDate>
-      <category><![CDATA[开发]]></category>
-      <source>Hacker News</source>
-    </item>
-    <item>
-      <title><![CDATA[A社对外限速对内放行，下一代Opus不许外人用于大模型预训练]]></title>
-      <link>https://www.qbitai.com/2026/12/518018.html</link>
-      <guid isPermaLink="false">https://www.qbitai.com/2026/12/518018.html</guid>
-      <description><![CDATA[]]></description>
-      <pubDate>Sun, 20 Dec 2026 07:02:36 GMT</pubDate>
-      <category><![CDATA[AI]]></category>
-      <source>量子位</source>
     </item>
     <item>
       <title><![CDATA[India news: Army divers join rescue efforts at coal mine]]></title>
@@ -2113,6 +2104,15 @@
       <pubDate>Sat, 19 Dec 2026 10:00:00 GMT</pubDate>
       <category><![CDATA[国际]]></category>
       <source>Washington Post</source>
+    </item>
+    <item>
+      <title><![CDATA[菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明]]></title>
+      <link>https://www.qbitai.com/2026/12/517995.html</link>
+      <guid isPermaLink="false">https://www.qbitai.com/2026/12/517995.html</guid>
+      <description><![CDATA[未来数学论文的价值更多体现在叙事上]]></description>
+      <pubDate>Sat, 19 Dec 2026 00:44:48 GMT</pubDate>
+      <category><![CDATA[AI]]></category>
+      <source>量子位</source>
     </item>
     <item>
       <title><![CDATA[PBS station learned “important lessons” after losing access to 50TB of data]]></title>
@@ -2295,20 +2295,20 @@
       <source>界面新闻</source>
     </item>
     <item>
-      <title><![CDATA[如何在“不能出错”的系统里使用 AI Coding？分布式存储实践与边界]]></title>
-      <link>https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html</link>
-      <guid isPermaLink="false">https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html</guid>
-      <description><![CDATA[本文结合美团基础技术部在 AI 评审、问题排查和自动化开发中的真实实践，分享 AI 能帮上什么忙、容易在哪些地方犯错，以及哪些地方仍需要人来把关。比「多写代码」更重要的，是让代码和结论经得起验证。]]></description>
-      <pubDate>Sun, 20 Dec 2026 12:45:25 GMT</pubDate>
+      <title><![CDATA[美团 LongCat-2.5 正式开源：从看见，到抵达]]></title>
+      <link>https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html</link>
+      <guid isPermaLink="false">https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html</guid>
+      <description><![CDATA[美团正式开源 LongCat-2.5，采用MIT协议，支持商用推理部署与二次训练，无需额外授权。]]></description>
+      <pubDate>Sun, 20 Dec 2026 12:47:20 GMT</pubDate>
       <category><![CDATA[开发]]></category>
       <source>美团技术</source>
     </item>
     <item>
-      <title><![CDATA[[Apple] mac 防休眠工具，离开电脑，ai 不停]]></title>
-      <link>https://www.v2ex.com/t/1266053#reply8</link>
-      <guid isPermaLink="false">https://www.v2ex.com/t/1266053#reply8</guid>
-      <description><![CDATA[keep-awake-for-ai, mac 防休眠工具，离开电脑，ai 在线 官网： https://fft-fft.github.io/keep-awake-for-ai github 项目： https://github.com/fft-fft/keep-awake-for-ai]]></description>
-      <pubDate>Sun, 20 Dec 2026 12:15:33 GMT</pubDate>
+      <title><![CDATA[[薅羊毛] 招行万事达借记卡小羊毛]]></title>
+      <link>https://www.v2ex.com/t/1266059#reply7</link>
+      <guid isPermaLink="false">https://www.v2ex.com/t/1266059#reply7</guid>
+      <description><![CDATA[一直想为了订阅国外的 AI 去办理张银行卡，但不知道选哪一个张卡， GPT 推荐了我办理：招行万事达人民币 IC 借记卡（普卡）。于是在招行 APP 上预约开卡，没过一会，短信发来，我就打电话去问了一下需要带什么东西，就过去了，很顺利。办完有点惊喜的是 GPT 还提醒我可以尝试领取开卡礼。检查短信通知费。 银行的柜员都没有提到，我去一看结果还真有。还真领到了 30 元立减金。这波又薅到了 有需要的 V 友可以这几天去办理，这个活动 12 月 31 日截至。]]></description>
+      <pubDate>Sun, 20 Dec 2026 12:15:54 GMT</pubDate>
       <category><![CDATA[开发]]></category>
       <source>V2EX</source>
     </item>
@@ -2331,6 +2331,15 @@
       <source>IT之家</source>
     </item>
     <item>
+      <title><![CDATA[New Zealand eye drought-breaking victory in second Test against Australia]]></title>
+      <link>https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia?traffic_source=rss</link>
+      <guid isPermaLink="false">https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia?traffic_source=rss</guid>
+      <description><![CDATA[Australia would need to complete a record chase of 351 in the fourth innings to snatch an improbable win.]]></description>
+      <pubDate>Sun, 20 Dec 2026 10:59:25 GMT</pubDate>
+      <category><![CDATA[国际]]></category>
+      <source>Al Jazeera</source>
+    </item>
+    <item>
       <title><![CDATA[Australia's home affairs department hit by cyberattack]]></title>
       <link>https://www.euronews.com/2026/12/20/australias-home-affairs-department-hit-by-cyberattack</link>
       <guid isPermaLink="false">https://www.euronews.com/2026/12/20/australias-home-affairs-department-hit-by-cyberattack</guid>
@@ -2338,15 +2347,6 @@
       <pubDate>Sun, 20 Dec 2026 10:56:02 GMT</pubDate>
       <category><![CDATA[国际]]></category>
       <source>Euronews</source>
-    </item>
-    <item>
-      <title><![CDATA[JD Vance booed and heckled at conservative conference in Arizona]]></title>
-      <link>https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss</link>
-      <guid isPermaLink="false">https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss</guid>
-      <description><![CDATA[US Vice President JD Vance was heckled at the conservative ‘AmericaFest’ conference in Arizona.]]></description>
-      <pubDate>Sun, 20 Dec 2026 10:34:46 GMT</pubDate>
-      <category><![CDATA[国际]]></category>
-      <source>Al Jazeera</source>
     </item>
     <item>
       <title><![CDATA[I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up]]></title>
@@ -2403,11 +2403,11 @@
       <source>DW 中文</source>
     </item>
     <item>
-      <title><![CDATA[TypeScript's new Content Mapper API is a big deal]]></title>
-      <link>https://colinhacks.com/essays/typescript-content-mappers</link>
-      <guid isPermaLink="false">https://colinhacks.com/essays/typescript-content-mappers</guid>
+      <title><![CDATA[Can Archives Remain Open in the Age of AI?]]></title>
+      <link>https://publicseminar.org/2026/12/archives-in-the-age-of-ai/</link>
+      <guid isPermaLink="false">https://publicseminar.org/2026/12/archives-in-the-age-of-ai/</guid>
       <description><![CDATA[Comments]]></description>
-      <pubDate>Sun, 20 Dec 2026 07:48:49 GMT</pubDate>
+      <pubDate>Sun, 20 Dec 2026 07:51:46 GMT</pubDate>
       <category><![CDATA[开发]]></category>
       <source>Hacker News</source>
     </item>
@@ -2511,15 +2511,6 @@
       <source>Bloomberg</source>
     </item>
     <item>
-      <title><![CDATA[清华数学系退学转码做3A，他带着1个亿逐梦游戏圈]]></title>
-      <link>https://www.qbitai.com/2026/12/518011.html</link>
-      <guid isPermaLink="false">https://www.qbitai.com/2026/12/518011.html</guid>
-      <description><![CDATA[想成为死前发财的游戏界梵高。]]></description>
-      <pubDate>Sat, 19 Dec 2026 15:59:08 GMT</pubDate>
-      <category><![CDATA[AI]]></category>
-      <source>量子位</source>
-    </item>
-    <item>
       <title><![CDATA[Gen Zers nearing 30 feel ready to grow up. Will the world let them?]]></title>
       <link>https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html</link>
       <guid isPermaLink="false">https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html</guid>
@@ -2545,6 +2536,15 @@
       <pubDate>Sat, 19 Dec 2026 00:45:16 GMT</pubDate>
       <category><![CDATA[科技]]></category>
       <source>The Verge</source>
+    </item>
+    <item>
+      <title><![CDATA[刚刚，谷歌发布新一代Gemini：为并行开发而生]]></title>
+      <link>https://www.qbitai.com/2026/12/517989.html</link>
+      <guid isPermaLink="false">https://www.qbitai.com/2026/12/517989.html</guid>
+      <description><![CDATA[编程成本暴降30%]]></description>
+      <pubDate>Sat, 19 Dec 2026 00:38:55 GMT</pubDate>
+      <category><![CDATA[AI]]></category>
+      <source>量子位</source>
     </item>
     <item>
       <title><![CDATA[Mom sues Google, says Gemini urged teen daughter to run away]]></title>
