@@ -24,8 +24,8 @@
     --radius-lg:18px;--radius-md:14px;--radius-sm:10px;
     --font:'Manrope',system-ui,-apple-system,sans-serif;
     --shadow-sm:0 1px 2px rgba(0,0,0,.04);--shadow-md:0 8px 30px rgba(0,0,0,.06);
-    --max-width:1200px;
-    --header-h:64px;
+    --max-width:1120px;
+    --header-h:68px;
     --subnav-h:52px;
   }
   @media (prefers-color-scheme:dark){
@@ -41,9 +41,9 @@
   .container{max-width:var(--max-width);margin:0 auto;padding:0 24px}
 
   /* ==================== 顶栏 ==================== */
-  .site-header{position:sticky;top:0;z-index:100;backdrop-filter:blur(16px) saturate(180%);-webkit-backdrop-filter:blur(16px) saturate(180%);background:color-mix(in srgb,var(--bg) 80%,transparent);border-bottom:1px solid var(--border)}
+  .site-header{position:sticky;top:0;z-index:1000;backdrop-filter:blur(16px) saturate(180%);-webkit-backdrop-filter:blur(16px) saturate(180%);background:color-mix(in srgb,var(--bg) 78%,transparent);border-bottom:1px solid var(--border)}
   .header-inner{display:flex;align-items:center;justify-content:space-between;height:var(--header-h)}
-  .site-brand{font-size:1.32rem;font-weight:800;letter-spacing:-.03em}
+  .site-brand{font-size:1.35rem;font-weight:800;letter-spacing:-.03em}
   .site-brand span{color:var(--accent)}
   .header-right{display:flex;align-items:center;gap:18px}
   .live-badge{display:inline-flex;align-items:center;gap:7px;font-size:.78rem;font-weight:600;color:var(--text-2)}
@@ -193,10 +193,9 @@
     .sidebar .side-card{flex:1 1 260px}
   }
   @media (max-width:640px){
-    :root{--header-h:58px;--subnav-h:48px}
+    :root{--subnav-h:48px}
     .subnav-meta{display:none}
     .live-badge{display:none}
-    .site-brand{font-size:1.2rem}
     .featured{padding:20px 22px}
     .featured h2{font-size:1.3rem}
     .news-item{gap:12px;padding:16px 4px}
