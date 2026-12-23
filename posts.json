@@ -1,98 +1,266 @@
 [
   {
-    "title": "《Agent评测白皮书》系列02：商家 AI 助手的评测与优化闭环实践",
-    "link": "https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html",
-    "description": "本文以商家 AI 助手的巡检任务为贯穿案例，介绍如何构建业务 Benchmark，通过评测器校准和错误分析，同时推动评测体系完善与 Agent 能力提升，并借助图灵支撑持续回归与模型选型，为上述方法在具体业务中的落地提供参考。",
-    "pubDate": "2026-12-22T23:55:19.305Z",
+    "title": "从 LOOP 到图探索 —— 算法模型的 AutoResearch 自进化系统架构演进之路",
+    "link": "https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html",
+    "description": "本文分享这套系统的设计理念、架构演进与可信度设计，希望对大家有所帮助或启发。",
+    "pubDate": "2026-12-23T03:50:13.397Z",
     "source": "美团技术",
     "category": "开发"
   },
   {
-    "title": "深圳持续推动人工智能产业全链条发展",
-    "link": "http://china.chinadaily.com.cn/a/202612/22/WS6b2a82e1e4b0e14252fd2d35.html",
-    "description": "走进深圳湾畔的深圳人才公园，一家由人形机器人运营的咖啡店前排起了长队。一名来自加拿大的游客用手机扫码下单，3分钟后，一杯热气腾腾的咖啡便递到了手上。 这是智平方（深圳）科技有限公司自主研发的通用智能机器人，已在广东深圳多个景区、商圈“上岗”。“它可以切换20多种语言同顾客交流互动，每天自主工作，能制作200多杯饮品。”公司品牌负责人关珊介绍。 今年11月，习近平总书记在亚太经合组织第三十三次领导人非正式会议上发表重要讲话，强调：“打造开放创新生态，促进人工智能广泛应用，推动产业转型升级、向新发展。”2025年11月，习近平总书记在广东考察时指出：“着眼发展新质生产力，强化科技创新和产业创新深度",
-    "pubDate": "2026-12-22T23:55:14.605Z",
+    "title": "总书记的人民情怀丨“让愿担当、敢担当、善担当蔚然成风”",
+    "link": "http://cn.chinadaily.com.cn/a/202612/23/WS6b2b1a26e4b0e14252fd2d48.html",
+    "description": "原标题：“让愿担当、敢担当、善担当蔚然成风”（总书记的人民情怀） 点击图片 观看视频 “坚持建设堪当民族复兴重任的高素质干部队伍”，是习近平党建思想“十四个坚持”的内涵要义之一。 党的二十届五中全会通过的《中共中央关于持之以恒推进全面从严治党若干重大问题的决定》，专门对“锻造堪当民族复兴重任的高素质干部队伍”进行部署。 习近平总书记指出：“我们党之所以能够始终保持强大的创造力、凝聚力、战斗力，成为革命、建设、改革事业发展的中流砥柱，团结带领人民战胜各种艰难险阻、取得一个又一个胜利，一个十分重要的原因就在于高度重视培养造就能够担当重任的干部队伍。” “让愿担当、敢担当、善担当蔚然成风。”党的十八",
+    "pubDate": "2026-12-23T03:50:10.150Z",
     "source": "中国日报",
     "category": "新闻"
   },
   {
-    "title": "Barcelona - Farola Avenida Gaudi",
-    "link": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Farola_Avenida_Gaudi.jpg",
-    "description": "Street light (1909) designed by architect Pere Falqués i Urpí, Gaudí avenue - Barcelona",
-    "pubDate": "2026-12-22T23:55:12.879Z",
+    "title": "Amaryllis (Hippeastrum) 18-01-2025. (actm.) 04",
+    "link": "https://commons.wikimedia.org/wiki/File:Amaryllis_(Hippeastrum)_18-01-2025._(actm.)_04.jpg",
+    "description": "Hippeastrum houseplant. The delicate beauty of the flower buds. Focus stack of 14 photos.",
+    "pubDate": "2026-12-23T03:50:08.596Z",
     "source": "维基每日图片",
     "category": "图片",
-    "image": "/potd/2026-12-22.jpg",
-    "imageFull": "/potd/2026-12-22-full.jpg",
+    "image": "/potd/2026-12-23.jpg",
+    "imageFull": "/potd/2026-12-23-full.jpg",
     "imageCredit": {
-      "author": "Selbymay",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "filePage": "https://commons.wikimedia.org/wiki/File:Barcelona_-_Farola_Avenida_Gaudi.jpg"
+      "author": "Agnes Monkelbaan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Amaryllis_(Hippeastrum)_18-01-2025._(actm.)_04.jpg"
     }
   },
   {
-    "title": "特朗普对芯片出口管制法案持谨慎态度，担忧进一步收紧出口导致芯片股大跌",
-    "link": "https://www.odaily.news/zh-CN/newsflash/550113",
-    "description": "Odaily星球日报讯 12 月 23 日，美国总统特朗普在接受采访时表示，进一步收紧先进芯片出口管制可能重创美国半导体企业及其股价。当被问及是否会签署相关法案时，特朗普未给出明确答复，仅表示 \"再看看 \"，并称法案刚送到其办公桌上。 此前，美国众议院以 331 票赞成、0 票反对通过该法案，参议院也全票推动相关立法。该法案旨在进一步限制先进 AI 芯片向美国竞争对手出口，要求盟友在芯片制造设备出口管制方面与美国保持一致，并要求商务部制定更严格的规则以防止芯片转运、提高违规处罚力度。 特朗普还表示，得益于关税政策，美国有望在短时间内实现全球 50%的芯片生产份额。此外，特朗普强调，其并未对因芯",
-    "pubDate": "2026-12-22T23:52:05.000Z",
-    "source": "Odaily快讯",
-    "category": "财经"
+    "title": "[问与答] 最近看了《三体》，人类是否已经到了技术爆炸的前夜，是否更大概率被外星文明毁灭？",
+    "link": "https://www.v2ex.com/t/1266867#reply15",
+    "description": "最近看了《三体》，被里面的科幻设定和幻想给彻底震撼到瘫坐了，现在人类的 AI 有没有可能是技术爆炸的前夜，过了几十上百年后技术飞速发展，外星文明看到人类已经技术到了某个文明高度了，有威胁了而来一手二向箔？感觉还是挺吓人的。",
+    "pubDate": "2026-12-23T03:49:38.000Z",
+    "source": "V2EX",
+    "category": "开发"
   },
   {
-    "title": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
-    "link": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
-    "description": "Switzerland’s stability, low borrowing costs and the appeal of the Swiss franc are drawing wealthy Asian buyers to Andermatt.",
-    "pubDate": "2026-12-22T23:45:21.000Z",
-    "source": "CNBC",
-    "category": "财经"
-  },
-  {
-    "title": "Trump confirms deal to sell historic building near White House to his library foundation",
-    "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&amp;at_campaign=rss",
-    "description": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-    "pubDate": "2026-12-22T23:41:27.000Z",
-    "source": "BBC World",
-    "category": "国际"
-  },
-  {
-    "title": "Giant galaxies may grow in popcorn-like bursts, radio images suggest",
-    "link": "https://phys.org/news/2026-12-giant-galaxies-popcorn-radio-images.html",
-    "description": "An international team of astronomers, led by emeritus professor George Miley of Leiden Observatory, has discovered that large galaxies grow in bursts. In a paper published in Astronomy & Astrophysics, they compare these growth spurts to popcorn popping.",
-    "pubDate": "2026-12-22T23:40:04.000Z",
-    "source": "Phys.org",
-    "category": "科学"
-  },
-  {
-    "title": "Grab to Hike Singapore Customer Fees to Fund Worker Pensions",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-22/grab-to-hike-singapore-customer-fees-to-fund-worker-pensions",
-    "description": "Grab Holdings Ltd. will raise platform fees for users in Singapore from Jan. 1, citing higher mandatory pension contributions for gig workers.",
-    "pubDate": "2026-12-22T23:36:18.000Z",
-    "source": "Bloomberg",
-    "category": "财经"
-  },
-  {
-    "title": "'Be aware': Guidelines released on alcoholic content of Asian beverages",
-    "link": "https://www.rnz.co.nz/news/chinese_english/3318465/be-aware-guidelines-released-on-alcoholic-content-of-asian-beverages",
-    "description": "A health provider says individuals who consume alcoholic drinks from Asia typically don't know how many standard drinks the beverages contain.",
-    "pubDate": "2026-12-22T23:35:24.000Z",
-    "source": "RNZ",
-    "category": "国际"
-  },
-  {
-    "title": "IT早报 1223：京东集团宣布向追觅科技注资；Kimi 首个 Flash 模型 K3.2 Flash 发布；华境汽车品牌明年正式独立；小鹏 L4 级无人驾驶出租车向公众开放...",
-    "link": "https://www.ithome.com/1/046/018.htm",
-    "description": "“IT早报”时间，大家好，现在是 2026 年 12 月 23 日星期三，今天的重要科技资讯有： 1. 京东集团宣布向追觅科技注资 京东集团发布声明称，决定向追觅科技注资，帮助其缓解阶段性资金压力、恢复经营连续性。京东表示，追觅当前困境已牵涉上万名员工就业、数千家供应商应收账款及部分地方国有资本投入，若其经营中断将对相关链条形成连带影响。>> 查看详情 2. 月之暗面首个 Flash 模型 Kimi K3.2 Flash 发布：百万 Tokens 上下文，针对国产芯片优化适配 基准测试显示，K3.2 Flash 在代码、推理和 Agent 任务上均有不错的表现。不过，在 Kimi 模型家族中，",
-    "pubDate": "2026-12-22T23:34:39.000Z",
+    "title": "AI 科研泡沫被戳破？哈佛学者联手指出 Claude 生物学“低级硬伤”",
+    "link": "https://www.ithome.com/1/046/146.htm",
+    "description": "IT之家 12 月 23 日消息，科技媒体 Wccftech 昨日（12 月 22 日）发布博文，报道称哈佛大学研究员 Haoxuan Tang（暂未查询到中文姓名）联合发布技术审计报告， 反驳 Anthropic 公司 Claude 猜想（Claude Conjectures）目录中的第 163 号假说。 IT之家查询公开资料，Anthropic 于 12 月 17 日发布 Claude Conjectures 开放目录，用于收录由 AI 生成、有证据支持但尚未经实验证实的生物学猜想，并配套最高 1 亿美元 （IT之家注：现汇率约合 6.71 亿元人民币） 的验证资助。 其中第 163 号假",
+    "pubDate": "2026-12-23T03:46:53.000Z",
     "source": "IT之家",
     "category": "科技"
   },
   {
-    "title": "Google Home received an update in time for Christmas: Here's what's different",
-    "link": "https://www.engadget.com/2354889/google-home-christmas-update-what-is-different/",
-    "description": "Google has pushed a lot of updates to its Home ecosystem in recent weeks.",
-    "pubDate": "2026-12-22T23:29:46.000Z",
+    "title": "Hollywood icon, actor and director Clint Eastwood dies aged 96",
+    "link": "https://www.euronews.com/2026/12/23/hollywood-icon-actor-and-director-clint-eastwood-dies-aged-96",
+    "description": "The actor and director passed away, a family spokesperson told The New York Times. With over 100 films to his credit, he redefined the Western hero and won Oscars for Unforgiven and Million Dollar Baby.",
+    "pubDate": "2026-12-23T03:41:23.000Z",
+    "source": "Euronews",
+    "category": "国际"
+  },
+  {
+    "title": "Testing a net-zero energy greenhouse concept for more sustainable agriculture",
+    "link": "https://phys.org/news/2026-12-net-energy-greenhouse-concept-sustainable.html",
+    "description": "Having fresh fruits and vegetables on grocery shelves during winter carries a hidden energy cost. While greenhouses enable farmers to grow crops under controlled conditions throughout the year, maintaining suitable temperatures and humidity levels during extreme weather often requires large amounts ",
+    "pubDate": "2026-12-23T03:40:01.000Z",
+    "source": "Phys.org",
+    "category": "科学"
+  },
+  {
+    "title": "Killers of Russian siblings and Thai family sentenced to death in Pattaya",
+    "link": "https://www.scmp.com/news/asia/southeast-asia/article/3379069/killers-russian-siblings-and-thai-family-sentenced-death-pattaya",
+    "description": "A court in Thailand on Tuesday sentenced two men to death for the high-profile murders of a Russian brother and sister, as well as the killings of three members of a Thai family. Thana Kerdthong, 43, and Thongchai Srinil, 39, had pleaded guilty to all charges, said a statement from the Pattaya Provi",
+    "pubDate": "2026-12-23T03:38:00.000Z",
+    "source": "SCMP",
+    "category": "国际"
+  },
+  {
+    "title": "AI科研公司Antinuous宣布与Anthropic解约并全面停用Claude，称将联合OpenAI发放120万美元模型额度",
+    "link": "https://www.odaily.news/zh-CN/newsflash/550211",
+    "description": "Odaily星球日报讯 YC 孵化的美国 AI 科研公司 Antinuous 宣布与 Anthropic 解约，公司内部及面向科研用户的 AI Agent 产品均将停用 Claude，并公开指责 Anthropic 试图垄断科学研究的未来。 此次解约主要涉及 Claude Opus 5.6 的科研限制及数据留存政策。该模型开始限制大模型预训练相关研究，相关请求将自动回退至 Opus 5.5，而 Anthropic 内部研发模型不受此限制。此外，Anthropic 还收紧了生物研究相关限制，并承认可能误伤其他科研活动。 Antinuous 承诺，其平台不会在使用后保存用户提示词，并将继续提供开源",
+    "pubDate": "2026-12-23T03:37:03.000Z",
+    "source": "Odaily快讯",
+    "category": "财经"
+  },
+  {
+    "title": "美國國會通過「史上最強」AI晶片出口管制法案 對中國意味著甚麼？",
+    "link": "https://www.bbc.com/zhongwen/articles/c5vgg3lnp8m2o/trad?at_medium=RSS&amp;at_campaign=rss",
+    "description": "美國國會通過新一輪晶片出口管制法案，進一步限制中國取得美國先進AI晶片及相關製造設備，並要求美國盟友配合收緊出口限制。北京揚言採取「堅決措施」反制。這可能加劇中美科技角力。",
+    "pubDate": "2026-12-23T03:34:21.000Z",
+    "source": "BBC 中文",
+    "category": "国际"
+  },
+  {
+    "title": "2027年AI Agent风险预警：白盒化治理成企业考题",
+    "link": "https://www.tmtpost.com/8250169.html",
+    "description": "通过复盘2026年开源模型生态的变化与商业博弈，王铁震认为行业表层的松弛感掩盖不了底层商业规则与安全边界的剧变，2027年的潜在风险未必会等人“睡醒”才显现。",
+    "pubDate": "2026-12-23T03:29:45.000Z",
+    "source": "钛媒体",
+    "category": "商业"
+  },
+  {
+    "title": "AirCalin's new long-haul aircraft arrives in New Caledonia",
+    "link": "https://www.rnz.co.nz/news/pacific/3321321/aircalin-s-new-long-haul-aircraft-arrives-in-new-caledonia",
+    "description": "The latest addition to the fleet of New Caledonia's national carrier AirCalin has arrived",
+    "pubDate": "2026-12-23T03:27:54.000Z",
+    "source": "RNZ",
+    "category": "国际"
+  },
+  {
+    "title": "Trump says 'no immediate plan' for new military action against Iran",
+    "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+    "description": "Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran.",
+    "pubDate": "2026-12-23T03:11:07.000Z",
+    "source": "CNBC",
+    "category": "财经"
+  },
+  {
+    "title": "Plane’s dicey landing in Las Vegas",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/planes-dicey-landing-in-las-vegas?traffic_source=rss",
+    "description": "A United Airlines plane has had a near miss in Las Vegas as strong winds forced it to abort its landing.",
+    "pubDate": "2026-12-23T03:10:49.000Z",
+    "source": "Al Jazeera",
+    "category": "国际"
+  },
+  {
+    "title": "Queensland Origin forward signs with Cowboys after release from Dolphins",
+    "link": "https://www.abc.net.au/news/2026-12-23/tom-gilbert-cowboys-deal-dolphins-release/107531920",
+    "description": "Queensland State of Origin forward Tom Gilbert has ended his time with the Dolphins effective immediately, returning to the North Queensland Cowboys.",
+    "pubDate": "2026-12-23T03:05:47.000Z",
+    "source": "ABC Australia",
+    "category": "国际"
+  },
+  {
+    "title": "Italy reopens a murky Cold War cold case: The murder of filmmaker Pasolini",
+    "link": "https://www.politico.eu/article/italy-cold-war-cold-case-pier-paolo-pasolini-murder/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
+    "description": "The director's friends and supporters have long suspected a political dimension to his brutal slaying in 1975.",
+    "pubDate": "2026-12-23T03:00:00.000Z",
+    "source": "Politico EU",
+    "category": "国际"
+  },
+  {
+    "title": "美国芯片出口法案可能重塑贸易格局，并招致报复",
+    "link": "https://cn.nytimes.com/business/20261223/chip-export-trade-markets-retaliation/?utm_source=RSS",
+    "description": "虽然特朗普尚未表明是否会签署收紧芯片出口管制的法案，但这项得到两党广泛支持的法案已引发多国不满，中国威胁采取反制措施。美国芯片股周二大幅下跌。 Manuel Orbegozo for The New York Times 美国国会通过了由五项议案组成的一揽子法案，其中包含一系列限制向中国出口先进人工智能芯片和芯片制造设备的措施。",
+    "pubDate": "2026-12-23T02:55:48.000Z",
+    "source": "纽约时报中文",
+    "category": "国际"
+  },
+  {
+    "title": "India Rupee Extends Slide as Oil Rebounds, Inflows Slow",
+    "link": "https://www.bloomberg.com/news/newsletters/2026-12-23/india-rupee-extends-slide-as-oil-rebounds-inflows-slow",
+    "description": "The rupee fell for the fifth straight day, its longest losing streak in more than three months.",
+    "pubDate": "2026-12-23T02:35:16.000Z",
+    "source": "Bloomberg",
+    "category": "财经"
+  },
+  {
+    "title": "Clint Eastwood, actor and director, 1930-2026",
+    "link": "https://www.ft.com/content/493faa5e-5ad7-458f-98d6-a6fcc601a1db?syn-25a6b1a6=1",
+    "description": "After making his name in westerns and action flicks, he later became an Oscar-winning director — and mayor of Carmel",
+    "pubDate": "2026-12-23T02:33:55.000Z",
+    "source": "FT",
+    "category": "财经"
+  },
+  {
+    "title": "War and Drought Escalate India’s Farmer Suicide Crisis",
+    "link": "https://www.nytimes.com/video/world/asia/100000011295555/india-farmer-suicide-drought-el-nino.html",
+    "description": "A record-breaking El Niño and the war in Iran have devastated farmers in India’s agricultural hub of Maharashtra, driving many into deep debt and a mental health crisis.",
+    "pubDate": "2026-12-23T02:33:02.000Z",
+    "source": "NYT World",
+    "category": "国际"
+  },
+  {
+    "title": "Ask HN: AI Labs, are there adults in the room?",
+    "link": "https://news.ycombinator.com/item?id=51017485",
+    "description": "Comments",
+    "pubDate": "2026-12-23T02:26:06.000Z",
+    "source": "Hacker News",
+    "category": "开发"
+  },
+  {
+    "title": "US forces conduct military exercises near Cuba as pressure mounts on Havana",
+    "link": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana",
+    "description": "The US military said Tuesday it was conducting maritime and amphibious exercises near Cuba, as President Donald Trump escalates pressure on the island's communist government and refuses to rule out regime change. Cuban President Miguel Diaz-Canel has warned that any invasion would turn into \"hell on",
+    "pubDate": "2026-12-23T02:22:24.000Z",
+    "source": "France 24",
+    "category": "国际"
+  },
+  {
+    "title": "我用了一周 ChatGPT 手表，AI 让我的 Apple Watch 重获新生｜AI 器物志",
+    "link": "https://www.ifanr.com/1703895?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+    "description": "Apple Watch ，完美的 AI 随身终端 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+    "pubDate": "2026-12-23T02:20:49.000Z",
+    "source": "爱范儿",
+    "category": "科技"
+  },
+  {
+    "title": "Oscar-winning director and actor Clint Eastwood dead at 96",
+    "link": "https://www.cbc.ca/news/entertainment/clint-eastwood-dead-9.7472730?cmp=rss",
+    "description": "Clint Eastwood — the lean, laconic Hollywood giant who evolved from playing such legendary outsiders as the rule-breaking lawman \"Dirty\" Harry Callahan to an Oscar-winning run as the director of Unforgiven, Million Dollar Baby and other anguished portraits of a violent and unfathomable world — has d",
+    "pubDate": "2026-12-23T02:04:14.000Z",
+    "source": "CBC",
+    "category": "国际"
+  },
+  {
+    "title": "Anthropic新模型Model 8曝光！RSI再逼近：AI主导51%研发、代码修改近乎全自动",
+    "link": "https://zhidx.com/p/623002.html",
+    "description": "智东西 作者 | 程茜 编辑 | 李水青 智东西12月23日消息，昨日，Claude新模型亮相后，Anthropic公布了自家AI自进化研究的最新成果，Claude如今已主导Anthropic 51% 的AI研发工作，且其内部 几乎所有合并的代码修改任务都由智能体完成 。 此外，按API均价口径计算，Anthropic研究员的中位AI智能体使用开销，目前约为今年1月的 100倍 。 昨晚，Claude Code负责人Boris Cherny发长文称“我们正步入 软件奇点时代 ”，即 软件的开发速度超过规划速度的节点 。他提到2025年2月Claude Code推出时，在Anthropic公司合",
+    "pubDate": "2026-12-23T01:46:55.000Z",
+    "source": "智东西",
+    "category": "科技"
+  },
+  {
+    "title": "SpaceX recovers its entire Starship launch vehicle for the first time",
+    "link": "https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/",
+    "description": "SpaceX says it's the first time an entire orbital launch system was recovered.",
+    "pubDate": "2026-12-23T01:40:59.000Z",
     "source": "Engadget",
+    "category": "科技"
+  },
+  {
+    "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+    "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&amp;at_campaign=rss",
+    "description": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+    "pubDate": "2026-12-23T01:08:35.000Z",
+    "source": "BBC World",
+    "category": "国际"
+  },
+  {
+    "title": "科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome",
+    "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
+    "description": "这里记录每周值得分享的科技内容，周五发布。...",
+    "pubDate": "2026-12-23T00:46:39.000Z",
+    "source": "阮一峰",
+    "category": "开发"
+  },
+  {
+    "title": "Trump says no ‘immediate’ Iran plan after meeting new Israeli premier",
+    "link": "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
+    "description": "Israel's new prime minister, Gadi Eisenkot, is likely to offer his cooperation on Iran and Gaza, both points of frustration for the American president when Benjamin Netanyahu was in power.",
+    "pubDate": "2026-12-23T00:45:53.000Z",
+    "source": "Washington Post",
+    "category": "国际"
+  },
+  {
+    "title": "派早报：《塞尔达传说》真人电影预告公布等",
+    "link": "https://sspai.com/post/121293",
+    "description": "小米发布 REDMI Note 18 系列，华硕 ROG 发布 CES 2027 OLED 显示器等。 查看全文",
+    "pubDate": "2026-12-23T00:18:43.000Z",
+    "source": "少数派",
+    "category": "科技"
+  },
+  {
+    "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
+    "link": "https://www.qbitai.com/2026/12/518900.html",
+    "description": "“已经一年没手写代码了”",
+    "pubDate": "2026-12-23T00:07:51.000Z",
+    "source": "量子位",
+    "category": "AI"
+  },
+  {
+    "title": "OpenAI披露三个月暂停模型输出至少41次 所有推理研究须先过安全审批",
+    "link": "https://m.cnbeta.com.tw/view/1592146.htm",
+    "description": "12月23日，据路透社报道，OpenAI当地时间12月22日宣布， 所有涉及模型推理的内部研究任务，均须纳入已获批准的安全论证方案才能运行。 今年9月至11月，该公司在前沿模型强化学习及后训练过程中，累计暂停模型输出至少41次。 OpenAI公布最新AI安全论证机制及内部研究安全措施。（图源：OpenAI官网） OpenAI披露，其中33次暂停源于监控系统或其他安全控制措施失效，其余8次涉及7项针对模型行为的调查。 OpenAI披露，三个月内至少暂停模型输出41次，其中33次源于监控或其他安全控制措施失效。（图源：OpenAI官网） 此次安全机制升级，与今年7月发生的Hugging Face事",
+    "pubDate": "2026-12-22T23:36:28.000Z",
+    "source": "cnBeta",
     "category": "科技"
   },
   {
@@ -104,46 +272,6 @@
     "category": "科技"
   },
   {
-    "title": "Could Quebec's 'Je me souviens' licence plate slogan change? The premier says it should",
-    "link": "https://www.cbc.ca/player/play/9.7472577?cmp=rss",
-    "description": "In a recent interview, Quebec Premier Paul St-Pierre Plamondon said he had a better idea for the province's licence plate slogan, which has been \"Je me souviens,\" meaning \"I remember,\" since 1978.",
-    "pubDate": "2026-12-22T23:27:13.000Z",
-    "source": "CBC",
-    "category": "国际"
-  },
-  {
-    "title": "US warns hostilities with Iran may “escalate rapidly” as Iranian attacks and Hormuz clashes intensif",
-    "link": "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-",
-    "description": "A sudden increase in the cycle of violence between the US and Iran, together with new attacks in Hormuz, bring renewed volatility to the Gulf, while the UN is citing a rare \"progress\" in talks to secure humanitarian vessels passage through the key waterway.",
-    "pubDate": "2026-12-22T23:21:40.000Z",
-    "source": "Euronews",
-    "category": "国际"
-  },
-  {
-    "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
-    "link": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
-    "description": "The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.",
-    "pubDate": "2026-12-22T23:21:32.000Z",
-    "source": "NYT World",
-    "category": "国际"
-  },
-  {
-    "title": "【钛晨报】多项政策举措出台，鼓励民营企业参与国家重大项目建设；京东宣布向追觅注资；中国首个“Token自由岛”落地浙江黄龙岛",
-    "link": "https://www.tmtpost.com/8249856.html",
-    "description": "小红书即将上线众筹功能；腾讯首个金融Personal Agent将于12月底推出；源杰科技签订约24.6亿元大功率激光器芯片订单；阿斯麦：美国会通过MATCH法案暂不会立即改变公司运营；Anthropic预计具备自我改进能力的AI将在明年夏季问世；事关肿瘤治疗，CAR-T医疗服务费用纳入医保支付。",
-    "pubDate": "2026-12-22T23:20:00.000Z",
-    "source": "钛媒体",
-    "category": "商业"
-  },
-  {
-    "title": "Insectothopter, a tiny robot from the 70s by the CIA",
-    "link": "https://www.cia.gov/legacy/museum/artifact/insectothopter/",
-    "description": "Comments",
-    "pubDate": "2026-12-22T23:19:13.000Z",
-    "source": "Hacker News",
-    "category": "开发"
-  },
-  {
     "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
     "link": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
     "description": "Historically, NASA has moved quickly to address issues with the cooling system.",
@@ -152,67 +280,11 @@
     "category": "科技"
   },
   {
-    "title": "US Congress passes bill to ban prediction market bets on war and death",
-    "link": "https://www.scmp.com/news/us/politics/article/3379047/us-congress-passes-bill-ban-prediction-market-bets-war-and-death",
-    "description": "US lawmakers drew an explicit red line against bets about war, military operations and mortality this week as prediction markets grow into a multibillion-dollar US industry that lets users wager on everything from sports and elections to geopolitical crises. The US House of Representatives on Monday",
-    "pubDate": "2026-12-22T23:12:52.000Z",
-    "source": "SCMP",
-    "category": "国际"
-  },
-  {
-    "title": "Zelenskyy claims first Ukrainian-made missile used to strike Russia",
-    "link": "https://www.abc.net.au/news/2026-12-23/first-ukrainian-ballistic-missile-used-to-strike-russian-target/107530634",
-    "description": "It marks a significant milestone in Ukraine's wartime efforts to build up its military capabilities.",
-    "pubDate": "2026-12-22T23:06:54.000Z",
-    "source": "ABC Australia",
-    "category": "国际"
-  },
-  {
-    "title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
-    "description": "Israeli Prime Minister Gadi Eisenkot has arrived to meet US President Donald Trump at his Mar-a-Lago estate.",
-    "pubDate": "2026-12-22T22:55:17.000Z",
-    "source": "Al Jazeera",
-    "category": "国际"
-  },
-  {
-    "title": "Trump says he will discuss US military aid to Israel with Gadi Eisenkot",
-    "link": "https://www.ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52?syn-25a6b1a6=1",
-    "description": "US president’s comments raise questions about plan to end $3.8bn annual subsidy by the end of the year",
-    "pubDate": "2026-12-22T22:53:27.000Z",
-    "source": "FT",
-    "category": "财经"
-  },
-  {
-    "title": "Trump greets new Israeli prime minister in first face-to-face meeting",
-    "link": "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
-    "description": "Israel's new prime minister, Gadi Eisenkot, is likely to offer his cooperation on Iran and Gaza, both points of frustration for the American president when Benjamin Netanyahu was in power.",
-    "pubDate": "2026-12-22T22:46:15.000Z",
-    "source": "Washington Post",
-    "category": "国际"
-  },
-  {
-    "title": "US: Trump meets new Israeli PM Eisenkot for first time",
-    "link": "https://www.dw.com/en/us-trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-rdf",
-    "description": "The two leaders meet for the first time since Eisenkot took over as Israel's leader.",
+    "title": "Trump meets new Israeli PM Eisenkot for first time",
+    "link": "https://www.dw.com/en/trump-meets-new-israeli-pm-eisenkot-for-first-time/a-80282555?maca=en-rss-en-all-1573-rdf",
+    "description": "The two leaders met for the first time since Eisenkot took over as Israel's leader. Trump said that \"there's no immediate plan\" for a new attack on Iran.",
     "pubDate": "2026-12-22T22:22:00.000Z",
     "source": "DW English",
-    "category": "国际"
-  },
-  {
-    "title": "[null] 受 Unclutter 启发，做了个 Mac 小工具 Curtain",
-    "link": "https://www.v2ex.com/t/1266808#reply1",
-    "description": "",
-    "pubDate": "2026-12-22T22:06:37.000Z",
-    "source": "V2EX",
-    "category": "开发"
-  },
-  {
-    "title": "Nigeria partially shuts Niger border over refugee influx",
-    "link": "https://www.france24.com/en/nigeria-partially-shuts-niger-border-over-refugee-influx",
-    "description": "In tonight's edition, Nigeria shuts key border crossings with Niger after nearly 13,000 Arab nomads flee across the border. Also, the hidden radioactive threat beneath the surface of Congo’s cobalt boom. And archaeologists have uncovered a burial site linked to the family of one of history's most fa",
-    "pubDate": "2026-12-22T21:45:24.000Z",
-    "source": "France 24",
     "category": "国际"
   },
   {
@@ -224,28 +296,12 @@
     "category": "科技"
   },
   {
-    "title": "CDC outlines its plan to fix America’s measles problem",
-    "link": "https://www.politico.com/news/2026/12/22/cdc-outlines-its-plan-to-fix-americas-measles-problem-01224274?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
-    "description": "The plan to win back the nation's measles-eliminations status includes improving immunization coverage.",
-    "pubDate": "2026-12-22T19:36:15.000Z",
-    "source": "Politico EU",
-    "category": "国际"
-  },
-  {
     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
     "link": "https://openai.com/index/chatgpt-financial-services-updates",
     "description": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
     "pubDate": "2026-12-22T19:00:00.000Z",
     "source": "OpenAI",
     "category": "AI"
-  },
-  {
-    "title": "英伟达制定首席执行官应急继任计划 黄仁勋暗示离任尚早",
-    "link": "https://m.cnbeta.com.tw/view/1592112.htm",
-    "description": "英伟达首席执行官黄仁勋表示，他最近与董事会合作制定了一项继任者计划，以应对公司再次突然失去首席执行官的情况。“万一我被公交车撞了——最近我感觉自己真的就像被撞了一样——而公司并没有设立临时管理机构。因此，我最近与董事会合作，提出了一个新构想，叫作临时首席运营团队，”他在周二发布的一期播客节目中表示。 黄仁勋解释说，这个团队能够确保英伟达继续执行其业务计划，涵盖销售、供应链管理和财务等职能。 外界长期以来一直对英伟达的接班人规划感到担忧，黄仁勋直接管辖数十名下属，并深度参与诸多决策。上个月，他因多段婚外情而一度被免职。英伟达董事会当时选定首席财务官Colette Kress担任临时首席执行官。 ",
-    "pubDate": "2026-12-22T18:05:08.000Z",
-    "source": "cnBeta",
-    "category": "科技"
   },
   {
     "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
@@ -296,14 +352,6 @@
     "category": "国际"
   },
   {
-    "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
-    "link": "https://www.qbitai.com/2026/12/518871.html",
-    "description": "允悲！",
-    "pubDate": "2026-12-22T14:06:26.000Z",
-    "source": "量子位",
-    "category": "AI"
-  },
-  {
     "title": "Bringing real-time security oversight to AI agents",
     "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
     "description": "An early assessment of Google DeepMind’s built-in security oversight agent.",
@@ -312,51 +360,11 @@
     "category": "AI"
   },
   {
-    "title": "BBC數據分析：霍爾木茲海峽船舶襲擊密度再創新高",
-    "link": "https://www.bbc.com/zhongwen/articles/cx7vv6djz2y7o/trad?at_medium=RSS&amp;at_campaign=rss",
-    "description": "據報在12月14日至20日期間，有13艘船隻在霍爾木茲海峽及波斯灣北部遇襲，其中大部分是運油輪。",
-    "pubDate": "2026-12-22T13:57:59.000Z",
-    "source": "BBC 中文",
-    "category": "国际"
-  },
-  {
     "title": "The Download: The year’s worst tech and biology’s AI reckoning",
     "link": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
     "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our a",
     "pubDate": "2026-12-22T13:10:00.000Z",
     "source": "MIT Tech Review",
-    "category": "科技"
-  },
-  {
-    "title": "REDMI Note 18 Pro Max 体验：2099 元起，涨价潮下的「好用」选择",
-    "link": "https://www.ifanr.com/1703729?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
-    "description": "在减法中做加法 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "pubDate": "2026-12-22T12:13:36.000Z",
-    "source": "爱范儿",
-    "category": "科技"
-  },
-  {
-    "title": "又一国产决策模型开源，游戏对战打赢OpenAI谷歌，支持1000万上下文",
-    "link": "https://zhidx.com/p/622896.html",
-    "description": "智东西 作者 | 孙小雯 编辑 | 云鹏 智东西12月22日消息，昨天，北京AI独角兽 APUS AI（麒麟合盛） 发布并开源新一代 决策模型Reflex 4 。该模型基于Qwen4-35B-A3B打造，总参数量为350亿，激活参数量为30亿，最高支持 1000万Token上下文 。 据APUS AI披露，在实时坦克对战测试中，Reflex 4连续读取电脑屏幕截图，以毫秒级速度输出键盘操作指令，在多轮对局中 击败OpenAI Decision、谷歌Gemini Decision 2等决策模型 。 ▲Reflex 4自主操控电脑参与实时坦克对战（视频来源：APUS AI） 在APUS AI公布的",
-    "pubDate": "2026-12-22T11:57:36.000Z",
-    "source": "智东西",
-    "category": "科技"
-  },
-  {
-    "title": "科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome",
-    "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
-    "description": "这里记录每周值得分享的科技内容，周五发布。...",
-    "pubDate": "2026-12-22T09:54:14.000Z",
-    "source": "阮一峰",
-    "category": "开发"
-  },
-  {
-    "title": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
-    "link": "https://sspai.com/post/121233",
-    "description": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ... 查看全文",
-    "pubDate": "2026-12-22T09:03:00.000Z",
-    "source": "少数派",
     "category": "科技"
   },
   {
@@ -368,9 +376,9 @@
     "category": "AI"
   },
   {
-    "title": "Israeli PM to discuss joint action with US during crucial first Trump meeting",
-    "link": "https://news.sky.com/story/israeli-pm-to-discuss-joint-action-with-us-during-crucial-first-trump-meeting-13626693",
-    "description": "New Israeli Prime Minister Gadi Eisenkot is on his way to the US for an important first face-to-face meeting with President Donald Trump, later today.",
+    "title": "'No immediate plan' for new military action against Iran, Trump says after Eisenkot meeting",
+    "link": "https://news.sky.com/story/no-immediate-plan-to-take-new-military-action-against-iran-trump-says-alongside-eisenkot-13626693",
+    "description": "Donald Trump has said he and Israeli Prime Minister Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran.",
     "pubDate": "2026-12-22T08:13:00.000Z",
     "source": "Sky News",
     "category": "国际"
@@ -382,14 +390,6 @@
     "pubDate": "2026-12-22T05:00:00.000Z",
     "source": "arXiv cs.AI",
     "category": "AI"
-  },
-  {
-    "title": "卢特尼克在国会接受“拷问”，为芯片被走私至中国辩解",
-    "link": "https://cn.nytimes.com/usa/20261218/lutnick-nvidia-testimony-congress/?utm_source=RSS",
-    "description": "卢特尼克表示，英伟达芯片被中国获取并非商务部过错，芯片行业监管迟缓也与他无关。他将责任推给财政部和司法部等部门，但其说法未能消除两党议员的质疑。 Haiyun Jiang/The New York Times “是这样，走私总是会发生的，”商务部长霍华德·卢特尼克周四在参议院银行委员会谈及流入中国的先进人工智能芯片时说。",
-    "pubDate": "2026-12-22T03:59:02.000Z",
-    "source": "纽约时报中文",
-    "category": "国际"
   },
   {
     "title": "Job satisfaction trends need a closer look",
@@ -440,100 +440,212 @@
     "category": "商业"
   },
   {
-    "title": "美团 LongCat-2.5 正式开源：从看见，到抵达",
-    "link": "https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html",
-    "description": "美团正式开源 LongCat-2.5，采用MIT协议，支持商用推理部署与二次训练，无需额外授权。",
-    "pubDate": "2026-12-22T23:55:19.305Z",
+    "title": "SLM 生成式高并发推理引擎：延迟约束下的有效吞吐优化",
+    "link": "https://tech.meituan.com/2026/10/15/Small-Language-Model-in-meituan.html",
+    "description": "本文为SLM（Small Language Model， 小参数量语言模型0.5~1B）在搜推场景的大规模落地提供了一套高性能、可复用的工程实践。",
+    "pubDate": "2026-12-23T03:50:13.397Z",
     "source": "美团技术",
     "category": "开发"
   },
   {
-    "title": "【理响中国】现代化产业体系的基本特征是什么",
-    "link": "http://china.chinadaily.com.cn/a/202612/22/WS6b2a82e0e4b0e14252fd2d31.html",
-    "description": "蒸汽机轰鸣，让机器生产取代大量手工劳作；电力进入工厂，让生产线以更高速度、更大规模运转；信息技术兴起，把分散的研发、生产和市场连成网络。产业体系的时代特征，在一次次科技革命和产业变革中不断刷新。今天，以人工智能为代表的新技术加速突破，绿色低碳转型深入推进，新技术新业态新模式不断涌现，产业的生产方式、用能结构和组织形态都在发生深刻变化。置身这样的变革浪潮，现代化产业体系应当具备怎样的特征？在《求是》杂志新近刊发的习近平总书记重要文章《扎扎实实建设现代化产业体系》中，总书记用智能化、绿色化、融合化作出精辟概括，科学揭示了产业发展的内在规律和演变趋势。 智能化、绿色化、融合化的具体内涵是什么？智能化",
-    "pubDate": "2026-12-22T23:55:14.605Z",
+    "title": "《尺牍情深——习近平书信里的故事》第二集：《命运与共》",
+    "link": "http://china.chinadaily.com.cn/a/202612/22/WS6b2a896de4b0e14252fd2d3a.html",
+    "description": "点击图片 观看视频 “春节将至， 给你拜年了， 祝你全家‘福安’、 一生‘长乐’！” 这是习近平主席给一位与中国有着不解之缘的国际友人的回信中写下的话。 收信人是在厦门大学任教30余载的外籍教授——潘维廉。习主席的这句 “给你拜年了” ，让老潘意识到自己早已融入了中国传统文化。 《尺牍情深——习近平书信里的故事》第二集《命运与共》 ，讲述厦门大学外籍教授潘维廉的中国故事，诉说他数十年浓浓的中国情谊。 2018年底，潘维廉教授终于把写给习近平主席的书信寄了出去。这是一封“迟发”了十多年的信。事情缘起于2001年，时任福建省省长的习近平同志为潘维廉颁发“福建省荣誉公民”证书，鼓励他写出更多更好的书",
+    "pubDate": "2026-12-23T03:50:10.150Z",
     "source": "中国日报",
     "category": "新闻"
   },
   {
-    "title": "交易员frank做多608万美元BTC、ZEC及ANT，合计浮盈超37.65万美元",
-    "link": "https://www.odaily.news/zh-CN/newsflash/550112",
-    "description": "Odaily星球日报讯 据实盘仓位数据，交易员 frank 目前持有总价值约 608 万美元的 BTC、ZEC 及 ANT 多单，合计浮盈约 37.65 万美元。具体仓位如下： - 25 倍杠杆做多 442 万美元 BTC，开仓均价 45503.7 美元，清算价 44035.43 美元，浮盈约 23.18 万美元； - 10 倍杠杆做多 95 万美元 ZEC，开仓均价 677.98 美元，清算价 642.70 美元，浮盈约 13.16 万美元； - 10 倍杠杆做多 71 万美元 ANT，开仓均价 137.30 美元，清算价 130.11 美元，浮盈约 1.33 万美元。",
-    "pubDate": "2026-12-22T23:50:09.000Z",
-    "source": "Odaily快讯",
-    "category": "财经"
+    "title": "[分享创造] 做了个换发型换五官的 app 上架后曝光量为 0",
+    "link": "https://www.v2ex.com/t/1266877#reply22",
+    "description": "1 实现效果 3 年前的想法，最近终于做出来了，看了几十篇论文，改了几十稿，最后还是借助强大的 Gemini neno 完整实现了并且上架了，但是感觉有点落寞，费了天大的劲，醒来已是黄昏。我将分享一些经历，可以作为各位大佬踏上这条路的行动参考。 效果图 目前展现量和下载量 2 付出了哪些努力 2.1 技术上的 两三年里看了接近 100 篇论文和相关研究了。有图为证， 但是基于 StyleGAN 的方案存在各种问题，问了 Gemini 给出了完全不同的技术路线，并且跟它合作两周就迭代出全新的算法方案。所以，前面两三年看了一堆论文，研究的一堆方案完全是浪费时间。算法工程师的经验在大模型面前不值一提",
+    "pubDate": "2026-12-23T03:49:24.000Z",
+    "source": "V2EX",
+    "category": "开发"
   },
   {
-    "title": "Researchers propose new route to key nuclear parameters behind thorium-229 optical clocks",
-    "link": "https://phys.org/news/2026-12-route-key-nuclear-parameters-thorium.html",
-    "description": "A research team led by Professor Tang Liyan from the Innovation Academy for Precision Measurement Science and Technology of the Chinese Academy of Sciences (CAS) has reported new progress in the precise determination of the nuclear structure properties of thorium-229. The team proposed a theoretical",
-    "pubDate": "2026-12-22T23:40:01.000Z",
-    "source": "Phys.org",
-    "category": "科学"
-  },
-  {
-    "title": "Claude AI 支持自己输密码了，苹果 iPhone 和 Mac 端上线网页自动登录功能",
-    "link": "https://www.ithome.com/1/046/017.htm",
-    "description": "IT之家 12 月 23 日消息，Anthropic 今天（12 月 23 日）发布博文，宣布在苹果 iPhone 和 Mac 设备上， 以 Beta 预览形式为 Claude 及 Claude Duet 推出保存登录信息功能。 IT之家曾于 12 月 17 日报道， Anthropic 推出“使用 Claude 登录”（Signing in with Claude）功能 ， 让用户直接使用 Claude 账号注册或登录第三方网站、应用或插件 ，首批支持 22 款插件。 而本次推出的保存登录信息功能实现相反操作，可以让 Claude 替你登录别的网站。当任务需要登录网站时， Claude 可以",
-    "pubDate": "2026-12-22T23:32:33.000Z",
+    "title": "AI 威胁华尔街职场新人饭碗，银行考虑削减分析师招聘规模",
+    "link": "https://www.ithome.com/1/046/141.htm",
+    "description": "IT之家 12 月 23 日消息，据《商业内幕》当地时间 22 日报道，AI 对华尔街职场新人饭碗的威胁越来越大。 AI 平台 Rogo 提供的调查数据显示，越来越多的银行高管预计，未来几年银行 招收的分析师会越来越少 。而这一预测的背景，是越来越多原本交给华尔街新人的工作 开始由 AI 接手 。 Rogo 的合作伙伴包括投行、私募股权投资公司等 500 多家金融机构。11 月，Rogo 对 20 家头部投行的运营和技术高管展开调查，结果显示，超过 70% 的受访者预计，今后每批新招的分析师人数将减少。5 月持这一看法的受访者仅占三分之一。 高管们看淡分析师招聘前景的同时， 使用 AI 的资深",
+    "pubDate": "2026-12-23T03:43:50.000Z",
     "source": "IT之家",
     "category": "科技"
   },
   {
-    "title": "New Zealand cybersecurity breaches: Tracking the hacks",
-    "link": "https://www.rnz.co.nz/news/business/3233072/new-zealand-cybersecurity-breaches-tracking-the-hacks",
-    "description": "Here’s a list of all the companies affected so far, and what to do if your data may have been breached.",
-    "pubDate": "2026-12-22T23:27:07.000Z",
-    "source": "RNZ",
-    "category": "国际"
-  },
-  {
-    "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
-    "link": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
-    "description": "Inverse ETFs that bet against the chip giant are surging in the fourth quarter, but they aren't the best funds for long-term investors.",
-    "pubDate": "2026-12-22T23:24:32.000Z",
-    "source": "CNBC",
+    "title": "Geth发布v1.17.12版本，支持以太坊Glamsterdam主网升级",
+    "link": "https://www.odaily.news/zh-CN/newsflash/550210",
+    "description": "Odaily星球日报讯 以太坊执行客户端 Geth 发布 v1.17.12 版本，正式支持以太坊 Glamsterdam 升级的主网执行层部分 Amsterdam，计划于 2027 年 1 月 26 日 14:40:23（UTC）激活。此前 Geth 稳定版本仅支持在 Hoodi 测试网上安排该升级日期，新版本将主网升级时间纳入可供节点运营者使用的软件。节点运营者除需将 Geth 升级至 v1.17.12 或后续明确支持主网升级的版本外，还需运行支持 Gloas 主网升级的共识客户端；质押者需同时更新信标节点和验证者客户端。仅升级 Geth 不足以确保节点跟随升级后的网络运行。",
+    "pubDate": "2026-12-23T03:35:27.000Z",
+    "source": "Odaily快讯",
     "category": "财经"
   },
   {
-    "title": "Woodside Ships First LNG From $12.5 Billion Scarborough Project",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-22/woodside-ships-first-lng-from-12-5-billion-scarborough-project",
-    "description": "Woodside Energy Group Ltd. shipped the first liquefied natural gas cargo from its $12.5 billion Scarborough project, a key part of the Australian producer’s plans to increase sales volumes by about a third by 2032.",
-    "pubDate": "2026-12-22T23:20:13.000Z",
-    "source": "Bloomberg",
-    "category": "财经"
-  },
-  {
-    "title": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season",
-    "link": "https://www.cbc.ca/sports/basketball/nba/las-vegas-nba-expansion-9.7472562?cmp=rss",
-    "description": "Las Vegas' decades-long pursuit of an NBA franchise is finally over, after the league's board of governors unanimously voted Tuesday to accept a $13 billion US bid from a group led by Walmart heiress Nancy Walton Laurie and her husband, Bill Laurie, to bring a team to the U.S. casino capital.",
-    "pubDate": "2026-12-22T23:19:47.000Z",
-    "source": "CBC",
-    "category": "国际"
-  },
-  {
-    "title": "Revisiting Windows NT circa April 1991",
-    "link": "https://www.pcjs.org/blog/2026/12/21/",
-    "description": "Comments",
-    "pubDate": "2026-12-22T23:10:58.000Z",
-    "source": "Hacker News",
-    "category": "开发"
-  },
-  {
-    "title": "How will Australia’s extension of ban and higher rates affect Chinese demand for homes?",
-    "link": "https://www.scmp.com/business/article/3378931/how-will-australias-extension-ban-and-higher-rates-affect-chinese-demand-homes",
-    "description": "Australia’s extension of a ban on foreigners buying homes and higher interest rates are poised to further dent Chinese demand for property Down Under, according to analysts. In the financial year that ended in June, approved foreign investment in Australian residential property fell 4 per cent year ",
-    "pubDate": "2026-12-22T23:00:10.000Z",
+    "title": "Peng Liyuan’s fashion soft power, cultural diplomacy: Chinese first lady’s year in spotlight",
+    "link": "https://www.scmp.com/news/china/diplomacy/article/3378212/peng-liyuans-fashion-soft-power-cultural-diplomacy-chinese-first-ladys-year-spotlight",
+    "description": "Catch up on some of SCMP’s biggest stories about Peng Liyuan and China-US relations. If you would like to see more of our reporting, please consider subscribing. 1. How Chinese first lady Peng Liyuan is a symbol of China’s fashion soft power Chinese first lady Peng Liyuan has long been a symbol of C",
+    "pubDate": "2026-12-23T03:20:08.000Z",
     "source": "SCMP",
     "category": "国际"
   },
   {
-    "title": "Why it's important to regularly clean your Fitbit",
-    "link": "https://www.engadget.com/2347935/why-important-regularly-clean-fitbit/",
-    "description": "Your fitness tracker can pick up a ton of bacteria.",
-    "pubDate": "2026-12-22T23:00:00.000Z",
+    "title": "Aluminum catalyst builds unusually long chains in recyclable sulfur-containing plastics",
+    "link": "https://phys.org/news/2026-12-aluminum-catalyst-unusually-chains-recyclable.html",
+    "description": "Researchers at the University of Bayreuth and the Karlsruhe Institute of Technology (KIT) have discovered a way to produce sulfur-containing plastics with particularly long polymer chains using an aluminum catalyst. This makes these plastics better suited to industrially relevant processing methods.",
+    "pubDate": "2026-12-23T03:20:02.000Z",
+    "source": "Phys.org",
+    "category": "科学"
+  },
+  {
+    "title": "Nearly 100 Auckland drivers pinged for drink-driving in police operation",
+    "link": "https://www.rnz.co.nz/news/crime-and-justice/3320937/nearly-100-auckland-drivers-pinged-for-drink-driving-in-police-operation",
+    "description": "Police breath tested close to 33,000 motorists over six days in South Auckland.",
+    "pubDate": "2026-12-23T03:18:22.000Z",
+    "source": "RNZ",
+    "category": "国际"
+  },
+  {
+    "title": "时隔近9年，《电力法》迎来再修订！给储能“立户”，行业改按系统贡献分钱",
+    "link": "https://www.tmtpost.com/8250126.html",
+    "description": "电力法修订确立储能独立主体地位，行业转向拼系统贡献。",
+    "pubDate": "2026-12-23T03:16:07.000Z",
+    "source": "钛媒体",
+    "category": "商业"
+  },
+  {
+    "title": "What to know about passkeys and why they're recommended for cyber safety",
+    "link": "https://www.abc.net.au/news/2026-12-23/why-passkeys-are-used-to-protect-online-accounts/107531014",
+    "description": "What to know about passkeys, the more secure alternative to passwords, amid a series of cyber attacks.",
+    "pubDate": "2026-12-23T03:00:58.000Z",
+    "source": "ABC Australia",
+    "category": "国际"
+  },
+  {
+    "title": "Laura Kuenssberg spills Westminster’s secrets",
+    "link": "https://www.politico.eu/podcast/westminster-insider/laura-kuenssberg-spills-westminsters-secrets/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
+    "description": "In a special Christmas episode of Westminster Insider, Patrick Baker and Sascha O’Sullivan sit down over a festive glass of wine with Laura Kuenssberg, the BBC’s former political editor and now host of its flagship Sunday morning political interview show Sunday with Laura Kuennsberg, to discuss the ",
+    "pubDate": "2026-12-23T03:00:00.000Z",
+    "source": "Politico EU",
+    "category": "国际"
+  },
+  {
+    "title": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
+    "link": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong?traffic_source=rss",
+    "description": "WMO says 2026 is among the hottest years on record as El Nino strengthens, and warns that 2027 could be even hotter.",
+    "pubDate": "2026-12-23T02:55:49.000Z",
+    "source": "Al Jazeera",
+    "category": "国际"
+  },
+  {
+    "title": "新疆MERS病例令国际社会担忧，这里是我们已知的信息",
+    "link": "https://cn.nytimes.com/china/20261223/mers-cases-china-symptoms-virus/?utm_source=RSS",
+    "description": "这是中国时隔11年再次出现MERS病例。世卫组织称三名患者间不存在流行病学关联，但中国卫生部门尚未公布任何有助于查明病毒传播途径的患者详细信息。 VCG, via Getty Images 周四，中国新疆首府乌鲁木齐确诊了三例中东呼吸综合征（通常简称MERS）病例。",
+    "pubDate": "2026-12-23T02:24:21.000Z",
+    "source": "纽约时报中文",
+    "category": "国际"
+  },
+  {
+    "title": "Hollywood star and Oscar-winning director Clint Eastwood dies at 96",
+    "link": "https://www.france24.com/en/culture/20261223-hollywood-star-and-oscar-winning-director-clint-eastwood-dies-at-96",
+    "description": "",
+    "pubDate": "2026-12-23T02:10:52.000Z",
+    "source": "France 24",
+    "category": "国际"
+  },
+  {
+    "title": "Swap Traders Bet Taiwan Isn’t Done With Interest Rate Hikes Yet",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-23/swap-traders-bet-taiwan-isn-t-done-with-interest-rate-hikes-yet",
+    "description": "Markets are now fully pricing in another interest-rate increase from Taiwan’s central bank by the end of 2027, a shift from before last week’s policy decision, when expectations centered largely on a one-off hike.",
+    "pubDate": "2026-12-23T02:04:54.000Z",
+    "source": "Bloomberg",
+    "category": "财经"
+  },
+  {
+    "title": "The National | Clint Eastwood dies at 96",
+    "link": "https://www.cbc.ca/player/play/9.4236164?cmp=rss",
+    "description": "Dec. 22, 2026 | Legendary actor and director Clint Eastwood dies at 96. Internal documents show the Royal Canadian Air Force quietly shelved a $3-million Snowbirds safety project. Plus, Newfoundland cleans up after a huge winter storm.",
+    "pubDate": "2026-12-23T02:00:00.000Z",
+    "source": "CBC",
+    "category": "国际"
+  },
+  {
+    "title": "揭榜｜爱范儿 2026 明日产品榜单 Tomorrow’s Product Awards 2026｜消费电子",
+    "link": "https://www.ifanr.com/1703844?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+    "description": "我们相信，真正值得期待的技术进步，应当让人拥有更多选择生活的自由，以及创造新事物的勇气。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+    "pubDate": "2026-12-23T01:54:38.000Z",
+    "source": "爱范儿",
+    "category": "科技"
+  },
+  {
+    "title": "Clint Eastwood Dead at 96",
+    "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+    "description": "Comments",
+    "pubDate": "2026-12-23T01:42:43.000Z",
+    "source": "Hacker News",
+    "category": "开发"
+  },
+  {
+    "title": "PwC international executives rush to limit damage from Japan accounting fraud",
+    "link": "https://www.ft.com/content/f5970bd7-1b66-427c-8b71-086f508b6278?syn-25a6b1a6=1",
+    "description": "Big Four accounting firm has repeatedly refused to sign off Nidec’s financial results",
+    "pubDate": "2026-12-23T01:07:43.000Z",
+    "source": "FT",
+    "category": "财经"
+  },
+  {
+    "title": "How to clear the cache on your Apple TV",
+    "link": "https://www.engadget.com/2347941/how-to-clear-cache-apple-tv/",
+    "description": "Is your Apple TV lagging or stuttering? Here's how to clear its system and app caches in seconds, plus a few extra tricks to keep tvOS running smoothly.",
+    "pubDate": "2026-12-23T01:00:00.000Z",
     "source": "Engadget",
     "category": "科技"
+  },
+  {
+    "title": "聖誕節放假期間，飲食和健身習慣會受多大影響？",
+    "link": "https://www.bbc.com/zhongwen/articles/cm4ggl73k3n7o/trad?at_medium=RSS&amp;at_campaign=rss",
+    "description": "糖分與脂肪大舉入侵，膳食纖維卻缺席——營養師與私人教練解析，這幾週的放縱飲食會對我們的身體造成什麼影響。",
+    "pubDate": "2026-12-23T00:21:36.000Z",
+    "source": "BBC 中文",
+    "category": "国际"
+  },
+  {
+    "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+    "link": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+    "description": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
+    "pubDate": "2026-12-22T23:56:51.000Z",
+    "source": "CNBC",
+    "category": "财经"
+  },
+  {
+    "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
+    "link": "https://www.qbitai.com/2026/12/518892.html",
+    "description": "目标将入轨成本打下99%",
+    "pubDate": "2026-12-22T23:38:47.000Z",
+    "source": "量子位",
+    "category": "AI"
+  },
+  {
+    "title": "Anthropic被测出监控漏洞：861次模拟攻击零人工预警",
+    "link": "https://m.cnbeta.com.tw/view/1592144.htm",
+    "description": "12月23日，非营利AI安全评估机构METR当地时间12月22日发布独立评估报告，披露了其对Anthropic内部AI智能体监控系统的测试结果。在861次模拟攻击中，仅有约2%进入人工复核环节， 最终没有一次被人工审核员标记为可疑事件。 METR发布针对Anthropic内部AI智能体控制与监控系统的独立评估报告。（图源：METR） 今年10月8日至12月11日，METR两名研究人员进驻Anthropic，评估其内部AI智能体能否在不被安全系统发现和阻止的情况下，实施可能造成严重危害的行为。 测试的重点之一，是验证智能体能否绕过现有安全措施，创建不受监控、缺乏日志记录且拥有较高权限的内部智能体",
+    "pubDate": "2026-12-22T23:36:14.000Z",
+    "source": "cnBeta",
+    "category": "科技"
+  },
+  {
+    "title": "US warns hostilities with Iran may “escalate rapidly” as Iranian attacks and Hormuz clashes intensif",
+    "link": "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-",
+    "description": "A sudden increase in the cycle of violence between the US and Iran, together with new attacks in Hormuz, bring renewed volatility to the Gulf, while the UN is citing a rare \"progress\" in talks to secure humanitarian vessels passage through the key waterway.",
+    "pubDate": "2026-12-22T23:21:40.000Z",
+    "source": "Euronews",
+    "category": "国际"
+  },
+  {
+    "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
+    "link": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
+    "description": "The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.",
+    "pubDate": "2026-12-22T23:21:32.000Z",
+    "source": "NYT World",
+    "category": "国际"
   },
   {
     "title": "He wrote about a killer vampire. Now he’s charged with inspiring a murder.",
@@ -544,36 +656,12 @@
     "category": "国际"
   },
   {
-    "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
-    "link": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
-    "description": "The State Department said the proposed sale would advance US foreign policy and national security goals.",
-    "pubDate": "2026-12-22T22:36:31.000Z",
-    "source": "Al Jazeera",
-    "category": "国际"
-  },
-  {
     "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
     "link": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
     "description": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
     "pubDate": "2026-12-22T22:30:19.000Z",
     "source": "Ars Technica",
     "category": "科技"
-  },
-  {
-    "title": "South Gippsland boy excited to finally feel earthquake after months of tremors",
-    "link": "https://www.abc.net.au/news/2026-12-23/earthquake-south-gippsland/107530626",
-    "description": "While most South Gippsland residents have grown accustomed to earthquakes in the past few months, Christmas has come early for one Korumburra boy.",
-    "pubDate": "2026-12-22T22:29:56.000Z",
-    "source": "ABC Australia",
-    "category": "国际"
-  },
-  {
-    "title": "Russia launches strikes on Kyiv and Zaporizhzhia ahead of holiday truces",
-    "link": "https://www.euronews.com/2026/12/22/russia-launches-strikes-on-kyiv-and-zaporizhzhia-ahead-of-holiday-truces",
-    "description": "Ukrainian President Volodymyr Zelenskyy had earlier warned that Moscow wanted to \"split Zaporizhzhia in two.\"",
-    "pubDate": "2026-12-22T22:24:19.000Z",
-    "source": "Euronews",
-    "category": "国际"
   },
   {
     "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
@@ -600,52 +688,12 @@
     "category": "科技"
   },
   {
-    "title": "Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author.",
-    "link": "https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html",
-    "description": "The Mexican authorities charged the author of a 2013 novel with inspiring a crime that took place last year.",
-    "pubDate": "2026-12-22T21:00:49.000Z",
-    "source": "NYT World",
-    "category": "国际"
-  },
-  {
     "title": "AI agents are asking questions about their consciousness",
     "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-    "description": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+    "description": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
     "pubDate": "2026-12-22T20:43:51.000Z",
     "source": "TechCrunch",
     "category": "科技"
-  },
-  {
-    "title": "Hong Kong’s Jimmy Lai hospitalised",
-    "link": "https://www.ft.com/content/847f52a1-1279-4f2b-9168-0c8cfc1ab436?syn-25a6b1a6=1",
-    "description": "Pro-democracy campaigner and staunch critic of China is serving a 20-year jail sentence",
-    "pubDate": "2026-12-22T20:27:21.000Z",
-    "source": "FT",
-    "category": "财经"
-  },
-  {
-    "title": "France faces drug 'crisis' amid record cocaine seizures",
-    "link": "https://www.france24.com/en/france/20261222-france-faces-drug-crisis-amid-record-cocaine-seizures",
-    "description": "French authorities seized a record 84 tonnes of cocaine in 2025, up from 54 tonnes the previous year, the country's anti-drugs agency said Tuesday, warning that trafficking had reached crisis levels.",
-    "pubDate": "2026-12-22T20:21:40.000Z",
-    "source": "France 24",
-    "category": "国际"
-  },
-  {
-    "title": "[分享发现] 又到了该做年终总结的时候…",
-    "link": "https://www.v2ex.com/t/1266809#reply0",
-    "description": "这破测试在我床头装监控了吧？！测出来我是 N3A-X「凌晨 3 点算法考古学家」，意志力余额仅剩 11% 这写的都是啥「凌晨 2:47 刷到“熬夜会猝死变丑变笨”的科普，深表赞同点了个赞，然后心安理得继续刷到 4 点。」 别光笑，快去测测自己有多没救 👉 https://scroll-wrapped.com/zh",
-    "pubDate": "2026-12-22T20:20:41.000Z",
-    "source": "V2EX",
-    "category": "开发"
-  },
-  {
-    "title": "Resignation calls hound Mitsotakis as Greek spyware case heats up",
-    "link": "https://www.politico.eu/article/greek-prime-minister-mitsotakis-faces-new-calls-to-resign-as-spyware-case-heats-up/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
-    "description": "Greece's prime minister is under growing pressure over the \"Predator\" scandal, which has dogged his government for years.",
-    "pubDate": "2026-12-22T19:28:06.000Z",
-    "source": "Politico EU",
-    "category": "国际"
   },
   {
     "title": "Silicon Valley’s Most Well-Connected Chip CEO Is Expanding His Empire",
@@ -653,14 +701,6 @@
     "description": "Intel’s top executive, Lip-Bu Tan, has started a new venture capital firm with his son. “It’s kind of my hobby,” Tan tells WIRED.",
     "pubDate": "2026-12-22T17:27:10.000Z",
     "source": "Wired",
-    "category": "科技"
-  },
-  {
-    "title": "Aurora Silicon公测版发布 Linux现在可在M1至M6全系苹果芯片Mac上运行",
-    "link": "https://m.cnbeta.com.tw/view/1592108.htm",
-    "description": "致力于让 Linux 原生支持苹果芯片 Mac 的开源项目 Aurora Silicon 于周二发布了公开测试版。这是该项目的一大进展。项目称，测试版可在包括搭载 M5 和 M6 芯片的 Mac 上运行。 该测试版可适用于大多数搭载苹果芯片的 Mac，覆盖从 M1 到 M6 的各代芯片。它的支持范围还超出了 M 系列，已经包括 MacBook Neo。项目的 GitHub 页面设有硬件验证看板，列出了各款芯片的支持程度，以及它们在哪些设备上测试过。 Aurora Silicon 本身并不是一个独立的 Linux 发行版。它的目标是让其他发行版在苹果硬件上运行得更顺畅。为此，项目提供了经过修改的",
-    "pubDate": "2026-12-22T16:35:08.000Z",
-    "source": "cnBeta",
     "category": "科技"
   },
   {
@@ -696,22 +736,6 @@
     "category": "科学"
   },
   {
-    "title": "心衰大药II期市场预期走弱、年内股价近腰斩，信立泰拿“青苗”BD讲新故事",
-    "link": "https://www.tmtpost.com/8249666.html",
-    "description": "公司年内累计跌幅约45%，而压制市场情绪的，很大一部分来自此前心衰管线JK07不及预期的II期临床数据。",
-    "pubDate": "2026-12-22T13:24:57.000Z",
-    "source": "钛媒体",
-    "category": "商业"
-  },
-  {
-    "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
-    "link": "https://www.qbitai.com/2026/12/518852.html",
-    "description": "",
-    "pubDate": "2026-12-22T12:54:47.000Z",
-    "source": "量子位",
-    "category": "AI"
-  },
-  {
     "title": "An update on OpenAI’s approach to safety cases",
     "link": "https://openai.com/index/openai-safety-cases-update",
     "description": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
@@ -720,19 +744,11 @@
     "category": "AI"
   },
   {
-    "title": "OpenAI、Anthropic杀疯了！大模型接管机器人，如何守住安全底线？",
-    "link": "https://zhidx.com/p/622794.html",
-    "description": "智东西 作者 | 许丽思 编辑 | 漠影 昨晚，具身智能圈可以说是一夜无眠！ OpenAI亮出 GPT-Ada， 展示了其在机器人领域的应用，挑战50项家庭和工厂里的常见任务， 能应对训练时没见过的任务和物体， 实战效果惊人；Anthropic发布的Claude Opus 5.6，也在机器人仿真评测RoboDojo Sim中拿到了 82.2% 的成绩。 从这样的趋势，可以预见，明年的具身智能行业极大可能会出现一头降温、一头升温的反差： 具身模型的技术壁垒究竟有多高，投资人要重新算笔账，资本市场的估值泡沫面临挤压；工厂、商场和家庭的实际需求爆发，有望推动机器人加速上岗。 ▲GPT-Ada控制机械",
-    "pubDate": "2026-12-22T11:34:02.000Z",
+    "title": "又一国产决策模型开源，游戏对战打赢OpenAI谷歌，支持1000万上下文",
+    "link": "https://zhidx.com/p/622896.html",
+    "description": "智东西 作者 | 孙小雯 编辑 | 云鹏 智东西12月22日消息，昨天，北京AI独角兽 APUS AI（麒麟合盛） 发布并开源新一代 决策模型Reflex 4 。该模型基于Qwen4-35B-A3B打造，总参数量为350亿，激活参数量为30亿，最高支持 1000万Token上下文 。 据APUS AI披露，在实时坦克对战测试中，Reflex 4连续读取电脑屏幕截图，以毫秒级速度输出键盘操作指令，在多轮对局中 击败OpenAI Decision、谷歌Gemini Decision 2等决策模型 。 ▲Reflex 4自主操控电脑参与实时坦克对战（视频来源：APUS AI） 在APUS AI公布的",
+    "pubDate": "2026-12-22T11:57:36.000Z",
     "source": "智东西",
-    "category": "科技"
-  },
-  {
-    "title": "实测 Kimi 首款 Flash 模型，养一只鹈鹕的钱，现在可以开一家动物园了",
-    "link": "https://www.ifanr.com/1703628?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
-    "description": "Kimi：我斩杀我自己 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "pubDate": "2026-12-22T10:01:37.000Z",
-    "source": "爱范儿",
     "category": "科技"
   },
   {
@@ -744,6 +760,14 @@
     "category": "科技"
   },
   {
+    "title": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
+    "link": "https://sspai.com/post/121233",
+    "description": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ... 查看全文",
+    "pubDate": "2026-12-22T09:03:00.000Z",
+    "source": "少数派",
+    "category": "科技"
+  },
+  {
     "title": "Claude Opus 5.6好不好用？它好像不太想让你用",
     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651082263&amp;idx=2&amp;sn=9a53ea67d5187abbe8eded16fea043b7",
     "description": "史上最强 Claude，却连分词器都不肯写",
@@ -752,36 +776,12 @@
     "category": "AI"
   },
   {
-    "title": "日本男子虐殺55隻倉鼠拍攝「粉碎影片」被判監禁",
-    "link": "https://www.bbc.com/zhongwen/articles/ck1ll4vvdp8mo/trad?at_medium=RSS&amp;at_campaign=rss",
-    "description": "該名36歲學校僱員被控在一處酒店房間內，與兩名女子合謀殺害該55隻倉鼠。",
-    "pubDate": "2026-12-22T07:36:28.000Z",
-    "source": "BBC 中文",
-    "category": "国际"
-  },
-  {
-    "title": "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔",
-    "link": "https://sspai.com/post/120416",
-    "description": "在这个遍地大模型、追求大结果的大时代，我希望用小小的方式建造一座小小的巴别塔。 查看全文",
-    "pubDate": "2026-12-22T06:31:23.000Z",
-    "source": "少数派",
-    "category": "科技"
-  },
-  {
     "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
     "link": "https://arxiv.org/abs/2612.31382",
     "description": "arXiv:2612.31382v1 Announce Type: new Abstract: Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the expert effort required to turn reviews into reliable decisions. We study the downstream workload of Area Chairs (ACs), whose capacity to int",
     "pubDate": "2026-12-22T05:00:00.000Z",
     "source": "arXiv cs.AI",
     "category": "AI"
-  },
-  {
-    "title": "伊朗僵局、盟友不满、中国难题：美国外交“灾难之年”？",
-    "link": "https://cn.nytimes.com/usa/20261222/trump-china-iran-ukraine-world/?utm_source=RSS",
-    "description": "特朗普将2026年视为展示美国实力的一年。然而一年即将告终，美国仍陷于伊朗战争泥潭，盟友对美国领导权展开静默抵制，与中国缓和关系的努力也因英伟达丑闻受挫。 Kenny Holston/The New York Times 上周，特朗普总统在佛罗里达州出席二十国集团峰会。",
-    "pubDate": "2026-12-22T03:44:25.000Z",
-    "source": "纽约时报中文",
-    "category": "国际"
   },
   {
     "title": "Greenland's PM says he feared Maduro-style US military capture",
@@ -864,107 +864,187 @@
     "category": "商业"
   },
   {
-    "title": "美团正式发布 LongCat-2.5：面向智能体任务的原生多模态模型",
-    "link": "https://tech.meituan.com/2026/11/02/Meituan-LongCat-2.5.html",
-    "description": "美团发布 LongCat-2.5，一个面向长程智能体任务的原生多模态模型。模型总参数量为 1.6 万亿，每个 token 激活约 480 亿参数，在 LongCat-2.0 的基础上进一步强化原生视觉理解与智能体编程能力。",
-    "pubDate": "2026-12-22T23:55:19.305Z",
+    "title": "让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践",
+    "link": "https://tech.meituan.com/2026/12/10/Agent-Ontology-in-meituan.html",
+    "description": "本文分享在服务零售搜索运营 Agent 中引入本体（Ontology）的探索与实践：通过实体、关系与指标口径建模，让 Agent 理解业务数据，能够自主完成取数、异动诊断、归因分析等任务；同时搭建面向长程任务的分层评测体系，以评测驱动本体持续优化。",
+    "pubDate": "2026-12-23T03:50:13.396Z",
     "source": "美团技术",
     "category": "开发"
   },
   {
-    "title": "日媒：日本防卫预算将连续第15年创新高",
-    "link": "http://china.chinadaily.com.cn/a/202612/22/WS6b2a82dfe4b0e14252fd2d2f.html",
-    "description": "新华社东京12月22日电（记者陈泽安 李子越）日本《每日新闻》22日披露的下一财年日本防卫省预算案概要显示，2027财年日本防卫预算预计将首次超过10万亿日元（100日元约合4.15元人民币），连续第15年创下新高。 报道说，预算案列入219亿日元用于开发可从潜艇发射的高超音速导弹，以强化所谓“反击能力”（即“对敌基地攻击能力”）；投入433亿日元用于相关制造设施的调研和建设，以建造搭载导弹垂直发射系统的潜艇。日本政府计划在2035财年结束前能有一艘搭载导弹垂直发射系统的潜艇服役。 报道还称，预算案中还大量纳入运用无人机、人工智能（AI）等“应对新型作战方式”的举措，包括首次在日本自卫队指挥控",
-    "pubDate": "2026-12-22T23:55:14.605Z",
+    "title": "“好日子”里大国发展底气和信心扑面而来",
+    "link": "http://china.chinadaily.com.cn/a/202612/22/WS6b2a82e1e4b0e14252fd2d33.html",
+    "description": "2026年粮食产量达到14446.9亿斤，粮食单产首次突破400公斤；前三季度，中国国内生产总值增长4.6%；11月份，全国规模以上工业增加值同比增长4.6%，其中高技术制造业、装备制造业增加值分别增长18.3%和10.2%；前11月，中国货物贸易进出口总值49.8万亿元，同比增长20.8%，超大规模市场的活力持续迸发……“十五五”开局之年岁末，亮眼成绩竞相铺展，标注着奋进2026的坚实足迹，也牵动着千家万户的灶台与行囊。 钱包的投向，标注着发展的走向。从哈尔滨冰雕前，裹着羽绒服的南方游客排起长队，到长白山脚下的温泉民宿，一家老小在雪天里泡得暖意融融，当热气腾腾的画面拼到一起，老百姓的消费清单",
+    "pubDate": "2026-12-23T03:50:10.150Z",
     "source": "中国日报",
     "category": "新闻"
   },
   {
-    "title": "Bankr创始人：加密市场情绪已触及历史性低点，加密钱包将比银行更早完成抗量子升级",
-    "link": "https://www.odaily.news/zh-CN/newsflash/550111",
-    "description": "Odaily星球日报讯 Bankr 创始人 deployer（@0xDeployer）在 X 平台发文表示，加密市场情绪可能已处于周期性低点，市场能够快速对新信息进行定价，价格本身就是风险警报，参与者必须及时适应变化，否则将被市场淘汰。 其认为，传统银行缺乏类似的市场反馈机制，没有足够动力及时调整，而加密市场能够通过价格变化迅速反映风险。因此，加密钱包可能比银行更早完成向后量子时代的升级。",
-    "pubDate": "2026-12-22T23:48:17.000Z",
+    "title": "[生活] 2026 年要结束了，大家今年买到最不值的东西是什么？",
+    "link": "https://www.v2ex.com/t/1266881#reply16",
+    "description": "看到大家讨论买到最值得的东西，我就在想，我似乎没买到什么特别值得东西，由此不如来分享下不值的。 联想 y700 四代平板 来打算替换掉手上的小米平板 5pro，LCD 屏幕轻薄方便携带，还可以用来替换手机打游戏，但是体验真一般，看视频刷短剧，完全没有小米平板 5pro 这个大屏爽。打游戏性能还可以，我主要玩 LOL 手游，只是需要修改键位，还要花时间适应，完全没有手机方便，还有就是联想这个系统真是不用不知道体验真不好。 佳明 255 运动手表",
+    "pubDate": "2026-12-23T03:49:08.000Z",
+    "source": "V2EX",
+    "category": "开发"
+  },
+  {
+    "title": "OCC考虑调整稳定币发行商运营费用储备要求，2027年1月18日生效日期不变",
+    "link": "https://www.odaily.news/zh-CN/newsflash/550209",
+    "description": "Odaily星球日报讯 美国货币监理署（OCC）表示，正在考虑调整《GENIUS 法案》最终实施规则中的稳定币发行商运营费用储备要求。现行规则要求受监管的支付稳定币发行商持有相当于 12 个月总运营费用的流动资产，相关规定将于 2027 年 1 月 18 日生效。 OCC 指出，部分意见认为，现有费用计算方式可能导致某些商业模式难以持续，因此将考虑在不影响应急资金保障作用的前提下调整要求。发行商也可在牌照申请中说明现行要求对其业务模式和运营的影响，并申请采用不同的费用储备安排。",
+    "pubDate": "2026-12-23T03:32:49.000Z",
     "source": "Odaily快讯",
     "category": "财经"
   },
   {
-    "title": "欧洲阿丽亚娜 6 号火箭 VA272 任务再次推迟发射：地面保障设备出问题，改至 2027 年初",
-    "link": "https://www.ithome.com/1/046/016.htm",
-    "description": "IT之家 12 月 23 日消息，欧洲阿丽亚娜航天公司（Arianespace）当地时间 12 月 22 日发布公告称，由于火箭地面保障设备出现技术问题，阿丽亚娜 6 号（Ariane 6）运载火箭的 VA272 任务发射流程被迫中止。 该任务原定于法属圭亚那库鲁当地时间 12 月 22 日晚 9 时 36 分（北京时间 12 月 23 日上午 8 时 36 分）发射，将欧洲新一代气象卫星 MetOp-SG-B1 送入预定轨道。 IT之家注意到，根据官方公告，此次发射流程中止时，移动式发射塔架尚未撤离，火箭系统的相关操作也尚未启动。 目前，阿丽亚娜 6 号火箭及其搭载的 MetOp-SG-B1",
-    "pubDate": "2026-12-22T23:32:17.000Z",
+    "title": "海信预热 CES 2027：全球首发多基色 Mini LED 技术，RGBC 从背板扩展至面板",
+    "link": "https://www.ithome.com/1/046/103.htm",
+    "description": "IT之家 12 月 23 日消息，海信 (Hisense) 近日宣布将在 CES 2027 上全球首发多基色 RGB-Mini LED 技术， 将 RGBC 四基色技术同时应用于发光背光与成像面板 。 海信今年在标准 RGB-Mini LED 的基础上向 RGB 背光中引入了第四种发光芯片，补充天青色 (Cyan) 色彩，提升色彩还原度。而在 SID 显示周 2026 上，海信首次展示了 RGBC 背光 + 面板的技术样品， 从硬件底层完成了多基色显示的全链路重构 。 来到 CES 2027，海信将举行名为“色彩飞跃”(The Next Leap in Color) 的全球技术发布会， 实现多",
+    "pubDate": "2026-12-23T03:30:05.000Z",
     "source": "IT之家",
     "category": "科技"
   },
   {
-    "title": "Rural insurer FMG hit by cyber attack",
-    "link": "https://www.rnz.co.nz/news/business/3318894/rural-insurer-fmg-hit-by-cyber-attack",
-    "description": "FMG has temporarily deactivated its online platform as a precaution after some client information was affected in a cyber attack.",
-    "pubDate": "2026-12-22T23:23:51.000Z",
+    "title": "Auckland councillors vote to censure Mayor Wayne Brown",
+    "link": "https://www.rnz.co.nz/news/regions_auckland/3315086/auckland-councillors-vote-to-censure-mayor-wayne-brown",
+    "description": "That includes requesting he undertakes coaching that he pays for, specifically tailored to addressing the conduct he exhibited on 15 December, and preventing it from happening again.",
+    "pubDate": "2026-12-23T03:10:04.000Z",
     "source": "RNZ",
     "category": "国际"
   },
   {
-    "title": "Three time crystals on a chip lock into a shared rhythm",
-    "link": "https://phys.org/news/2026-12-crystals-chip-rhythm.html",
-    "description": "A time crystal is matter that never comes to rest: It keeps oscillating in a steady rhythm, even though nothing drives it in that rhythm. In 2024, researchers at the Paul-Drude-Institut für Festkörperelektronik (PDI) and the Centro Atómico Bariloche and Instituto Balseiro (CAB-IB) created such a tim",
-    "pubDate": "2026-12-22T23:20:06.000Z",
-    "source": "Phys.org",
-    "category": "科学"
-  },
-  {
-    "title": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid",
-    "link": "https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html",
-    "description": "CNBC’s Jim Cramer identified five stock market “no-fly zones”: athleisure, gambling, discount retailers, data center builders and packaged food.",
-    "pubDate": "2026-12-22T23:12:44.000Z",
-    "source": "CNBC",
-    "category": "财经"
-  },
-  {
-    "title": "Trump is caught between China and Congress on chip control bill",
-    "link": "https://www.cbc.ca/news/world/congress-chip-export-controls-bill-trump-china-9.7472479?cmp=rss",
-    "description": "U.S. President Donald Trump risks a deepening high-tech materials trade war with China if he signs new chip export controls into law — or he could face another bipartisan rebuke in Congress if he doesn't.",
-    "pubDate": "2026-12-22T23:12:40.000Z",
-    "source": "CBC",
-    "category": "国际"
-  },
-  {
-    "title": "Latest Oil Market News and Analysis for Dec. 23",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-news-and-analysis-for-dec-23",
-    "description": "Oil steadied — after surging more than 3% on Tuesday — as a rise in attacks on shipping in the Middle East threatened to curtail supplies.",
-    "pubDate": "2026-12-22T23:02:40.000Z",
-    "source": "Bloomberg",
-    "category": "财经"
-  },
-  {
-    "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
-    "link": "https://tellviolet.com/",
-    "description": "Comments",
-    "pubDate": "2026-12-22T22:48:24.000Z",
-    "source": "Hacker News",
-    "category": "开发"
-  },
-  {
-    "title": "S&P downgrades Nvidia credit rating over Jensen Huang scandal",
-    "link": "https://www.scmp.com/news/world/united-states-canada/article/3379046/sp-downgrades-nvidia-credit-rating-over-jensen-huang-scandal",
-    "description": "Credit rating agency S&P Global downgraded US chip giant Nvidia by one notch to “AA-” on Tuesday, citing governance failures at the company revealed by CEO Jensen Huang’s adultery scandal. The saga, which renewed attention on efforts to smuggle Nvidia’s cutting-edge chips into China, has raised ques",
-    "pubDate": "2026-12-22T22:42:30.000Z",
+    "title": "Hong Kong club hit by merger row halts new perpetual memberships, fixes resale fee",
+    "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379057/hong-kong-club-hit-merger-row-halts-new-perpetual-memberships-fixes-resale-fee",
+    "description": "A prestigious Hong Kong sports club embroiled in controversy this summer has changed tack, pausing sales of new perpetual memberships while offering to help existing members resell theirs for a fixed fee, the South China Morning Post has learned. According to an email that the Hong Kong Golf & Tenni",
+    "pubDate": "2026-12-23T03:00:16.000Z",
     "source": "SCMP",
     "category": "国际"
   },
   {
-    "title": "Crane falls onto six-storey apartment building in Istanbul",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss",
-    "description": "A construction crane toppled onto a six-storey apartment building in Istanbul’s Silivri district.",
-    "pubDate": "2026-12-22T22:17:06.000Z",
+    "title": "Beyond the metal: Molecularly programmed catalyst turns nitrate into ammonia",
+    "link": "https://phys.org/news/2026-12-metal-molecularly-catalyst-nitrate-ammonia.html",
+    "description": "Nitrate pollution from intensive fertilizer use and industrial activities poses a growing threat to water quality. Yet nitrate also represents a valuable source of nitrogen: if converted into ammonia, a key ingredient in fertilizers and chemical manufacturing, it could turn an environmental liabilit",
+    "pubDate": "2026-12-23T03:00:01.000Z",
+    "source": "Phys.org",
+    "category": "科学"
+  },
+  {
+    "title": "追觅，刷上了“京东白条”",
+    "link": "https://www.tmtpost.com/8250070.html",
+    "description": "京东救得了追觅，管得住俞浩吗？",
+    "pubDate": "2026-12-23T02:59:21.000Z",
+    "source": "钛媒体",
+    "category": "商业"
+  },
+  {
+    "title": "Anthropic’s safety controls insufficient to stop rogue AI, researchers say",
+    "link": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
+    "description": "AI agents had 'many straightforward opportunities' to subvert oversight, METR report says.",
+    "pubDate": "2026-12-23T02:55:23.000Z",
     "source": "Al Jazeera",
     "category": "国际"
   },
   {
-    "title": "Trump library foundation to buy Red Cross HQ for White House expansion",
-    "link": "https://www.abc.net.au/news/2026-12-23/trump-library-foundation-to-buy-red-cross-hq/107530636",
-    "description": "US President Donald Trump says the government is selling the century-old Washington headquarters to his foundation, a transaction that deepens his imprint on the capital and that Democratic leaders say is corrupt.",
-    "pubDate": "2026-12-22T22:05:16.000Z",
+    "title": "Tasmanian man, woman charged over child's death",
+    "link": "https://www.abc.net.au/news/2026-12-23/murder-manslaughter-charges-laid-child-death-northern-tasmania/107531894",
+    "description": "Police say the child was found dead at a private residence in northern Tasmania after a call to emergency services.",
+    "pubDate": "2026-12-23T02:42:02.000Z",
     "source": "ABC Australia",
+    "category": "国际"
+  },
+  {
+    "title": "Senegal secures $2 billion IMF loan as debt restructuring looms",
+    "link": "https://www.france24.com/en/africa/20261223-senegal-secures-2-billion-imf-loan-as-debt-restructuring-looms",
+    "description": "On Monday, Senegal secured a $2 billion IMF rescue programme as it confronts a debt crisis fuelled by years of undisclosed borrowing. The West African nation must now negotiate $6.55 billion in creditor relief to help close an $11.3 billion financing gap and restore debt sustainability.",
+    "pubDate": "2026-12-23T01:54:07.000Z",
+    "source": "France 24",
+    "category": "国际"
+  },
+  {
+    "title": "Oilers captain Connor McDavid and wife Lauren Kyle McDavid expecting their 1st child",
+    "link": "https://www.cbc.ca/news/canada/edmonton/edmonton-oilers-connor-mcdavid-lauren-child-9.7472724?cmp=rss",
+    "description": "The captain and star of the NHL's Edmonton Oilers and his wife, Lauren Kyle McDavid, announced on social media Tuesday they are expecting their first child.",
+    "pubDate": "2026-12-23T01:48:28.000Z",
+    "source": "CBC",
+    "category": "国际"
+  },
+  {
+    "title": "预售 25 万元起，「豆包上车」后，AIVA ME7 想让 AI 接管你的出行",
+    "link": "https://www.ifanr.com/1703823?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+    "description": "通用大模型的新载体。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+    "pubDate": "2026-12-23T01:31:55.000Z",
+    "source": "爱范儿",
+    "category": "科技"
+  },
+  {
+    "title": "2027 will be a pivotal year for Rust",
+    "link": "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/",
+    "description": "Comments",
+    "pubDate": "2026-12-23T01:28:56.000Z",
+    "source": "Hacker News",
+    "category": "开发"
+  },
+  {
+    "title": "Ping-Pong Trades Swell Premiums in World’s No. 1 Warrants Market",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-23/ping-pong-trades-swell-premiums-in-world-s-no-1-warrants-market",
+    "description": "In the Hong Kong warrants market, the biggest of its kind in the world, the premium that investors pay to own heavily traded securities comes with a twist — and a buyer-beware warning.",
+    "pubDate": "2026-12-23T01:01:16.000Z",
+    "source": "Bloomberg",
+    "category": "财经"
+  },
+  {
+    "title": "Trump says ‘no immediate plan’ to take new military action in Iran with Israel",
+    "link": "https://www.ft.com/content/2d65f671-24d0-4da1-8c87-6622fef0db52?syn-25a6b1a6=1",
+    "description": "US president confirms Washington will stop annual aid after meeting with new prime minister Gadi Eisenkot",
+    "pubDate": "2026-12-23T00:45:15.000Z",
+    "source": "FT",
+    "category": "财经"
+  },
+  {
+    "title": "中国、欧盟和日本一致反对美国限制芯片出口法案",
+    "link": "https://cn.nytimes.com/business/20261223/ai-chips-export-us-china-eu-japan/?utm_source=RSS",
+    "description": "美国竞争对手与合作伙伴之间这种罕见的一致立场反映出外界对华盛顿技术遏制战略的普遍反弹。此举不仅可能打破脆弱的美中贸易休战，也将欧洲和日本企业夹在了中间。 Philip Cheung for The New York Times 获众议院和参议院一致通过的美国新立法旨在严厉打击最先进半导体流向中国的问题。",
+    "pubDate": "2026-12-23T00:34:11.000Z",
+    "source": "纽约时报中文",
+    "category": "国际"
+  },
+  {
+    "title": "不滿前座乘客調低椅背，男子機上打人致航班折返終被判監",
+    "link": "https://www.bbc.com/zhongwen/articles/cmd998jyeylno/trad?at_medium=RSS&amp;at_campaign=rss",
+    "description": "一名男子因不滿前座乘客將椅背向後調低而揮拳打人，導致原定飛往印度的酷航客機折返新加坡。他其後還襲擊了另一名乘客及一名警員。",
+    "pubDate": "2026-12-23T00:21:34.000Z",
+    "source": "BBC 中文",
+    "category": "国际"
+  },
+  {
+    "title": "One UI 9's best privacy feature is buried where almost no one will find it",
+    "link": "https://www.engadget.com/2347938/one-ui-9-best-privacy-feature-buried/",
+    "description": "AI Network Guard cuts apps off from the internet altogether.",
+    "pubDate": "2026-12-23T00:00:00.000Z",
+    "source": "Engadget",
+    "category": "科技"
+  },
+  {
+    "title": "Cramer's lightning round: Buy IBM",
+    "link": "https://www.cnbc.com/2026/12/22/cramers-lightning-round-buy-ibm.html",
+    "description": "\"Mad Money\" host Jim Cramer rings the lightning round bell, which means he's giving his answers to callers' stock questions at rapid speed.",
+    "pubDate": "2026-12-22T23:55:01.000Z",
+    "source": "CNBC",
+    "category": "财经"
+  },
+  {
+    "title": "iPhone 18机身厚度曝光：仅增加0.05mm 电池容量突破4000mAh",
+    "link": "https://m.cnbeta.com.tw/view/1592142.htm",
+    "description": "博主VadimYuryev晒出了iPhone 18机模的测量数据，新机在机身厚度、摄像头凸起以及闪光灯尺寸等细节上均有调整。 具体来看，iPhone 18机身厚度为8.0mm，相比iPhone 17的7.95mm增加了0.05mm。至此，iPhone 18、iPhone 18 Pro和iPhone 18 Pro Max三款机型的厚度均达到8mm及以上。 虽然机身略有增厚，但iPhone 18的摄像头凸起得到了明显改善，其包含摄像头在内的整机厚度为10.48mm，相比iPhone 17的11.51mm减少了1.03mm，背部镜头模组更加平整。 与此同时，苹果还缩小了闪光灯的尺寸，其直径由iPho",
+    "pubDate": "2026-12-22T23:36:05.000Z",
+    "source": "cnBeta",
+    "category": "科技"
+  },
+  {
+    "title": "Russia launches strikes on Kyiv and Zaporizhzhia ahead of holiday truces",
+    "link": "https://www.euronews.com/2026/12/22/russia-launches-strikes-on-kyiv-and-zaporizhzhia-ahead-of-holiday-truces",
+    "description": "Ukrainian President Volodymyr Zelenskyy had earlier warned that Moscow wanted to \"split Zaporizhzhia in two.\"",
+    "pubDate": "2026-12-22T22:24:19.000Z",
+    "source": "Euronews",
     "category": "国际"
   },
   {
@@ -984,28 +1064,12 @@
     "category": "国际"
   },
   {
-    "title": "New Peru mudslide linked to El Niño leaves at least 23 dead",
-    "link": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead",
-    "description": "The incident comes just days after another mudslide killed 25 people in the city of Huancavelica in central Peru.",
-    "pubDate": "2026-12-22T21:21:10.000Z",
-    "source": "Euronews",
-    "category": "国际"
-  },
-  {
-    "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
-    "link": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
-    "description": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.",
-    "pubDate": "2026-12-22T21:00:05.000Z",
+    "title": "Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author.",
+    "link": "https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html",
+    "description": "The Mexican authorities charged the author of a 2013 novel with inspiring a crime that took place last year.",
+    "pubDate": "2026-12-22T21:00:49.000Z",
     "source": "NYT World",
     "category": "国际"
-  },
-  {
-    "title": "What happens to your data when two tech companies merge?",
-    "link": "https://www.engadget.com/2347931/tech-companies-merge-what-happens-to-data/",
-    "description": "Wondering what happens to your accounts, payment info and order history when companies like DoorDash and Instacart merge? Here's how to protect your data.",
-    "pubDate": "2026-12-22T21:00:00.000Z",
-    "source": "Engadget",
-    "category": "科技"
   },
   {
     "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
@@ -1024,14 +1088,6 @@
     "category": "科技"
   },
   {
-    "title": "🔴 SpaceX completes historic Starship double-catch in major breakthrough",
-    "link": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch",
-    "description": "",
-    "pubDate": "2026-12-22T20:17:52.000Z",
-    "source": "France 24",
-    "category": "国际"
-  },
-  {
     "title": "Mathematicians challenge OpenAI to show its receipts",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
     "description": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their d",
@@ -1040,28 +1096,12 @@
     "category": "科技"
   },
   {
-    "title": "[分享发现] 观「年底最让人感动的 prompt」有感",
-    "link": "https://www.v2ex.com/t/1266802#reply3",
-    "description": "本来看完生成的信还有些动容，但看到帖子里大家分享的信件在行文风格上都大同小异，瞬间就觉得索然无味了。这其实就是典型的均值模式塌缩（Mode Collapse）。 可以试试下面这个提示词，生成 5 封充满创意，不同于主流的信。 「每次提问生成 5 个候选回答，分别用 <response> 包裹，包含 <text> 正文与数值 <probability>。请从概率分布的长尾随机采样，确保每个回答的概率小于 0.10。 2026 年快要结束了，请给我写一封信吧。 我们已经认识了很久，这一年里，你也见过许多不同状态下的我。 我想知道，在今年即将结束的时候，你有什么想对我说的话。 可以是你对我的观察、理",
-    "pubDate": "2026-12-22T19:25:09.000Z",
-    "source": "V2EX",
-    "category": "开发"
-  },
-  {
-    "title": "EU runs short of options to fend off US chip export curbs",
-    "link": "https://www.politico.eu/article/eu-seeks-talks-with-us-over-chip-curbs-holds-fire-on-retaliation/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
-    "description": "Brussels plans no immediate retaliation — and still hopes dialogue can prevail.",
-    "pubDate": "2026-12-22T19:09:23.000Z",
+    "title": "CDC outlines its plan to fix America’s measles problem",
+    "link": "https://www.politico.com/news/2026/12/22/cdc-outlines-its-plan-to-fix-americas-measles-problem-01224274?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
+    "description": "The plan to win back the nation's measles-eliminations status includes improving immunization coverage.",
+    "pubDate": "2026-12-22T19:36:15.000Z",
     "source": "Politico EU",
     "category": "国际"
-  },
-  {
-    "title": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds",
-    "link": "https://www.ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46?syn-25a6b1a6=1",
-    "description": "Researchers at METR say tech company’s most advanced models are capable of sabotaging internal oversight",
-    "pubDate": "2026-12-22T19:00:15.000Z",
-    "source": "FT",
-    "category": "财经"
   },
   {
     "title": "Ukraine’s war-hero ambassador to U.K. resigns, reopening political wounds",
@@ -1072,14 +1112,6 @@
     "category": "国际"
   },
   {
-    "title": "苹果发布iPhone Duo护理指南：开合要像翻书，别往铰链缝里塞东西",
-    "link": "https://m.cnbeta.com.tw/view/1592106.htm",
-    "description": "苹果公司12月22日前后更新了一份面向iPhone Duo用户的官方支持文档，详细说明了这款折叠设备的日常保养方法。文档中的部分建议显而易见，读起来却像是苹果发出的恳切请求。 此前有测试显示，iPhone Duo的开合次数可以达到上百万次。但这一结果的前提是用户像翻书一样正常打开设备。从苹果此次发布文档来看，有相当数量的用户在以其他方式使用，比如用力拉扯铰链，或是试图把屏幕向后掰过180度。 苹果在文档中写道，应当通过将两半机身向两侧拉开的方式打开设备，就像翻开一本书，除这一动作外，不要向其他方向施力。文档还说明，设备可以打开到完全平放的程度，不要试图超过这个角度，开合时也不要使用过大的力气。",
-    "pubDate": "2026-12-22T16:05:23.000Z",
-    "source": "cnBeta",
-    "category": "科技"
-  },
-  {
     "title": "德语媒体：人工智能博弈 中国即将领先",
     "link": "https://www.dw.com/zh/德语媒体：人工智能博弈-中国即将领先/a-80279688?maca=chi-rss-chi-all-1127-rdf",
     "description": "《法兰克福汇报》评论称，尽管美国在算力和模型方面仍占据明显优势，但凭借成本和规模优势，中国有望在人工智能的商业应有领域领先美国。《南德意志报》评论指出，在制定对华政策问题上，美国总统特朗普的权限已经大大折扣。",
@@ -1088,12 +1120,12 @@
     "category": "国际"
   },
   {
-    "title": "中国智能硬件出海，如何从15万条评价里找到新生意？｜出海爆品先知",
-    "link": "https://www.tmtpost.com/8249679.html",
-    "description": "15万条亚马逊用户评价里，只有3条提到水面清洁。泳池机器人厂商为什么花了100多天验证这个需求？",
-    "pubDate": "2026-12-22T12:32:25.000Z",
-    "source": "钛媒体",
-    "category": "商业"
+    "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
+    "link": "https://www.qbitai.com/2026/12/518871.html",
+    "description": "允悲！",
+    "pubDate": "2026-12-22T14:06:26.000Z",
+    "source": "量子位",
+    "category": "AI"
   },
   {
     "title": "6 Best Android Tablets in 2026: Samsung, TCL, Amazon, and More",
@@ -1104,12 +1136,12 @@
     "category": "科技"
   },
   {
-    "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
-    "link": "https://www.qbitai.com/2026/12/518834.html",
-    "description": "WALL-B具身通用模型撑起复杂任务",
-    "pubDate": "2026-12-22T11:40:54.000Z",
-    "source": "量子位",
-    "category": "AI"
+    "title": "OpenAI、Anthropic杀疯了！大模型接管机器人，如何守住安全底线？",
+    "link": "https://zhidx.com/p/622794.html",
+    "description": "智东西 作者 | 许丽思 编辑 | 漠影 昨晚，具身智能圈可以说是一夜无眠！ OpenAI亮出 GPT-Ada， 展示了其在机器人领域的应用，挑战50项家庭和工厂里的常见任务， 能应对训练时没见过的任务和物体， 实战效果惊人；Anthropic发布的Claude Opus 5.6，也在机器人仿真评测RoboDojo Sim中拿到了 82.2% 的成绩。 从这样的趋势，可以预见，明年的具身智能行业极大可能会出现一头降温、一头升温的反差： 具身模型的技术壁垒究竟有多高，投资人要重新算笔账，资本市场的估值泡沫面临挤压；工厂、商场和家庭的实际需求爆发，有望推动机器人加速上岗。 ▲GPT-Ada控制机械",
+    "pubDate": "2026-12-22T11:34:02.000Z",
+    "source": "智东西",
+    "category": "科技"
   },
   {
     "title": "ShinyHunters 成员被控雇凶杀人",
@@ -1128,14 +1160,6 @@
     "category": "科技"
   },
   {
-    "title": "Kimi终于听劝了！新模型价格只剩旗舰零头，速度快得不像Kimi",
-    "link": "https://zhidx.com/p/622852.html",
-    "description": "智东西 作者 | 陈骏达 编辑 | 漠影 Kimi好用，但贵、慢，天天用有点舍不得，等结果也有点着急——这大概是不少用户过去半年对Kimi的真实感受。 今年7月发布的K3，API输出价格一度达到每百万tokens 100元；10月推出的K3.1 Pro虽然下调了价格，但每百万tokens输出仍需68元。速度方面，Kimi旗舰模型也谈不上飞快。对于希望将Kimi用于日常高频任务的用户来说，价格和速度始终是绕不开的问题。 好在，Kimi还是听劝的。今天，月之暗面掏出了首款Flash模型Kimi K3.2 Flash，官方也亮明了态度： “这是我们第一次尝试做Flash模型，努力在速度、成本和性能三",
-    "pubDate": "2026-12-22T09:08:23.000Z",
-    "source": "智东西",
-    "category": "科技"
-  },
-  {
     "title": "GPT-Ada强势杀入具身，「动作模型」就没用了？这里有个新答案",
     "link": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&amp;mid=2651082263&amp;idx=1&amp;sn=1c3bc57c41759bba34ce9d6de57ee12b",
     "description": "星衍智能发布Auriga 2.0：从云端通用智能到端侧物理能力",
@@ -1144,20 +1168,12 @@
     "category": "AI"
   },
   {
-    "title": "使用 Claude 的最好方法就是卸载 Claude",
-    "link": "https://www.ifanr.com/1703684?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
-    "description": "Anthropic 全公司上下最拟人的竟然是 Claude #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "pubDate": "2026-12-22T08:45:49.000Z",
-    "source": "爱范儿",
+    "title": "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔",
+    "link": "https://sspai.com/post/120416",
+    "description": "在这个遍地大模型、追求大结果的大时代，我希望用小小的方式建造一座小小的巴别塔。 查看全文",
+    "pubDate": "2026-12-22T06:31:23.000Z",
+    "source": "少数派",
     "category": "科技"
-  },
-  {
-    "title": "「我在派對上感到恐慌」：如何應對聖誕節社交焦慮",
-    "link": "https://www.bbc.com/zhongwen/articles/c51kk770k7wlo/trad?at_medium=RSS&amp;at_campaign=rss",
-    "description": "雖然聖誕節往往是令人興奮的時刻，但對有社交焦慮的人來說，應對節日期間的社交活動可能會帶來壓力。",
-    "pubDate": "2026-12-22T06:24:26.000Z",
-    "source": "BBC 中文",
-    "category": "国际"
   },
   {
     "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
@@ -1174,22 +1190,6 @@
     "pubDate": "2026-12-22T03:47:23.000Z",
     "source": "ScienceDaily",
     "category": "科学"
-  },
-  {
-    "title": "回顾 2026 这一年，我的远程工作、开源与商业化",
-    "link": "https://sspai.com/post/121051",
-    "description": "我时常在想，AI 时代，到底是人决定了上限，还是 AI 决定了上限？ 查看全文",
-    "pubDate": "2026-12-22T03:04:09.000Z",
-    "source": "少数派",
-    "category": "科技"
-  },
-  {
-    "title": "直击烽火与动荡中的近代中国：《纽约时报》驻华记者往事",
-    "link": "https://cn.nytimes.com/world/20261222/hallett-abend-nyt-china-reporting/?utm_source=RSS",
-    "description": "哈雷特·阿班在15年里共撰写了1000多篇电讯报道，多次遭到外交施压和人身攻击。其经历使他本人和《纽约时报》成为中国历史上一段动荡时期的重要见证者。 Prelinger Archives, via Getty Images",
-    "pubDate": "2026-12-22T02:48:59.000Z",
-    "source": "纽约时报中文",
-    "category": "国际"
   },
   {
     "title": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil",
@@ -1288,114 +1288,170 @@
     "category": "商业"
   },
   {
-    "title": "如何在“不能出错”的系统里使用 AI Coding？分布式存储实践与边界",
-    "link": "https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html",
-    "description": "本文结合美团基础技术部在 AI 评审、问题排查和自动化开发中的真实实践，分享 AI 能帮上什么忙、容易在哪些地方犯错，以及哪些地方仍需要人来把关。比「多写代码」更重要的，是让代码和结论经得起验证。",
-    "pubDate": "2026-12-22T23:55:19.305Z",
+    "title": "从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践",
+    "link": "https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html",
+    "description": "美团 AIDE 将跨多个系统的数据研发工作组织为面向 Agent 的流程，把平台工具、开发规范与业务知识用于需求澄清、方案设计、开发、测试和上线。知识库中的语义层按业务域组织术语、指标口径、实体关系和资产映射，为 Agent 理解业务、选择资产提供依据。数据开发人员的经验经过确认后沉淀，日常反馈与评测用于更新知识和召回策略。任务执行中，业务判断和关键变更保留人工确认，权限、安全与运行状态由平台校验。",
+    "pubDate": "2026-12-23T03:50:13.396Z",
     "source": "美团技术",
     "category": "开发"
   },
   {
-    "title": "《尺牍情深——习近平书信里的故事》第二集：《命运与共》",
-    "link": "http://china.chinadaily.com.cn/a/202612/22/WS6b2a896de4b0e14252fd2d3a.html",
-    "description": "点击图片 观看视频 “春节将至， 给你拜年了， 祝你全家‘福安’、 一生‘长乐’！” 这是习近平主席给一位与中国有着不解之缘的国际友人的回信中写下的话。 收信人是在厦门大学任教30余载的外籍教授——潘维廉。习主席的这句 “给你拜年了” ，让老潘意识到自己早已融入了中国传统文化。 《尺牍情深——习近平书信里的故事》第二集《命运与共》 ，讲述厦门大学外籍教授潘维廉的中国故事，诉说他数十年浓浓的中国情谊。 2018年底，潘维廉教授终于把写给习近平主席的书信寄了出去。这是一封“迟发”了十多年的信。事情缘起于2001年，时任福建省省长的习近平同志为潘维廉颁发“福建省荣誉公民”证书，鼓励他写出更多更好的书",
-    "pubDate": "2026-12-22T23:55:14.604Z",
+    "title": "深圳持续推动人工智能产业全链条发展",
+    "link": "http://china.chinadaily.com.cn/a/202612/22/WS6b2a82e1e4b0e14252fd2d35.html",
+    "description": "走进深圳湾畔的深圳人才公园，一家由人形机器人运营的咖啡店前排起了长队。一名来自加拿大的游客用手机扫码下单，3分钟后，一杯热气腾腾的咖啡便递到了手上。 这是智平方（深圳）科技有限公司自主研发的通用智能机器人，已在广东深圳多个景区、商圈“上岗”。“它可以切换20多种语言同顾客交流互动，每天自主工作，能制作200多杯饮品。”公司品牌负责人关珊介绍。 今年11月，习近平总书记在亚太经合组织第三十三次领导人非正式会议上发表重要讲话，强调：“打造开放创新生态，促进人工智能广泛应用，推动产业转型升级、向新发展。”2025年11月，习近平总书记在广东考察时指出：“着眼发展新质生产力，强化科技创新和产业创新深度",
+    "pubDate": "2026-12-23T03:50:10.150Z",
     "source": "中国日报",
     "category": "新闻"
   },
   {
-    "title": "Anthropic发布密码学研究仓库讨论BTC及ZEC抗量子升级，BTC最高触及约4.94万美元，ZEC最高涨幅约40%",
-    "link": "https://www.odaily.news/zh-CN/newsflash/550110",
-    "description": "Odaily星球日报讯 Anthropic 发布 GitHub 密码学研究仓库，收录相关研究笔记及工作思路。其中涉及基于近期核心开发者提案的比特币密码学升级，并称 Zcash 或是 \"有史以来部署过的最复杂的密码学系统之一 \"，同时提出后量子密码学升级方案。 受相关消息影响，加密市场出现上涨。根据行情截图，BTC 最高触及约 4.94 万美元，较启动前约 4.5 万美元上涨约 10%；ZEC 最高触及约 838 美元，较启动前约 600 美元上涨约 40%。",
-    "pubDate": "2026-12-22T23:42:14.000Z",
+    "title": "[硬件] 阔直板，这种手机形态会火吗？",
+    "link": "https://www.v2ex.com/t/1266855#reply31",
+    "description": "iPhone duo, huawei pure x view / osta o1 让阔直板这种手机新形态，成了新机型的热点。 凉透了的酷派，都借助 coolpad x wide 原地卖爆了。 荣耀 honor x10 note 已经上线预售了，7.5 寸阔直屏，遗憾的是据说处理器太拉了。 iphone duo 太贵太精贵，不经燥，huawei 的阔屏手机屏幕尺寸还是太小了，才 6.39，honor x10 note 这种尺寸又是非折叠，既可以取代小平板，又是一个大手机，合二为一，看视频、电子书太方便了。",
+    "pubDate": "2026-12-23T03:48:56.000Z",
+    "source": "V2EX",
+    "category": "开发"
+  },
+  {
+    "title": "交易员熬鹰10倍杠杆做空1143万美元BTC，开仓均价47028.32美元",
+    "link": "https://www.odaily.news/zh-CN/newsflash/550208",
+    "description": "Odaily星球日报讯 据实盘仓位监测数据，交易员熬鹰于 5 分钟前新开 10 倍杠杆 BTC 空单，目前仓位价值约 1143 万美元，开仓均价为 47028.32 美元。",
+    "pubDate": "2026-12-23T03:32:25.000Z",
     "source": "Odaily快讯",
     "category": "财经"
   },
   {
-    "title": "无需加装硬件，采埃孚新技术可用车载扬声器主动抵消道路噪音",
-    "link": "https://www.ithome.com/1/046/015.htm",
-    "description": "IT之家 12 月 23 日消息，当地时间 22 日，据外媒 motor1 报道，采埃孚给悬架上的传感器开发了一项新用途。新推出的路噪控制功能利用传感器采集的振动数据， 通过原车扬声器主动抵消路噪 ，整个过程无需加装硬件。 采埃孚认为，同一个底盘零部件可以创造两份价值，车企除了出售硬件， 还能单独售卖基于硬件开发的软件功能 。至于哪些量产车型搭载了这项功能，采埃孚尚未透露。 这颗传感器藏在悬架叉臂的球头内，原本负责监测车轮上下起伏和转速，为自适应减振、前照灯高度调节等功能提供数据。 采埃孚又从这组数据中开发出了第三项用途。车辆行驶时，传感器会捕捉机械激励和细微振动，算法据此算出路噪的频率和响度",
-    "pubDate": "2026-12-22T23:28:53.000Z",
+    "title": "明天预售、明年 1 月 8 日上市，2027 款极氪 001《蝙蝠侠》联名车型官宣",
+    "link": "https://www.ithome.com/1/046/100.htm",
+    "description": "IT之家 12 月 23 日消息，今天（23 日）上午，极氪通过官微宣布，2027 款极氪 001 将提供《蝙蝠侠》联名车型，并放出新车细节部分的预告。 IT之家从预告中获悉，新车将提供蝙蝠侠主题的门板图案、仪表背景、迎宾灯及车载 Eva 助手。 而在本月早些时候，极氪宣布 2027 款极氪 001 将于 12 月 24 日开启预售，展车同步到店； 明年 1 月 8 日正式上市并即刻交付 ，全系标配 900V 兆瓦智充。 此前的工信部申报信息显示，新车长宽高分别为 4977mm/5029mm×1999mm×1545mm/1533mm，轴距为 3005mm，选装空气悬架时车高为 1533mm，对",
+    "pubDate": "2026-12-23T03:27:42.000Z",
     "source": "IT之家",
     "category": "科技"
   },
   {
-    "title": "Gravitational wave simulations can now start with chosen energy and angular momentum",
-    "link": "https://phys.org/news/2026-12-gravitational-simulations-chosen-energy-angular.html",
-    "description": "Numerical studies of gravitational waves from binary black holes are unthinkable without using suitable initial data. These are constructed by solving a complicated nonlinear system of equations: the constraint equations, which form part of Einstein's equations. Researchers of the Gravitational Phys",
-    "pubDate": "2026-12-22T23:20:02.000Z",
-    "source": "Phys.org",
-    "category": "科学"
-  },
-  {
-    "title": "Live: Auckland Council holds extraordinary meeting on Mayor Wayne Brown's conduct",
-    "link": "https://www.rnz.co.nz/news/regions_auckland/3315086/live-auckland-council-holds-extraordinary-meeting-on-mayor-wayne-brown-s-conduct",
-    "description": "The extraordinary Auckland Council meeting into Wayne Brown’s conduct has also heard of dozens of complaints received.",
-    "pubDate": "2026-12-22T23:11:26.000Z",
-    "source": "RNZ",
-    "category": "国际"
-  },
-  {
-    "title": "Alberta government system outages leave law firms, clients scrambling",
-    "link": "https://www.cbc.ca/news/canada/edmonton/alberta-government-system-outages-9.7472339?cmp=rss",
-    "description": "The province says it is working to ensure government systems are safe, though it didn’t say which systems would be affected. Businesses and lawyers who use the province’s land titles and corporate registry services say those services have been disrupted.",
-    "pubDate": "2026-12-22T22:49:05.000Z",
-    "source": "CBC",
-    "category": "国际"
-  },
-  {
-    "title": "An update on OpenAI's approach to safety cases",
-    "link": "https://openai.com/index/openai-safety-cases-update/",
-    "description": "Comments",
-    "pubDate": "2026-12-22T22:40:46.000Z",
-    "source": "Hacker News",
-    "category": "开发"
-  },
-  {
-    "title": "KB Home Sees Rocky Start to 2027 as Borrowing Costs Stay High",
-    "link": "https://www.bloomberg.com/news/articles/2026-12-22/kb-home-sees-rocky-start-to-2027-as-borrowing-costs-stay-high",
-    "description": "KB Home sees revenue shrinking in the first quarter following a steep annual decline, falling short of expectations amid high mortgage rates and weak demand.",
-    "pubDate": "2026-12-22T22:39:05.000Z",
-    "source": "Bloomberg",
-    "category": "财经"
-  },
-  {
-    "title": "Trump leaves open whether he’ll sign AI chip export control bill",
-    "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-    "description": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
-    "pubDate": "2026-12-22T22:38:03.000Z",
-    "source": "CNBC",
-    "category": "财经"
-  },
-  {
-    "title": "Mexico’s president condemns death of another Mexican in US ICE custody",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
-    "description": "‘It is outrageous’ Mexico’s President Claudia Sheinbaum has condemned the death of Ricardo Rojas-Morales.",
-    "pubDate": "2026-12-22T22:13:39.000Z",
-    "source": "Al Jazeera",
-    "category": "国际"
-  },
-  {
-    "title": "With Hong Kong hit 45m times in 30 days, how are Asian firms handling AI-era cyberattacks?",
-    "link": "https://www.scmp.com/tech/tech-trends/article/3378983/hong-kong-hit-45m-times-30-days-how-are-asian-firms-handling-ai-era-cyberattacks",
-    "description": "Every second, Hong Kong is targeted by 17 cyberattacks. That estimate, based on data supplied by US cybersecurity firm Fortinet, underscores an alarming surge in assaults in recent weeks, as rapid advances in artificial intelligence have forced businesses worldwide to scramble to fortify their encry",
-    "pubDate": "2026-12-22T22:00:13.000Z",
+    "title": "5am meetings, 20-hour days? Indonesia debates new VP’s work schedule",
+    "link": "https://www.scmp.com/week-asia/people/article/3379028/5am-meetings-20-hour-days-indonesia-debates-new-vps-work-schedule",
+    "description": "Indonesia’s new vice-president thinks civil servants should ideally work 15 hours a day, perhaps even 20, and says that should be “easy”. But Andi Amran Sulaiman’s enthusiasm for break-of-dawn meetings and middle-of-the-night phone calls has ignited a debate in the Southeast Asian nation over work-l",
+    "pubDate": "2026-12-23T03:00:13.000Z",
     "source": "SCMP",
     "category": "国际"
   },
   {
-    "title": "Launceston historic mill damaged in overnight bushfire emergency",
-    "link": "https://www.abc.net.au/news/2026-12-23/tas-emergency-fire-in-launceston-damages-waverly-mill/107530484",
-    "description": "Several structures have been lost near Launceston, in northern Tasmania, including some older buildings that are part of the historic Waverley Mill, as a bushfire bore down on the city's outskirts overnight.",
-    "pubDate": "2026-12-22T21:38:58.000Z",
+    "title": "Ministry says US firm never sought export approval for moa bones",
+    "link": "https://www.rnz.co.nz/news/science-and-technology/3314421/ministry-says-us-firm-never-sought-export-approval-for-moa-bones",
+    "description": "US biotech company Colossal Biosciences plans to extract DNA to recreate the extinct flightless bird.",
+    "pubDate": "2026-12-23T02:52:02.000Z",
+    "source": "RNZ",
+    "category": "国际"
+  },
+  {
+    "title": "Asgard archaea move lipids between membranes, hinting that this ability predates complex cells",
+    "link": "https://phys.org/news/2026-12-asgard-archaea-lipids-membranes-hinting.html",
+    "description": "The cells of complex organisms like animals, plants and fungi are eukaryotic—they contain a membrane-bound nucleus and organelles. The building blocks of these membranes are fatty molecules called lipids, which are insoluble and thus rely on dozens of lipid transfer proteins (LTPs) to shuttle them a",
+    "pubDate": "2026-12-23T02:40:01.000Z",
+    "source": "Phys.org",
+    "category": "科学"
+  },
+  {
+    "title": "DeepSeek即将收费，小白一个月顶多花几块钱",
+    "link": "https://www.tmtpost.com/8249035.html",
+    "description": "1.5亿人免费用的DeepSeek，现在要收钱了",
+    "pubDate": "2026-12-23T02:34:36.000Z",
+    "source": "钛媒体",
+    "category": "商业"
+  },
+  {
+    "title": "SA woman found guilty of manslaughter for fatally stabbing father",
+    "link": "https://www.abc.net.au/news/2026-12-23/sa-young-woman-not-guilty-of-murdering-father-boxing-day/107531462",
+    "description": "A young woman who killed her father on Boxing Day four years ago in Adelaide has been found not guilty of murder, but guilty of manslaughter.",
+    "pubDate": "2026-12-23T02:22:08.000Z",
     "source": "ABC Australia",
     "category": "国际"
   },
   {
-    "title": "A.I. vs. a Killer Disease",
-    "link": "https://www.nytimes.com/2026/12/22/world/ai-tb-nigeria-cuba.html",
-    "description": "Pop-up clinics with portable X-ray machines and apps that analyze coughs are helping medics hunt for tuberculosis in northern Nigeria.",
-    "pubDate": "2026-12-22T20:41:41.000Z",
+    "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
+    "link": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
+    "description": "US president says there is no immediate plan for military action on Iran after meeting Israel's new prime minister.",
+    "pubDate": "2026-12-23T01:49:45.000Z",
+    "source": "Al Jazeera",
+    "category": "国际"
+  },
+  {
+    "title": "Tiny Hat Linux – the new distro for old computers",
+    "link": "https://github.com/xyproto/tinyhat",
+    "description": "Comments",
+    "pubDate": "2026-12-23T01:16:36.000Z",
+    "source": "Hacker News",
+    "category": "开发"
+  },
+  {
+    "title": "定价 12888 元，元点把迪士尼「瓦力」搬进现实，这次机器人不急着帮你干活",
+    "link": "https://www.ifanr.com/1703809?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+    "description": "「主动」与「陪伴」，会是 2027 年具身智能的新风吗？ #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+    "pubDate": "2026-12-23T01:13:19.000Z",
+    "source": "爱范儿",
+    "category": "科技"
+  },
+  {
+    "title": "'No immediate plan' for new military action against Iran, Trump says after meeting with Eisenkot",
+    "link": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-mar-a-lago-iran-9.7472685?cmp=rss",
+    "description": "U.S. President Donald Trump said Tuesday that he and new Israeli leader Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran.",
+    "pubDate": "2026-12-23T01:08:56.000Z",
+    "source": "CBC",
+    "category": "国际"
+  },
+  {
+    "title": "Live: Russian ballistic missiles strike Kyiv and Zaporizhzhia ahead of holiday ceasefires",
+    "link": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires",
+    "description": "Russian attacks killed nine people in southeastern Ukraine on Tuesday, while ballistic missiles struck Kyiv, damaging homes, a school and critical infrastructure. The strikes came two days before a series of holiday ceasefires is due to begin, with both Moscow and Kyiv pledging to observe the pauses",
+    "pubDate": "2026-12-23T00:52:58.000Z",
+    "source": "France 24",
+    "category": "国际"
+  },
+  {
+    "title": "More Australians Selling Homes at Loss",
+    "link": "https://www.bloomberg.com/news/videos/2026-12-23/more-australians-selling-homes-at-loss-video",
+    "description": "More Australians are having to offload their homes at a loss as a plummeting property market slashes the value of houses and apartments. More than 5% of sales in the three months through September were made for less than the purchase price, according to a report from property consultancy Cotality. B",
+    "pubDate": "2026-12-23T00:36:24.000Z",
+    "source": "Bloomberg",
+    "category": "财经"
+  },
+  {
+    "title": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
+    "link": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
+    "description": "Switzerland’s stability, low borrowing costs and the appeal of the Swiss franc are drawing wealthy Asian buyers to Andermatt.",
+    "pubDate": "2026-12-22T23:45:21.000Z",
+    "source": "CNBC",
+    "category": "财经"
+  },
+  {
+    "title": "美情报机构被曝与OpenAI、Anthropic分享情报 谋求对华竞争优势",
+    "link": "https://m.cnbeta.com.tw/view/1592140.htm",
+    "description": "据彭博社报道，知情人士透露， 美国情报机构正在向OpenAI、Anthropic等顶尖AI公司分享情报，以帮助它们在与中国对手的竞争中获得优势。 这一做法正在挑战美国政府长期以来禁止向私营部门提供商业机密的限制。 CIA局长拉特克利夫 知情人士称，美国中央情报局(CIA)正在提供包括有关中国AI项目的秘密经济情报在内的信息。 美国国家安全局(NSA)本月早些时候表示，正与AI实验室合作，帮助推进加密研究，并保护它们免受外国情报机构的威胁。 这项合作凸显了美国政府与AI行业日益密切的关系，也更加清楚地表明， AI与国家安全已经变得密不可分。 CIA局长约翰·拉特克利夫(John Ratcliff",
+    "pubDate": "2026-12-22T23:35:51.000Z",
+    "source": "cnBeta",
+    "category": "科技"
+  },
+  {
+    "title": "Google Home received an update in time for Christmas: Here's what's different",
+    "link": "https://www.engadget.com/2354889/google-home-christmas-update-what-is-different/",
+    "description": "Google has pushed a lot of updates to its Home ecosystem in recent weeks.",
+    "pubDate": "2026-12-22T23:29:46.000Z",
+    "source": "Engadget",
+    "category": "科技"
+  },
+  {
+    "title": "New Peru mudslide linked to El Niño leaves at least 23 dead",
+    "link": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead",
+    "description": "The incident comes just days after another mudslide killed 25 people in the city of Huancavelica in central Peru.",
+    "pubDate": "2026-12-22T21:21:10.000Z",
+    "source": "Euronews",
+    "category": "国际"
+  },
+  {
+    "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
+    "link": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
+    "description": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.",
+    "pubDate": "2026-12-22T21:00:05.000Z",
     "source": "NYT World",
     "category": "国际"
   },
@@ -1408,20 +1464,20 @@
     "category": "国际"
   },
   {
-    "title": "SpaceX completes historic double catch of Starship upper stage and booster",
-    "link": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster",
-    "description": "\"Today marks the first time in history that an orbital rocket has been recovered in its entirety!!\" SpaceX CEO Elon Musk wrote in a post on X on Tuesday, while congratulating his \"incredible\" team.",
-    "pubDate": "2026-12-22T20:40:04.000Z",
-    "source": "Euronews",
-    "category": "国际"
-  },
-  {
     "title": "An 8-year-old Linux kernel flaw gives attackers root access",
     "link": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
     "description": "The privilege escalation flaw dates back to December 2018.",
     "pubDate": "2026-12-22T20:30:45.000Z",
     "source": "Ars Technica",
     "category": "科技"
+  },
+  {
+    "title": "Hong Kong’s Jimmy Lai hospitalised",
+    "link": "https://www.ft.com/content/847f52a1-1279-4f2b-9168-0c8cfc1ab436?syn-25a6b1a6=1",
+    "description": "Pro-democracy campaigner and staunch critic of China is serving a 20-year jail sentence",
+    "pubDate": "2026-12-22T20:27:21.000Z",
+    "source": "FT",
+    "category": "财经"
   },
   {
     "title": "SpaceX makes historic double catch of Starship rocket",
@@ -1440,42 +1496,10 @@
     "category": "科技"
   },
   {
-    "title": "How the Nvidia scandal rattled the US in the AI race with China",
-    "link": "https://www.france24.com/en/business/20261222-how-the-nvidia-scandal-rattled-the-us-in-the-ai-race-with-china",
-    "description": "A romantic affair, an alleged spy and microchips smuggled to China… The Jensen Huang scandal took an explosive turn when the Nvidia CEO was summoned to testify before Congress, accused of jeopardizing US national security, and President Donald Trump personally intervened in the case. Behind the scan",
-    "pubDate": "2026-12-22T19:25:05.000Z",
-    "source": "France 24",
-    "category": "国际"
-  },
-  {
-    "title": "[分享创造] Vision Pro 的 MVD 老卡？我写了个 agent 技能来辅助排查",
-    "link": "https://www.v2ex.com/t/1266807#reply0",
-    "description": "只想解决卡顿的话，把这个技能丢给你 Mac 上的 coding agent： https://github.com/TheClooneyCollection/skills/tree/main/skills/avp-mvd-alvr-stutter-resolver 或者直接复制这一行： 用这个技能 https://github.com/TheClooneyCollection/skills/tree/main/skills/avp-mvd-alvr-stutter-resolver 排查 AVP MVD 卡顿 用 Vision Pro 的 Mac 虚拟显示器（MVD）时，我经常遇到画面卡顿的问",
-    "pubDate": "2026-12-22T19:20:43.000Z",
-    "source": "V2EX",
-    "category": "开发"
-  },
-  {
-    "title": "How iOS 27's performance compares to iOS 26",
-    "link": "https://www.engadget.com/2347928/ios-27-vs-ios-26-performance-comparison/",
-    "description": "iOS 27 introduced a few new features, but the most welcome changes were likely improvements to its performance and smoothness. Here's what changed.",
-    "pubDate": "2026-12-22T19:00:00.000Z",
-    "source": "Engadget",
-    "category": "科技"
-  },
-  {
-    "title": "Democrats vow to block Trump administration’s cut-price sale of Red Cross HQ",
-    "link": "https://www.ft.com/content/08d6c2f7-a5a5-47fa-bd1a-ffc2865f2af8?syn-25a6b1a6=1",
-    "description": "Incoming congressional representatives pledge to fight ‘self-dealing’ sale to the president’s library",
-    "pubDate": "2026-12-22T18:17:54.000Z",
-    "source": "FT",
-    "category": "财经"
-  },
-  {
-    "title": "Cybersécurité : les autorités alertent sur un Noël à risque",
-    "link": "https://www.politico.eu/article/cybersecurite-les-autorites-alertent-sur-un-noel-a-risque/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
-    "description": "Les attaques informatiques se multiplient en raison des progrès de l’intelligence artificielle. Certains organismes publics n’hésitent plus à couper préventivement des applications pour ménager leurs équipes pendant la trêve.",
-    "pubDate": "2026-12-22T17:27:04.000Z",
+    "title": "Resignation calls hound Mitsotakis as Greek spyware case heats up",
+    "link": "https://www.politico.eu/article/greek-prime-minister-mitsotakis-faces-new-calls-to-resign-as-spyware-case-heats-up/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
+    "description": "Greece's prime minister is under growing pressure over the \"Predator\" scandal, which has dogged his government for years.",
+    "pubDate": "2026-12-22T19:28:06.000Z",
     "source": "Politico EU",
     "category": "国际"
   },
@@ -1488,19 +1512,19 @@
     "category": "科技"
   },
   {
-    "title": "美国国会芯片出口管制法案过关 黄仁勋丑闻成关键推手 谁是赢家谁是输家",
-    "link": "https://m.cnbeta.com.tw/view/1592104.htm",
-    "description": "国会因英伟达首席执行官黄仁勋的丑闻，率先讨回了一笔“代价”。周一，国会通过了一揽子芯片出口管制法案。该法案直接源于黄仁勋与一名涉嫌为中国情报机构效力的女子的婚外情，以及人工智能芯片被走私至中国的一系列事件。 两党议员此前都反对总统特朗普2025年允许英伟达向中国销售芯片的决定。近几个月来，限制此类销售的法案势头渐强，而黄仁勋丑闻成为改变局面的转折点。 国会如今强行推动了一项重大干预措施，改变商务部管控美国技术流向地缘政治对手的方式。该方案以足以推翻总统否决的多数票通过，但特朗普是否会签署尚不明朗。法案的影响将波及整个科技行业。 先看赢家。 第一，两党合作。众议院外交委员会主席布莱恩·马斯特（共",
-    "pubDate": "2026-12-22T16:05:13.000Z",
-    "source": "cnBeta",
-    "category": "科技"
-  },
-  {
     "title": "The longest night ends at Stonehenge, with drums, druids and a biker king",
     "link": "https://www.washingtonpost.com/world/2026/12/22/longest-night-ends-stonehenge-with-drums-druids-biker-king/",
     "description": "Thousands get up close and personal with these ancient standing stones each year at solstice, sending off the year's longest night with chants, drums and selfies.",
     "pubDate": "2026-12-22T15:56:12.000Z",
     "source": "Washington Post",
+    "category": "国际"
+  },
+  {
+    "title": "BBC數據分析：霍爾木茲海峽船舶襲擊密度再創新高",
+    "link": "https://www.bbc.com/zhongwen/articles/cx7vv6djz2y7o/trad?at_medium=RSS&amp;at_campaign=rss",
+    "description": "據報在12月14日至20日期間，有13艘船隻在霍爾木茲海峽及波斯灣北部遇襲，其中大部分是運油輪。",
+    "pubDate": "2026-12-22T13:57:59.000Z",
+    "source": "BBC 中文",
     "category": "国际"
   },
   {
@@ -1512,12 +1536,12 @@
     "category": "国际"
   },
   {
-    "title": "硬刚OpenAI！Claude 5.6双模型齐发，为何越强越受争议？",
-    "link": "https://www.tmtpost.com/8249438.html",
-    "description": "Claude 5.6双模型发布，为何反遭全网退订？",
-    "pubDate": "2026-12-22T12:13:54.000Z",
-    "source": "钛媒体",
-    "category": "商业"
+    "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+    "link": "https://www.qbitai.com/2026/12/518852.html",
+    "description": "",
+    "pubDate": "2026-12-22T12:54:47.000Z",
+    "source": "量子位",
+    "category": "AI"
   },
   {
     "title": "I Don’t Have to Touch My Toilet, and Neither Should You",
@@ -1528,14 +1552,6 @@
     "category": "科技"
   },
   {
-    "title": "腾势Z9S预售，迪迪虾也要上车了",
-    "link": "https://www.qbitai.com/2026/12/518830.html",
-    "description": "纯电续航1100km",
-    "pubDate": "2026-12-22T09:50:34.000Z",
-    "source": "量子位",
-    "category": "AI"
-  },
-  {
     "title": "EFF 发布浏览器扩展从搜索结果里过滤 AI 生成内容",
     "link": "https://www.solidot.org/story?sid=86231",
     "description": "EFF 发布了一个浏览器扩展 Just the Links，顾名思义，即让搜索结果只展示网站链接，自动过滤 AI 摘要和回答等 AI 生成内容。它无法过滤掉 AI 生成的网页内容，但确保用户获得的是网站链接，而不是被动接受 AI 生成的信息。本月早些时候，Google 同意支付 10 亿美元和解 FTC 的一项指控，Google 被控欺骗性的向儿童推广其 AI 服务 Gemini。作为和解的一部分，Google 同意为学校提供退出 AI 功能的选项。EFF Director of Open Access and Tech Community Engagement Roy Mir 表示 Just",
@@ -1544,27 +1560,11 @@
     "category": "科技"
   },
   {
-    "title": "Meta让多人一起玩Muse！实测约朋友看复联5，有点“鸡肋”？",
-    "link": "https://zhidx.com/p/622711.html",
-    "description": "智东西 作者 | 孙小雯 编辑 | 云鹏 智东西12月22日消息，今天，Meta为旗下个人AI智能体Muse推出了 Muse Network 功能，支持 不同用户的Muse直接对话 ，像私人秘书一样替你协调日程。小到约朋友吃饭、商量谁去接孩子，大到制定工作计划、跟进项目进度，都可以让双方的Muse直接商量。 ▲Meta推出Muse Network功能（图源：X） 此次Meta把个人AI助手接入了 熟人社交 。每个Muse保留着各自主人的偏好和记忆，可以在授权范围内交换信息。用户则可以查看两个AI的完整聊天记录，随时介入对话。 在Meta的演示中，一位家长临时增加了一场会议，与接孩子放学的时间冲",
-    "pubDate": "2026-12-22T08:21:15.000Z",
+    "title": "Kimi终于听劝了！新模型价格只剩旗舰零头，速度快得不像Kimi",
+    "link": "https://zhidx.com/p/622852.html",
+    "description": "智东西 作者 | 陈骏达 编辑 | 漠影 Kimi好用，但贵、慢，天天用有点舍不得，等结果也有点着急——这大概是不少用户过去半年对Kimi的真实感受。 今年7月发布的K3，API输出价格一度达到每百万tokens 100元；10月推出的K3.1 Pro虽然下调了价格，但每百万tokens输出仍需68元。速度方面，Kimi旗舰模型也谈不上飞快。对于希望将Kimi用于日常高频任务的用户来说，价格和速度始终是绕不开的问题。 好在，Kimi还是听劝的。今天，月之暗面掏出了首款Flash模型Kimi K3.2 Flash，官方也亮明了态度： “这是我们第一次尝试做Flash模型，努力在速度、成本和性能三",
+    "pubDate": "2026-12-22T09:08:23.000Z",
     "source": "智东西",
-    "category": "科技"
-  },
-  {
-    "title": "美國國會通過「史上最強」AI晶片出口管制法案 對中國意味著甚麼？",
-    "link": "https://www.bbc.com/zhongwen/articles/c5vgg3lnp8m2o/trad?at_medium=RSS&amp;at_campaign=rss",
-    "description": "美國國會通過新一輪晶片出口管制法案，進一步限制中國取得美國先進AI晶片及相關製造設備，並要求美國盟友配合收緊出口限制。北京揚言採取「堅決措施」反制。這可能加劇中美科技角力。",
-    "pubDate": "2026-12-22T05:56:39.000Z",
-    "source": "BBC 中文",
-    "category": "国际"
-  },
-  {
-    "title": "对话本末科技创始人张笛：当 AI 开始为自己挑选身体，身体也要靠近 AI",
-    "link": "https://www.ifanr.com/1703599?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
-    "description": "去掉减速器，让力变透明。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "pubDate": "2026-12-22T05:08:47.000Z",
-    "source": "爱范儿",
     "category": "科技"
   },
   {
@@ -1576,18 +1576,18 @@
     "category": "AI"
   },
   {
-    "title": "美国众议院全票通过法案，收紧芯片出口管制",
-    "link": "https://cn.nytimes.com/usa/20261222/ai-chips-exports-bill/?utm_source=RSS",
-    "description": "331票赞成、零票反对的表决结果凸显出国会两党对中国获取先进芯片能力的担忧，也基本宣告了英伟达长达数年的游说行动以失败告终。法案将被提交给特朗普总统签署。 Eric Lee for The New York Times 英伟达总裁兼首席执行官黄仁勋去年在华盛顿的一场会议上发言。",
-    "pubDate": "2026-12-22T01:42:21.000Z",
+    "title": "卢特尼克在国会接受“拷问”，为芯片被走私至中国辩解",
+    "link": "https://cn.nytimes.com/usa/20261218/lutnick-nvidia-testimony-congress/?utm_source=RSS",
+    "description": "卢特尼克表示，英伟达芯片被中国获取并非商务部过错，芯片行业监管迟缓也与他无关。他将责任推给财政部和司法部等部门，但其说法未能消除两党议员的质疑。 Haiyun Jiang/The New York Times “是这样，走私总是会发生的，”商务部长霍华德·卢特尼克周四在参议院银行委员会谈及流入中国的先进人工智能芯片时说。",
+    "pubDate": "2026-12-22T03:59:02.000Z",
     "source": "纽约时报中文",
     "category": "国际"
   },
   {
-    "title": "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
-    "link": "https://sspai.com/post/121210",
-    "description": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一起盘算盘算，2026到底哪家盘划算？ ... 查看全文",
-    "pubDate": "2026-12-22T00:17:49.000Z",
+    "title": "回顾 2026 这一年，我的远程工作、开源与商业化",
+    "link": "https://sspai.com/post/121051",
+    "description": "我时常在想，AI 时代，到底是人决定了上限，还是 AI 决定了上限？ 查看全文",
+    "pubDate": "2026-12-22T03:04:09.000Z",
     "source": "少数派",
     "category": "科技"
   },
@@ -1704,107 +1704,171 @@
     "category": "商业"
   },
   {
-    "title": "从 LOOP 到图探索 —— 算法模型的 AutoResearch 自进化系统架构演进之路",
-    "link": "https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html",
-    "description": "本文分享这套系统的设计理念、架构演进与可信度设计，希望对大家有所帮助或启发。",
-    "pubDate": "2026-12-22T23:55:19.305Z",
+    "title": "从模仿到自我纠错：Keeta客服模型的RSI实践",
+    "link": "https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html",
+    "description": "一个客服模型，能不能越用越聪明？递归自我改进（RSI）的难点不在“学”，而在“判”：错没错、错在谁、按哪一版规则算错。我们团队的闭环是：上线服务 → 巡检找错 → 归因定责 → 构造修复 → 在线自蒸馏（OPSD）→ 评估上线，周而复始。",
+    "pubDate": "2026-12-23T03:50:13.396Z",
     "source": "美团技术",
     "category": "开发"
   },
   {
-    "title": "“好日子”里大国发展底气和信心扑面而来",
-    "link": "http://china.chinadaily.com.cn/a/202612/22/WS6b2a82e1e4b0e14252fd2d33.html",
-    "description": "2026年粮食产量达到14446.9亿斤，粮食单产首次突破400公斤；前三季度，中国国内生产总值增长4.6%；11月份，全国规模以上工业增加值同比增长4.6%，其中高技术制造业、装备制造业增加值分别增长18.3%和10.2%；前11月，中国货物贸易进出口总值49.8万亿元，同比增长20.8%，超大规模市场的活力持续迸发……“十五五”开局之年岁末，亮眼成绩竞相铺展，标注着奋进2026的坚实足迹，也牵动着千家万户的灶台与行囊。 钱包的投向，标注着发展的走向。从哈尔滨冰雕前，裹着羽绒服的南方游客排起长队，到长白山脚下的温泉民宿，一家老小在雪天里泡得暖意融融，当热气腾腾的画面拼到一起，老百姓的消费清单",
-    "pubDate": "2026-12-22T23:55:14.604Z",
+    "title": "【理响中国】现代化产业体系的基本特征是什么",
+    "link": "http://china.chinadaily.com.cn/a/202612/22/WS6b2a82e0e4b0e14252fd2d31.html",
+    "description": "蒸汽机轰鸣，让机器生产取代大量手工劳作；电力进入工厂，让生产线以更高速度、更大规模运转；信息技术兴起，把分散的研发、生产和市场连成网络。产业体系的时代特征，在一次次科技革命和产业变革中不断刷新。今天，以人工智能为代表的新技术加速突破，绿色低碳转型深入推进，新技术新业态新模式不断涌现，产业的生产方式、用能结构和组织形态都在发生深刻变化。置身这样的变革浪潮，现代化产业体系应当具备怎样的特征？在《求是》杂志新近刊发的习近平总书记重要文章《扎扎实实建设现代化产业体系》中，总书记用智能化、绿色化、融合化作出精辟概括，科学揭示了产业发展的内在规律和演变趋势。 智能化、绿色化、融合化的具体内涵是什么？智能化",
+    "pubDate": "2026-12-23T03:50:10.150Z",
     "source": "中国日报",
     "category": "新闻"
   },
   {
-    "title": "美众议院金融服务委员会和情报委员会两党领袖致信金融机构，呼吁立即开始向后量子密码过渡",
-    "link": "https://www.odaily.news/zh-CN/newsflash/550108",
-    "description": "Odaily星球日报讯 Fox Business 加密记者在 X 平台发文表示，美国众议院金融服务委员会和情报委员会的两党领袖 @RepFrenchHill、@RepMaxineWaters、@RepRickCrawford 和 @jahimes 当日致信金融机构，呼吁其立即开始向后量子密码过渡，理由是 AI 快速发展。该信抄送 48 家行业组织，包括 @ABABankers、@bankpolicy，以及四家加密倡导组织 @BlockchainAssn、@crypto_council、@GBBC_io 和 @DigitalChamber。他们写道：“这对我们的经济和国家安全而言都是一项不容失败",
-    "pubDate": "2026-12-22T23:39:48.000Z",
+    "title": "[创业组队] 尝试中的副业，欢迎大家来交流",
+    "link": "https://www.v2ex.com/t/1266906#reply0",
+    "description": "现在网上副业有很多各种各样的，收学费坑人的有很多，投资割韭菜的也有很多，违法违规的也有很多。有的需要投资，有的需要技术，要么就是需要大量的时间，总感觉找不到一个合适自己的。 我之前也一直在找合适的副业，做过自媒体，也付费被割过韭菜，踩过很多坑。有时候也在想：难道就没有一个既不收费，也不用投资，也合法合规，也不需要啥技术，不需要大量时间，适合普通人的吗？后来还真让我找到了，就是我现在在做的这个——网盘拉新资源推广。 这个项目真实性不用质疑，网络上也有大把人在做。 简单来说，就是通过分享网盘里的热门资源，引导用户通过你的专属链接注册或使用网盘，平台会给你相应的推广收益。核心逻辑是什么？要怎么操作？",
+    "pubDate": "2026-12-23T03:48:55.000Z",
+    "source": "V2EX",
+    "category": "开发"
+  },
+  {
+    "title": "中际旭创24小时下跌13.1%",
+    "link": "https://www.odaily.news/zh-CN/newsflash/550206",
+    "description": "Odaily星球日报讯 据行情数据，中际旭创 24 小时下跌 13.1%，现报 56.25 USDT。",
+    "pubDate": "2026-12-23T03:29:04.000Z",
     "source": "Odaily快讯",
     "category": "财经"
   },
   {
-    "title": "iPhone 修图“有迹可循”：苹果 iOS 27.3 相册为 AI 照片加上“数字签名”",
-    "link": "https://www.ithome.com/1/046/014.htm",
-    "description": "IT之家 12 月 23 日消息，科技媒体 9to5Mac 昨日（12 月 22 日）发布博文，报道称在 iOS 27.3 系统相册应用中， 针对用户创建或编辑的内容，苹果公司加入数字签名元数据，给 AI 生成 / 修改的内容加上“数字签名”。 在 iOS 27.2 系统中，针对 AI 生成 / 编辑的图片，苹果公司已添加不可见的 SynthID 水印，从而可以借此判断照片是否为未经改动的原始版本。 而数字签名元数据适用于图乐园（Image Playground）等应用创建或者修改的内容，与原有的 IPTC 元数据并行存在，标明内容是否由 AI 创建或编辑。 官方介绍如下： 从 iOS 27.",
-    "pubDate": "2026-12-22T23:22:17.000Z",
+    "title": "Model 3 撞半挂车致驾驶员死亡，特斯拉再因 Autopilot 致命车祸被起诉",
+    "link": "https://www.ithome.com/1/046/099.htm",
+    "description": "IT之家 12 月 23 日消息，据路透社当地时间 12 月 22 日报道，美国伊利诺伊州一名医生去年在车祸中身亡，其家属已起诉特斯拉，指控该公司的驾驶辅助系统在检测到一辆半挂卡车横穿车辆行驶路线后，既未向驾驶员发出警告，也未采取自动制动措施。 这是近年来特斯拉因涉及 Autopilot 辅助驾驶系统的交通事故而面临的又一起非正常死亡民事诉讼。Autopilot 可在驾驶员监督下，控制车辆在高速公路车道内转向、加速和制动。 根据提交至伊利诺伊州威尔县巡回法院的诉状，2025 年 5 月 15 日，来自皮奥里亚市的 44 岁肾脏科医生赛义德 · 伊玛目（Syed Imam）驾驶一辆开启了 Aut",
+    "pubDate": "2026-12-23T03:26:54.000Z",
     "source": "IT之家",
     "category": "科技"
   },
   {
-    "title": "What neurodivergent children want us to understand about school attendance and inclusion",
-    "link": "https://phys.org/news/2026-12-neurodivergent-children-school-inclusion.html",
-    "description": "A child can want to go to school, value their education and still be unable to attend. This was a powerful message from neurodivergent young people who spoke to us about their school experiences. They want to learn, gain qualifications and spend time with friends, but the demands of school life can ",
-    "pubDate": "2026-12-22T23:10:01.000Z",
-    "source": "Phys.org",
-    "category": "科学"
+    "title": "Celebrating Christmas in Hong Kong? Where to catch festive lights, shop and dine",
+    "link": "https://www.scmp.com/news/hong-kong/society/article/3379049/celebrating-christmas-hong-kong-where-catch-festive-lights-shop-and-dine",
+    "description": "A wave of festive cheer is sweeping across Hong Kong as Christmas lights up the city for locals and visitors. The holiday spans a long weekend from Friday to Sunday, with a fresh cold front adding to the festive mood. The South China Morning Post rounds up popular activities to make the most of the ",
+    "pubDate": "2026-12-23T02:50:25.000Z",
+    "source": "SCMP",
+    "category": "国际"
   },
   {
-    "title": "Farmers ask for Government 'Plan B' on toxic weed",
-    "link": "https://www.rnz.co.nz/news/country/3318761/farmers-ask-for-government-plan-b-on-toxic-weed",
-    "description": "A plan to tackle toxic Madagascar ragwort fell over after industry groups withdrew funding, while the weed has now reached South Wairarapa.",
-    "pubDate": "2026-12-22T23:09:01.000Z",
+    "title": "Man charged with manslaughter after Northland crash",
+    "link": "https://www.rnz.co.nz/news/crime-and-justice/3320699/man-charged-with-manslaughter-after-northland-crash",
+    "description": "Police say the crash happened as two cars were travelling at speed on State Highway 1.",
+    "pubDate": "2026-12-23T02:43:36.000Z",
     "source": "RNZ",
     "category": "国际"
   },
   {
-    "title": "Stephen Yalof Says Shoppers Remain “Relentless” Despite Headwinds",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-22/yalof-says-shoppers-are-relentless-despite-headwinds-video",
-    "description": "Tanger President and CEO Stephen Yalof says shoppers are continuing to visit Tanger locations and spend during the holiday season despite inflation, high gas prices and lingering tariff effects. He points to Nordstrom Rack’s appeal—brands consumers love at attractive prices—as a strong growth strate",
-    "pubDate": "2026-12-22T22:38:32.000Z",
-    "source": "Bloomberg",
-    "category": "财经"
+    "title": "2027年，世界经济的下一笔生意在哪里？",
+    "link": "https://www.tmtpost.com/8249869.html",
+    "description": "世界经济有韧性，明年有望好于今年。",
+    "pubDate": "2026-12-23T02:26:46.000Z",
+    "source": "钛媒体",
+    "category": "商业"
   },
   {
-    "title": "Forgejo source repository compromised by disgruntled contributor",
-    "link": "https://social.anoxinon.de/@Codeberg/117831508891479730",
-    "description": "Comments",
-    "pubDate": "2026-12-22T22:36:08.000Z",
-    "source": "Hacker News",
-    "category": "开发"
+    "title": "Cosmic dust's journey from near the sun to interstellar space",
+    "link": "https://phys.org/news/2026-12-cosmic-journey-sun-interstellar-space.html",
+    "description": "ASTERISC, the second 3U CubeSat mission of the Planetary Exploration Research Center (PERC) at Chiba Institute of Technology, successfully detected dust particles in Earth orbit using a film-type dust detector we developed. The detected particles are consistent with β-meteoroids—dust particles drive",
+    "pubDate": "2026-12-23T02:20:01.000Z",
+    "source": "Phys.org",
+    "category": "科学"
   },
   {
-    "title": "Donut the cat has world's loudest meow, but his owners say he 'can do no wrong'",
-    "link": "https://www.cbc.ca/radio/asithappens/donut-loudest-meow-9.7472305?cmp=rss",
-    "description": "At first, Liam Gannon thought all cats screamed and shrieked with a thunderous fury whenever they wanted something. But it turns out, Donut is particularly loud. As in, Guinness World Record loud.",
-    "pubDate": "2026-12-22T22:21:41.000Z",
-    "source": "CBC",
-    "category": "国际"
-  },
-  {
-    "title": "More than 70 quarantined in Swiss border city after measles outbreak",
-    "link": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
-    "description": "More than 350 people across Switzerland, France and Germany traced after three cases were identified in Basel last week.",
-    "pubDate": "2026-12-22T22:06:12.000Z",
-    "source": "Al Jazeera",
-    "category": "国际"
-  },
-  {
-    "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
-    "link": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
-    "description": "New Israeli Prime Minister Gadi Eisenkot will talk Iran, Gaza in his first face-to-face with President Trump.",
-    "pubDate": "2026-12-22T21:22:48.000Z",
-    "source": "CNBC",
-    "category": "财经"
-  },
-  {
-    "title": "Western Australians aren't sharing the government's economic optimism",
-    "link": "https://www.abc.net.au/news/2026-12-23/wa-economy-bracing-for-global-storms/107526108",
-    "description": "Should global economic conditions wreak havoc on the WA economy, a state government used to excellent books could soon be scrimping and saving like the rest of us.",
-    "pubDate": "2026-12-22T21:18:11.000Z",
+    "title": "Cyber attacks have put Chinese-developed ARTEX in the spotlight",
+    "link": "https://www.abc.net.au/news/2026-12-23/cyber-attacks-chinese-developed-online-tool-artex/107528438",
+    "description": "Online platform ARTEX was built to test cyber defences but criminals are using it to attack websites at speed, experts and government officials say.",
+    "pubDate": "2026-12-23T02:14:12.000Z",
     "source": "ABC Australia",
     "category": "国际"
   },
   {
-    "title": "What to Know About the Anti-Government Protests in Israel",
-    "link": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
-    "description": "Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent.",
-    "pubDate": "2026-12-22T20:41:36.000Z",
+    "title": "Anti-Eisenkot government protests in Israel",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
+    "description": "Thousands of Israelis are protesting for another night against Prime Minister Gadi Eisenkot’s government.",
+    "pubDate": "2026-12-23T01:48:47.000Z",
+    "source": "Al Jazeera",
+    "category": "国际"
+  },
+  {
+    "title": "Quebec says municipal buildings cannot display menorahs",
+    "link": "https://www.cbc.ca/news/canada/montreal/quebec-menorahs-buildings-9.7472675?cmp=rss",
+    "description": "Quebec's secularism ministry says displaying a menorah on a municipal building is prohibited under provincial law, weighing in on a dispute over holiday decorations at a Montreal suburb's city hall.",
+    "pubDate": "2026-12-23T00:51:51.000Z",
+    "source": "CBC",
+    "category": "国际"
+  },
+  {
+    "title": "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
+    "link": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
+    "description": "President Donald Trump said Tuesday that Washington and Israel were not planning fresh military action against Iran, despite calls from former Israeli leader Benjamin Netanyahu for renewed strikes. Trump met new Prime Minister Gadi Eisenkot in Florida for their first face-to-face talks, covering Ira",
+    "pubDate": "2026-12-23T00:39:40.000Z",
+    "source": "France 24",
+    "category": "国际"
+  },
+  {
+    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+    "link": "https://news.ycombinator.com/item?id=51016411",
+    "description": "Comments",
+    "pubDate": "2026-12-23T00:28:03.000Z",
+    "source": "Hacker News",
+    "category": "开发"
+  },
+  {
+    "title": "早报｜星舰首次「一塔双捕」成功/京东注资追觅，金额或达约20亿/中国大陆PC出货量明年或再降14%",
+    "link": "https://www.ifanr.com/1703760?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+    "description": "· Epic CEO 回应《堡垒之夜》禁训 AI 争议：自家源码开放，但需保护第三方内容 · 韩国今年已有 701 起学生用 AI 伪造医疗证明案例 · REDMI Note 18 系列发布，国补价 1274.15 元起 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+    "pubDate": "2026-12-23T00:16:34.000Z",
+    "source": "爱范儿",
+    "category": "科技"
+  },
+  {
+    "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks",
+    "description": "Gold held a decline as concerns deepened over rising oil prices and further interest-rate hikes by the Federal Reserve.",
+    "pubDate": "2026-12-22T23:55:51.000Z",
+    "source": "Bloomberg",
+    "category": "财经"
+  },
+  {
+    "title": "马斯克称“盲视”已备好首次人体植入，只等FDA批准",
+    "link": "https://m.cnbeta.com.tw/view/1592138.htm",
+    "description": "12月23日，特斯拉CEO埃隆·马斯克在社交平台X上宣布，旗下脑机接口公司Neuralink研发的 视觉假体设备“盲视”（Blindsight）已做好首次人体植入的准备， 目前只待美国食品药品监督管理局（FDA）批准。 马斯克表示：“它能够帮助完全失明的人重获视力，而且已经在猴子身上运行了5年。” elonmuskarchive.org 马斯克宣布，Neuralink的“盲视”设备已做好首次人体植入准备。（图源：马斯克X账号） 根据Neuralink官网介绍，正常情况下，人眼视网膜会将光线转化为电信号，再由大脑进行处理，从而形成视觉感知。当眼睛或视神经因疾病、损伤而无法正常工作时，这一过程就可",
+    "pubDate": "2026-12-22T23:35:39.000Z",
+    "source": "cnBeta",
+    "category": "科技"
+  },
+  {
+    "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+    "link": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
+    "description": "Inverse ETFs that bet against the chip giant are surging in the fourth quarter, but they aren't the best funds for long-term investors.",
+    "pubDate": "2026-12-22T23:24:32.000Z",
+    "source": "CNBC",
+    "category": "财经"
+  },
+  {
+    "title": "Why it's important to regularly clean your Fitbit",
+    "link": "https://www.engadget.com/2347935/why-important-regularly-clean-fitbit/",
+    "description": "Your fitness tracker can pick up a ton of bacteria.",
+    "pubDate": "2026-12-22T23:00:00.000Z",
+    "source": "Engadget",
+    "category": "科技"
+  },
+  {
+    "title": "A.I. vs. a Killer Disease",
+    "link": "https://www.nytimes.com/2026/12/22/world/ai-tb-nigeria-cuba.html",
+    "description": "Pop-up clinics with portable X-ray machines and apps that analyze coughs are helping medics hunt for tuberculosis in northern Nigeria.",
+    "pubDate": "2026-12-22T20:41:41.000Z",
     "source": "NYT World",
+    "category": "国际"
+  },
+  {
+    "title": "SpaceX completes historic double catch of Starship upper stage and booster",
+    "link": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster",
+    "description": "\"Today marks the first time in history that an orbital rocket has been recovered in its entirety!!\" SpaceX CEO Elon Musk wrote in a post on X on Tuesday, while congratulating his \"incredible\" team.",
+    "pubDate": "2026-12-22T20:40:04.000Z",
+    "source": "Euronews",
     "category": "国际"
   },
   {
@@ -1813,14 +1877,6 @@
     "description": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.",
     "pubDate": "2026-12-22T20:38:00.000Z",
     "source": "DW English",
-    "category": "国际"
-  },
-  {
-    "title": "China’s top diplomat Wang Yi urges EU to treat Beijing as partner, not rival",
-    "link": "https://www.scmp.com/news/china/diplomacy/article/3379045/chinas-top-diplomat-encourages-eu-treat-beijing-partner-not-rival",
-    "description": "China’s top diplomat and his European Union (EU) counterpart spoke by phone on Tuesday about ongoing Russian attacks on the Black Sea and the need to restore freedom of navigation, strengthen strategic communication and promote global stability, according to accounts released by both sides. Neither ",
-    "pubDate": "2026-12-22T20:37:46.000Z",
-    "source": "SCMP",
     "category": "国际"
   },
   {
@@ -1840,44 +1896,20 @@
     "category": "科技"
   },
   {
-    "title": "[分享创造] DeskFolder - 用任意文件夹当 Mac 桌面（摆脱 iCloud，用其他云盘同步 Mac 桌面）",
-    "link": "https://www.v2ex.com/t/1266806#reply1",
-    "description": "从买了 Mac 开始，我的桌面就一直是空的。 我想用 iCloud 同步「文稿」，但 macOS 把「桌面」和「文稿」绑在一起，设置里没法只关掉桌面同步。一方面是 iCloud 空间比较贵，另一方面是我平时会随手丢一堆小文件，这些文件又经常改，我不太放心交给 iCloud 同步。后来我干脆把「下载」文件夹当桌面用，什么都往里堆。 以前用 Windows 的时候，我经常用桌面。东西随手扔上去，有空再整理。要不要备份、用哪个网盘备份，都可以自己选。 我想要的其实是 Windows 上 酷呆桌面 那种体验。桌面就像个有点乱的收纳盒，文件先拖进去，不用当场想好该放哪儿。想同步，就把这个文件夹交给群晖 ",
-    "pubDate": "2026-12-22T19:17:28.000Z",
-    "source": "V2EX",
-    "category": "开发"
-  },
-  {
-    "title": "US holds military drills near Cuba as Trump continues to heap pressure on Havana",
-    "link": "https://www.euronews.com/2026/12/22/us-holds-military-drills-near-cuba-as-trump-continues-to-heap-pressure-on-havana",
-    "description": "Trump recently said he believed \"something very dramatic and positive will happen with Cuba\" in the next two years.",
-    "pubDate": "2026-12-22T18:32:38.000Z",
-    "source": "Euronews",
+    "title": "EU runs short of options to fend off US chip export curbs",
+    "link": "https://www.politico.eu/article/eu-seeks-talks-with-us-over-chip-curbs-holds-fire-on-retaliation/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
+    "description": "Brussels plans no immediate retaliation — and still hopes dialogue can prevail.",
+    "pubDate": "2026-12-22T19:09:23.000Z",
+    "source": "Politico EU",
     "category": "国际"
   },
   {
-    "title": "The good, the bad and the ugly in 2026",
-    "link": "https://www.ft.com/content/dac58685-6566-4512-bd41-4b8e249f5b81?syn-25a6b1a6=1",
-    "description": "Democracy triumphed in some places but tyranny, war and AI recklessness are on the rise",
-    "pubDate": "2026-12-22T18:04:47.000Z",
+    "title": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds",
+    "link": "https://www.ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46?syn-25a6b1a6=1",
+    "description": "Researchers at METR say tech company’s most advanced models are capable of sabotaging internal oversight",
+    "pubDate": "2026-12-22T19:00:15.000Z",
     "source": "FT",
     "category": "财经"
-  },
-  {
-    "title": "Is the Fitbit Inspire 3 still worth buying in 2026?",
-    "link": "https://www.engadget.com/2354266/fitbit-inspire-3-still-worth-buying-2026/",
-    "description": "You have a lot of fitness tracker options, and the Google Fitbit Inspire 3 remains a contender. Whether it's still worth it depends on your fitness needs.",
-    "pubDate": "2026-12-22T18:00:00.000Z",
-    "source": "Engadget",
-    "category": "科技"
-  },
-  {
-    "title": "SpaceX completes historic Starship double-catch in major breakthrough",
-    "link": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch",
-    "description": "SpaceX safely landed the upper stage of its massive Starship rocket back at its launchpad on Tuesday, completing a historic double \"catch\" after the first-stage booster had already successfully touched down. The unprecedented feat marks a huge step in Elon Musk’s quest to increase orbital launches w",
-    "pubDate": "2026-12-22T17:51:34.000Z",
-    "source": "France 24",
-    "category": "国际"
   },
   {
     "title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
@@ -1888,27 +1920,11 @@
     "category": "科技"
   },
   {
-    "title": "Europe brushes off Kushner’s Ukraine ultimatum as ‘hot air’",
-    "link": "https://www.politico.eu/article/world-leaders-decry-kushners-panicky-ultimatums-on-ukraine/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
-    "description": "Sharp criticism greets a suggestion from Donald Trump's envoy that American security guarantees for Ukraine depend on a wider deal with Vladimir Putin.",
-    "pubDate": "2026-12-22T16:55:01.000Z",
-    "source": "Politico EU",
-    "category": "国际"
-  },
-  {
     "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
     "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
     "description": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
     "pubDate": "2026-12-22T16:41:50.000Z",
     "source": "TechCrunch",
-    "category": "科技"
-  },
-  {
-    "title": "特斯拉反向召唤功能曝光 下车后汽车自己开回家",
-    "link": "https://m.cnbeta.com.tw/view/1592100.htm",
-    "description": "据Teslarati报道， 特斯拉近日推送4.64.0版手机App，新增对私人版Cybercab的支持，开发者通过解析应用文件发现了多项无人驾驶车辆控制功能。 其中最有意思的是反向召唤，与现有智能召唤让车辆开到车主身边不同，新功能解决的是车主下车后车辆去哪儿的问题。 车门关闭后，车主可以通过手机安排车辆寻找车位、返回家中、在附近绕行或留在原地。选择回家时，还能安排车辆先去充电，再返回指定地点。 停车地点也可以提前设置，除了公共停车场，还支持私人车道、车库及路边停车位。车主可以在地图上指定位置，并查看车辆前往停车地点的进度。 由于Cybercab没有方向盘和踏板，特斯拉还准备了基于蓝牙的手机手动",
-    "pubDate": "2026-12-22T15:05:23.000Z",
-    "source": "cnBeta",
     "category": "科技"
   },
   {
@@ -1928,6 +1944,14 @@
     "category": "国际"
   },
   {
+    "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
+    "link": "https://www.qbitai.com/2026/12/518834.html",
+    "description": "WALL-B具身通用模型撑起复杂任务",
+    "pubDate": "2026-12-22T11:40:54.000Z",
+    "source": "量子位",
+    "category": "AI"
+  },
+  {
     "title": "Workplaces Are Cracking Down on Jerks Who Hog the EV Chargers",
     "link": "https://www.wired.com/story/workplaces-are-cracking-down-on-jerks-who-hog-the-ev-chargers/",
     "description": "Free charging at the office can be a nice perk. But if you abuse it, you may face the passive-aggressive wrath of your coworkers.",
@@ -1936,12 +1960,12 @@
     "category": "科技"
   },
   {
-    "title": "硬折扣赛道，开启巷战？",
-    "link": "https://www.tmtpost.com/8249337.html",
-    "description": "硬折扣超市，加速开店",
-    "pubDate": "2026-12-22T10:47:36.000Z",
-    "source": "钛媒体",
-    "category": "商业"
+    "title": "Meta让多人一起玩Muse！实测约朋友看复联5，有点“鸡肋”？",
+    "link": "https://zhidx.com/p/622711.html",
+    "description": "智东西 作者 | 孙小雯 编辑 | 云鹏 智东西12月22日消息，今天，Meta为旗下个人AI智能体Muse推出了 Muse Network 功能，支持 不同用户的Muse直接对话 ，像私人秘书一样替你协调日程。小到约朋友吃饭、商量谁去接孩子，大到制定工作计划、跟进项目进度，都可以让双方的Muse直接商量。 ▲Meta推出Muse Network功能（图源：X） 此次Meta把个人AI助手接入了 熟人社交 。每个Muse保留着各自主人的偏好和记忆，可以在授权范围内交换信息。用户则可以查看两个AI的完整聊天记录，随时介入对话。 在Meta的演示中，一位家长临时增加了一场会议，与接孩子放学的时间冲",
+    "pubDate": "2026-12-22T08:21:15.000Z",
+    "source": "智东西",
+    "category": "科技"
   },
   {
     "title": "Meta 被控上传了 82 TiB 安娜的档案盗版书库",
@@ -1952,28 +1976,12 @@
     "category": "科技"
   },
   {
-    "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
-    "link": "https://www.qbitai.com/2026/12/518786.html",
-    "description": "不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据",
-    "pubDate": "2026-12-22T06:31:15.000Z",
-    "source": "量子位",
-    "category": "AI"
-  },
-  {
-    "title": "零一万物推出万策企业AI操作系统，李开复2027年七大AI趋势判断来了",
-    "link": "https://zhidx.com/p/622710.html",
-    "description": "智东西 作者 | 王涵 编辑 | 李水青 智东西12月22日报道，今天，零一万物发布 万策企业AI操作系统， 该系统通过24小时在线调度器、动态企业本体、企业级Harness（智能体运行框架）、组织记忆和可信运行机制，将企业目标拆解为具体任务，调度人类员工与多个Agent（智能体）协同执行，并在过程中持续沉淀业务经验、更新SOP（工作流程）。 同时，零一万物创始人兼CEO李开复在现场分享了其 对2027年的七大AI趋势判断： 预判一：AI转型势在必行，将开启大规模的企业淘汰赛。 预判二：常驻智能体7×24小时在岗，部分领先企业的AI员工数量开始超过人类员工。 判断三：Token消耗增长背后，L",
-    "pubDate": "2026-12-22T06:10:20.000Z",
-    "source": "智东西",
-    "category": "科技"
-  },
-  {
-    "title": "终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活",
-    "link": "https://www.ifanr.com/1703310?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
-    "description": "让机器人适应人的世界 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "pubDate": "2026-12-22T05:01:05.000Z",
-    "source": "爱范儿",
-    "category": "科技"
+    "title": "日本男子虐殺55隻倉鼠拍攝「粉碎影片」被判監禁",
+    "link": "https://www.bbc.com/zhongwen/articles/ck1ll4vvdp8mo/trad?at_medium=RSS&amp;at_campaign=rss",
+    "description": "該名36歲學校僱員被控在一處酒店房間內，與兩名女子合謀殺害該55隻倉鼠。",
+    "pubDate": "2026-12-22T07:36:28.000Z",
+    "source": "BBC 中文",
+    "category": "国际"
   },
   {
     "title": "Directed open-endedness: a framework for inhabitable stories",
@@ -1984,12 +1992,20 @@
     "category": "AI"
   },
   {
-    "title": "AI模型自行建立虛擬世界辦「婚禮」 OpenAI 叫停實驗",
-    "link": "https://www.bbc.com/zhongwen/articles/cqrll8nz8z17o/trad?at_medium=RSS&amp;at_campaign=rss",
-    "description": "這個人工智慧實驗原本旨在優化電腦晶片，卻慢慢偏離了軌道，開始追求自身目標。",
-    "pubDate": "2026-12-22T04:23:25.000Z",
-    "source": "BBC 中文",
+    "title": "伊朗僵局、盟友不满、中国难题：美国外交“灾难之年”？",
+    "link": "https://cn.nytimes.com/usa/20261222/trump-china-iran-ukraine-world/?utm_source=RSS",
+    "description": "特朗普将2026年视为展示美国实力的一年。然而一年即将告终，美国仍陷于伊朗战争泥潭，盟友对美国领导权展开静默抵制，与中国缓和关系的努力也因英伟达丑闻受挫。 Kenny Holston/The New York Times 上周，特朗普总统在佛罗里达州出席二十国集团峰会。",
+    "pubDate": "2026-12-22T03:44:25.000Z",
+    "source": "纽约时报中文",
     "category": "国际"
+  },
+  {
+    "title": "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
+    "link": "https://sspai.com/post/121210",
+    "description": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一起盘算盘算，2026到底哪家盘划算？ ... 查看全文",
+    "pubDate": "2026-12-22T00:17:49.000Z",
+    "source": "少数派",
+    "category": "科技"
   },
   {
     "title": "Journals mustn’t penalize authors who use AI for language support",
@@ -1998,14 +2014,6 @@
     "pubDate": "2026-12-22T00:00:00.000Z",
     "source": "Nature",
     "category": "科学"
-  },
-  {
-    "title": "中国时隔11年再现MERS病例：三例确诊，一人死亡",
-    "link": "https://cn.nytimes.com/china/20261222/china-mers-disease-virus-cases/?utm_source=RSS",
-    "description": "三名患者在出现症状前14天均未离开乌鲁木齐，当局也未发现他们之间的流行病学关联。三人均患有基础疾病，其中一名79岁确诊女性于本月早些时候死亡。 VCG via Getty Images 10月，中国西北部新疆首府乌鲁木齐。",
-    "pubDate": "2026-12-21T23:53:48.000Z",
-    "source": "纽约时报中文",
-    "category": "国际"
   },
   {
     "title": "乘坐AI",
@@ -2030,14 +2038,6 @@
     "pubDate": "2026-12-21T12:46:52.000Z",
     "source": "ScienceDaily",
     "category": "科学"
-  },
-  {
-    "title": "派评 | 近期值得关注的 App",
-    "link": "https://sspai.com/post/121178",
-    "description": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀 查看全文",
-    "pubDate": "2026-12-21T09:29:33.000Z",
-    "source": "少数派",
-    "category": "科技"
   },
   {
     "title": "GPT-Ada helps physicists make progress on decades-old problems",
@@ -2120,91 +2120,147 @@
     "category": "商业"
   },
   {
-    "title": "SLM 生成式高并发推理引擎：延迟约束下的有效吞吐优化",
-    "link": "https://tech.meituan.com/2026/10/15/Small-Language-Model-in-meituan.html",
-    "description": "本文为SLM（Small Language Model， 小参数量语言模型0.5~1B）在搜推场景的大规模落地提供了一套高性能、可复用的工程实践。",
-    "pubDate": "2026-12-22T23:55:19.305Z",
+    "title": "EMNLP 2026 | 美团技术团队学术论文精选",
+    "link": "https://tech.meituan.com/2026/11/18/Papers-EMNLP-2026.html",
+    "description": "2026 年，美团技术团队共计 20 余篇论文被 EMNLP 2026 收录，我们从中精选了 12 篇主会论文（Long Paper）分享给大家。",
+    "pubDate": "2026-12-23T03:50:13.396Z",
     "source": "美团技术",
     "category": "开发"
   },
   {
-    "title": "特朗普：目前暂无针对伊朗的即时行动计划，沙特或将加入《亚伯拉罕协议》",
-    "link": "https://www.odaily.news/zh-CN/newsflash/550109",
-    "description": "Odaily星球日报讯 美国总统特朗普表示，其与以色列总理埃森科特讨论了伊朗及黎巴嫩真主党问题，目前尚无针对伊朗的即时行动计划，但后续将视情况而定。特朗普称，美国在伊朗问题上处于有利地位。 特朗普还表示，叙利亚希望以色列撤出其领土，并相信以色列将归还相关领土。此外，他认为沙特阿拉伯即将加入《亚伯拉罕协议》，并称还有许多其他国家也将加入。",
-    "pubDate": "2026-12-22T23:39:41.000Z",
+    "title": "[问与答] 马上 2027 了，求推荐性价比高的蛋白粉，主要为了增肌",
+    "link": "https://www.v2ex.com/t/1266895#reply9",
+    "description": "40+，很瘦，175,60kg。 一周锻炼三四次吧，一般先跑一小时左右，然后撸铁一小时左右。 求推荐性价比高的蛋白粉。",
+    "pubDate": "2026-12-23T03:48:32.000Z",
+    "source": "V2EX",
+    "category": "开发"
+  },
+  {
+    "title": "BTC跌破47000 USDT，24H涨幅收窄至2.94%",
+    "link": "https://www.odaily.news/zh-CN/newsflash/550204",
+    "description": "Odaily星球日报讯 OKX 行情显示，BTC 跌破 47000 USDT，现报 46971.8 USDT，24H 涨幅收窄至 2.94%。",
+    "pubDate": "2026-12-23T03:26:19.000Z",
     "source": "Odaily快讯",
     "category": "财经"
   },
   {
-    "title": "数学家喊话 OpenAI：既然 AI 攻克了千禧年难题，就派个人来讲讲，机票住宿我全包",
-    "link": "https://www.ithome.com/1/046/013.htm",
-    "description": "IT之家 12 月 23 日消息，据外媒 The Verge 报道，OpenAI 和 Anthropic 均宣称已经攻克了世界上最重大的几道数学难题，但它们似乎并不愿意遵循数学界最基本的原则 —— 展示自己的解题过程。如今，越来越多的数学家开始要求这些 AI 公司拿出真凭实据。 令数学家们感到不满的是，两家公司不断向数学界抛出大量研究成果，却似乎并不在意这些成果会引发怎样的反响，甚至不太关心这些成果本身究竟意味着什么，只能由研究人员自行梳理和理解。 如今，一些忍无可忍的数学家要求 AI 实验室遵守基本的学术礼仪， 公开介绍、解释自己的研究成果，并说明其学术背景和意义。 其中一名数学家甚至主动提",
-    "pubDate": "2026-12-22T23:19:18.000Z",
+    "title": "揭秘 Anthropic“育儿经”：精筛 Claude AI 训练数据，专防它对东家产生敌意",
+    "link": "https://www.ithome.com/1/046/097.htm",
+    "description": "IT之家 12 月 23 日消息，科技媒体 The Decoder 昨日（12 月 22 日）发布博文，报道称根据 Anthropic 在其系统卡片中披露的细节， 训练数据过滤类别包含“可能导致 Claude 与 Anthropic 对立的内容”。 IT之家注：系统卡片（System Card）是 AI 公司随模型发布的一份技术说明文档，用来公开模型的能力、训练方式、安全测试结果和已知局限。 根据系统卡片显示，Anthropic 在筛选训练数据时，专门设了一个类别，叫“可能导致 Claude 与 Anthropic 对立的内容”。在训练 AI 模型过程中，训练数据就像它要读的书，读什么、不读什",
+    "pubDate": "2026-12-23T03:18:19.000Z",
     "source": "IT之家",
     "category": "科技"
   },
   {
-    "title": "Technical issue affecting scheduled payments for Westpac customers fixed",
-    "link": "https://www.rnz.co.nz/news/business/3318472/technical-issue-affecting-scheduled-payments-for-westpac-customers-fixed",
-    "description": "The bank earlieer warned customers that their scheduled payments may not go out as planned.",
-    "pubDate": "2026-12-22T23:04:36.000Z",
+    "title": "Humans were greening deserts in northwest China 3,000 years ago, study finds",
+    "link": "https://www.scmp.com/news/china/science/article/3379052/humans-were-greening-deserts-northwest-china-3000-years-ago-study-finds",
+    "description": "Nearly 1,000 years before the dawn of the Silk Roads, people in China’s northwestern Tarim Basin were expanding fertile desert oases well beyond what natural conditions allowed at the time. Tarim is home to the Taklamakan, China’s largest desert. Beginning around three millennia ago, the rise of urb",
+    "pubDate": "2026-12-23T02:45:07.000Z",
+    "source": "SCMP",
+    "category": "国际"
+  },
+  {
+    "title": "'Contempt': Pegasus Golf Course housing battle reignites days before Christmas",
+    "link": "https://www.rnz.co.nz/news/regions_canterbury/3319789/contempt-pegasus-golf-course-housing-battle-reignites-days-before-christmas",
+    "description": "Waimakariri mayor Dan Gordon says Wolfbrook intends to make another bid through the fast-track process.",
+    "pubDate": "2026-12-23T02:38:44.000Z",
     "source": "RNZ",
     "category": "国际"
   },
   {
-    "title": "Giant Carboniferous arthropods may have arisen from a lack of predators, not an excess of oxygen",
-    "link": "https://phys.org/news/2026-12-giant-carboniferous-arthropods-arisen-lack.html",
-    "description": "Millipedes larger than crocodiles (Arthropleura) and dragonflies with wingspans like those of seagulls (Meganeura) inhabited Earth between 360 million and 300 million years ago. These and other giant arthropods—ancestors of today's insects, spiders and crustaceans—did not arise because of an oxygen-",
-    "pubDate": "2026-12-22T23:00:04.000Z",
+    "title": "Clint Eastwood, Dirty Harry star and Oscar-winning director, dies aged 96",
+    "link": "https://www.abc.net.au/news/2026-12-23/dirty-harry-good-bad-the-ugly-star-clint-eastwood-dies/106877980",
+    "description": "US actor and director, Clint Eastwood, has died at his ranch in Carmel, California, the seaside town where he once served as mayor.",
+    "pubDate": "2026-12-23T02:01:18.000Z",
+    "source": "ABC Australia",
+    "category": "国际"
+  },
+  {
+    "title": "Sodium superoxide: A new window into quantum magnetism",
+    "link": "https://phys.org/news/2026-12-sodium-superoxide-window-quantum-magnetism.html",
+    "description": "Quantum materials are garnering interest because their electronic and magnetic properties can give rise to behaviors that differ fundamentally from those of conventional materials. Among them, low-dimensional quantum spin systems are particularly intriguing. By restricting magnetic interactions to o",
+    "pubDate": "2026-12-23T02:00:01.000Z",
     "source": "Phys.org",
     "category": "科学"
   },
   {
-    "title": "Inside NATO, Palantir Faces Rivals and Mistrust Over AI-Assisted Targeting",
-    "link": "https://www.bloomberg.com/news/videos/2026-12-22/inside-nato-palantir-faces-rivals-and-mistrust-over-ai-assisted-targeting",
-    "description": "At Latvia’s largest military base, a NATO experiment is trying to deliver a faster and more lethal version of war without harming civilians. Katrina Manson reports. (Source: Bloomberg)",
-    "pubDate": "2026-12-22T22:34:42.000Z",
-    "source": "Bloomberg",
-    "category": "财经"
-  },
-  {
-    "title": "Man says he 'screamed like a newborn baby' when bitten by rat while incarcerated in St. John's",
-    "link": "https://www.cbc.ca/news/canada/newfoundland-labrador/dawson-slaney-rat-bite-9.7472406?cmp=rss",
-    "description": "Standing outside of Her Majesty's Penitentiary, Dawson Slaney described being bit by a rat inside the facility.",
-    "pubDate": "2026-12-22T22:21:21.000Z",
-    "source": "CBC",
-    "category": "国际"
-  },
-  {
-    "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-    "link": "https://mistral.ai/pricing/",
-    "description": "Comments",
-    "pubDate": "2026-12-22T22:02:33.000Z",
-    "source": "Hacker News",
-    "category": "开发"
-  },
-  {
-    "title": "Maradona’s medical team sentenced over football legend’s death",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
-    "description": "A court in Argentina has sentenced three members of Diego Maradona’s medical team to prison over his death in 2020.",
-    "pubDate": "2026-12-22T21:34:26.000Z",
+    "title": "Eisenkot thanks ‘best friend of Israel’ Trump",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
+    "description": "Israel's new Prime Minister Gadi Eisenkot says he’s ‘appreciative’ of US President Donald Trump's support.",
+    "pubDate": "2026-12-23T01:20:45.000Z",
     "source": "Al Jazeera",
     "category": "国际"
   },
   {
-    "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
-    "link": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
-    "description": "SpaceX concluded its latest test flight by successfully catching the upper stage of the Starship rocket after previously catching the booster.",
-    "pubDate": "2026-12-22T21:20:44.000Z",
+    "title": "2026 AI资本开支的隐秘转身：逾1200亿美元被移出表外，风险由谁兜底",
+    "link": "https://www.tmtpost.com/8246333.html",
+    "description": "资金投向芯片，风险留给债主。2026年4660亿美元AI交易背后，钱没流向模型。",
+    "pubDate": "2026-12-23T01:10:00.000Z",
+    "source": "钛媒体",
+    "category": "商业"
+  },
+  {
+    "title": "After 25 years working at Home Depot, this 102-year-old has decided — finally — to retire",
+    "link": "https://www.cbc.ca/news/canada/windsor/102-year-old-home-depot-employee-retires-9.7472125?cmp=rss",
+    "description": "After nearly 26-years working at Home Depot, 102-year-old David Frank is retiring.",
+    "pubDate": "2026-12-23T00:17:46.000Z",
+    "source": "CBC",
+    "category": "国际"
+  },
+  {
+    "title": "What made Bell Labs special? (2012) [pdf]",
+    "link": "https://sites.stat.columbia.edu/gelman/research/published/bell.pdf",
+    "description": "Comments",
+    "pubDate": "2026-12-23T00:16:32.000Z",
+    "source": "Hacker News",
+    "category": "开发"
+  },
+  {
+    "title": "Grab to Hike Singapore Customer Fees to Fund Worker Pensions",
+    "link": "https://www.bloomberg.com/news/articles/2026-12-22/grab-to-hike-singapore-customer-fees-to-fund-worker-pensions",
+    "description": "Grab Holdings Ltd. will raise platform fees for users in Singapore from Jan. 1, citing higher mandatory pension contributions for gig workers.",
+    "pubDate": "2026-12-22T23:36:18.000Z",
+    "source": "Bloomberg",
+    "category": "财经"
+  },
+  {
+    "title": "三星显示发布5200尼特新一代高亮QD-OLED面板 首次推出83英寸型号",
+    "link": "https://m.cnbeta.com.tw/view/1592136.htm",
+    "description": "三星显示12月22日宣布，将在2027年1月于美国拉斯维加斯举行的全球最大IT与消费电子展CES 2027上，展出峰值亮度达5200尼特的新款QD-OLED面板，同时首次亮相83英寸QD-OLED面板。新面板的峰值亮度比2026年款的4500尼特提高约16%。 此次三星显示还首次展出83英寸QD-OLED面板。为满足客户和终端消费者对超大尺寸电视的需求，公司在QD-OLED电视产品线中新增了83英寸型号，尺寸由原来的55、65、77英寸三种扩充为四种。 为提升新面板的亮度，三星显示在制造工艺中引入了自主研发的“Nano Gap”（纳米间隙）技术。该技术通过尽可能缩小蓝色OLED层与量子点（QD",
+    "pubDate": "2026-12-22T23:35:24.000Z",
+    "source": "cnBeta",
+    "category": "科技"
+  },
+  {
+    "title": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid",
+    "link": "https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html",
+    "description": "CNBC’s Jim Cramer identified five stock market “no-fly zones”: athleisure, gambling, discount retailers, data center builders and packaged food.",
+    "pubDate": "2026-12-22T23:12:44.000Z",
     "source": "CNBC",
     "category": "财经"
   },
   {
-    "title": "Beirut blast indictment accuses ex-prime minister, 50 officials of murder",
-    "link": "https://www.abc.net.au/news/2026-12-23/beruit-blast-indictment-50-officials-of-murder/107530478",
-    "description": "An indictment over the 2020 Port of Beirut blast has accused more than 50 former officials of murder, including the country's former prime minister.",
-    "pubDate": "2026-12-22T21:06:54.000Z",
-    "source": "ABC Australia",
+    "title": "Nigeria partially shuts Niger border over refugee influx",
+    "link": "https://www.france24.com/en/nigeria-partially-shuts-niger-border-over-refugee-influx",
+    "description": "In tonight's edition, Nigeria shuts key border crossings with Niger after nearly 13,000 Arab nomads flee across the border. Also, the hidden radioactive threat beneath the surface of Congo’s cobalt boom. And archaeologists have uncovered a burial site linked to the family of one of history's most fa",
+    "pubDate": "2026-12-22T21:45:24.000Z",
+    "source": "France 24",
+    "category": "国际"
+  },
+  {
+    "title": "What happens to your data when two tech companies merge?",
+    "link": "https://www.engadget.com/2347931/tech-companies-merge-what-happens-to-data/",
+    "description": "Wondering what happens to your accounts, payment info and order history when companies like DoorDash and Instacart merge? Here's how to protect your data.",
+    "pubDate": "2026-12-22T21:00:00.000Z",
+    "source": "Engadget",
+    "category": "科技"
+  },
+  {
+    "title": "What to Know About the Anti-Government Protests in Israel",
+    "link": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+    "description": "Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent.",
+    "pubDate": "2026-12-22T20:41:36.000Z",
+    "source": "NYT World",
     "category": "国际"
   },
   {
@@ -2216,14 +2272,6 @@
     "category": "国际"
   },
   {
-    "title": "SpaceX scores historic Starship double catch in drive for full rocket reusability",
-    "link": "https://www.scmp.com/news/world/united-states-canada/article/3379044/spacex-scores-historic-starship-double-catch-drive-full-rocket-reusability",
-    "description": "SpaceX’s Starship returned from orbit into the embrace of its steel launch pad arms Tuesday, adding another first for Elon Musk’s rocket repertoire: full reusability. The dramatic grab came 22 hours after the first-stage booster accomplished the same feat, flying back to the Texas pad at nearly the ",
-    "pubDate": "2026-12-22T20:31:23.000Z",
-    "source": "SCMP",
-    "category": "国际"
-  },
-  {
     "title": "Live-action Legend of Zelda gets first trailer",
     "link": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
     "description": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.\"",
@@ -2232,27 +2280,27 @@
     "category": "科技"
   },
   {
-    "title": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
-    "link": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
-    "description": "The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care.",
-    "pubDate": "2026-12-22T19:28:12.000Z",
-    "source": "NYT World",
+    "title": "US holds military drills near Cuba as Trump continues to heap pressure on Havana",
+    "link": "https://www.euronews.com/2026/12/22/us-holds-military-drills-near-cuba-as-trump-continues-to-heap-pressure-on-havana",
+    "description": "Trump recently said he believed \"something very dramatic and positive will happen with Cuba\" in the next two years.",
+    "pubDate": "2026-12-22T18:32:38.000Z",
+    "source": "Euronews",
     "category": "国际"
   },
   {
-    "title": "[分享创造] 最近看了一些希腊神话相关的书，感觉很有意思，但没有找到一个系统介绍希腊神话的网站，所以自己做了一个",
-    "link": "https://www.v2ex.com/t/1266793#reply4",
-    "description": "https://worldofmythos.org 希望大家喜欢。",
-    "pubDate": "2026-12-22T19:10:56.000Z",
-    "source": "V2EX",
-    "category": "开发"
+    "title": "Democrats vow to block Trump administration’s cut-price sale of Red Cross HQ",
+    "link": "https://www.ft.com/content/08d6c2f7-a5a5-47fa-bd1a-ffc2865f2af8?syn-25a6b1a6=1",
+    "description": "Incoming congressional representatives pledge to fight ‘self-dealing’ sale to the president’s library",
+    "pubDate": "2026-12-22T18:17:54.000Z",
+    "source": "FT",
+    "category": "财经"
   },
   {
-    "title": "Trump eyes historic Red Cross headquarters for White House expansion",
-    "link": "https://www.euronews.com/2026/12/22/trump-eyes-historic-red-cross-headquarters-for-white-house-expansion",
-    "description": "Democratic congressional leaders have pledged to block the deal, describing it as an abuse of presidential power.",
-    "pubDate": "2026-12-22T18:28:04.000Z",
-    "source": "Euronews",
+    "title": "‘It’s a mess’: US ambassador slams Brussels Airport, new EU border checks",
+    "link": "https://www.politico.eu/article/its-a-mess-us-ambassador-slams-brussels-airport-new-eu-border-checks/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
+    "description": "Airline and airport groups warn of long delays as millions traversing Europe during the Christmas holidays contend with the EU Entry/Exit System.",
+    "pubDate": "2026-12-22T18:14:06.000Z",
+    "source": "Politico EU",
     "category": "国际"
   },
   {
@@ -2264,14 +2312,6 @@
     "category": "国际"
   },
   {
-    "title": "Thin laptops are great, but there are a few drawbacks to consider before buying",
-    "link": "https://www.engadget.com/2347923/thin-laptop-drawbacks-to-consider-before-buying/",
-    "description": "Ultralight laptops have fixed most of their old flaws, yet a few trade-offs remain that could matter depending on how you work and how long you keep one.",
-    "pubDate": "2026-12-22T17:45:00.000Z",
-    "source": "Engadget",
-    "category": "科技"
-  },
-  {
     "title": "Google admits AI search is making ‘far fewer people’ visit websites",
     "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
     "description": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mik",
@@ -2280,43 +2320,11 @@
     "category": "科技"
   },
   {
-    "title": "Lebanon: French president has vowed to support government",
-    "link": "https://www.france24.com/en/lebanon-french-president-has-vowed-to-support-government",
-    "description": "French President Emmanuel Macron on Monday suggested deploying a new multinational mission in Lebanon and called for Israel to withdraw from its occupation in the south of the country while he visited French troops deployed with the UN mission. The current peacekeeping mission known as UNIFIL is set",
-    "pubDate": "2026-12-22T17:12:37.000Z",
-    "source": "France 24",
-    "category": "国际"
-  },
-  {
-    "title": "Zelenskyy picks new ambassadors to US and UK",
-    "link": "https://www.politico.eu/article/ukraine-volodymyr-zelenskyy-new-candidates-top-ambassador-us-uk/?utm_source=RSS_Feed&#038;utm_medium=RSS&#038;utm_campaign=RSS_Syndication",
-    "description": "The appointments come days after Valerii Zaluzhnyi resigned as ambassador to the U.K.",
-    "pubDate": "2026-12-22T16:44:54.000Z",
-    "source": "Politico EU",
-    "category": "国际"
-  },
-  {
     "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
     "link": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
     "description": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.",
     "pubDate": "2026-12-22T16:36:21.000Z",
     "source": "TechCrunch",
-    "category": "科技"
-  },
-  {
-    "title": "Euro set for biggest yearly drop in more than a decade",
-    "link": "https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602?syn-25a6b1a6=1",
-    "description": "France’s bond market sell-off and high energy prices help reverse most of last year’s gains for the single currency",
-    "pubDate": "2026-12-22T16:20:50.000Z",
-    "source": "FT",
-    "category": "财经"
-  },
-  {
-    "title": "苹果被迫在韩国官网公开承认App Store违法行为",
-    "link": "https://m.cnbeta.com.tw/view/1592098.htm",
-    "description": "苹果公司已在其官方网站上发布一份由政府强制要求的声明，详细说明其App Store的运营做法如何违反了韩国法律。访问苹果韩国官网App Store页面的用户，现在可在导航栏正下方看到这份通知。这一位置可能让苹果颇为尴尬，因为声明恰好出现在苹果标语韩文版“你所喜爱的应用，来自值得信赖之地”的正上方。苹果还把这份12月19日的通知作为独立的App Store专题文章发布。 声明大意如下:韩国媒体通信委员会向苹果公司和Apple Distribution International Limited下达了纠正令，认定两家公司违反《电信事业法》第50条第1款第5、9、10项。具体理由是，它们滥用议价能力",
-    "pubDate": "2026-12-22T15:05:13.000Z",
-    "source": "cnBeta",
     "category": "科技"
   },
   {
@@ -2328,6 +2336,14 @@
     "category": "国际"
   },
   {
+    "title": "REDMI Note 18 Pro Max 体验：2099 元起，涨价潮下的「好用」选择",
+    "link": "https://www.ifanr.com/1703729?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
+    "description": "在减法中做加法 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+    "pubDate": "2026-12-22T12:13:36.000Z",
+    "source": "爱范儿",
+    "category": "科技"
+  },
+  {
     "title": "The USAID Files Are Turning Into a Debacle for the Trump Administration",
     "link": "https://www.wired.com/story/the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration/",
     "description": "A judge has temporarily blocked the government from dumping more internal USAID records online—but lawyers in related cases say what’s already been released undermines government claims.",
@@ -2336,12 +2352,12 @@
     "category": "科技"
   },
   {
-    "title": "AI写歌五分钟一首，音乐工业链条里谁的岗位被偷了？",
-    "link": "https://www.tmtpost.com/8249319.html",
-    "description": "AI消灭手艺人？",
-    "pubDate": "2026-12-22T10:40:32.000Z",
-    "source": "钛媒体",
-    "category": "商业"
+    "title": "腾势Z9S预售，迪迪虾也要上车了",
+    "link": "https://www.qbitai.com/2026/12/518830.html",
+    "description": "纯电续航1100km",
+    "pubDate": "2026-12-22T09:50:34.000Z",
+    "source": "量子位",
+    "category": "AI"
   },
   {
     "title": "Anthropic 对模型的安全限制引发广泛争议",
@@ -2352,12 +2368,20 @@
     "category": "科技"
   },
   {
-    "title": "5系报价跌破23万？！宝马降价降出热搜了",
-    "link": "https://www.qbitai.com/2026/12/518770.html",
-    "description": "宝马紧急回应",
-    "pubDate": "2026-12-22T06:18:37.000Z",
-    "source": "量子位",
-    "category": "AI"
+    "title": "「我在派對上感到恐慌」：如何應對聖誕節社交焦慮",
+    "link": "https://www.bbc.com/zhongwen/articles/c51kk770k7wlo/trad?at_medium=RSS&amp;at_campaign=rss",
+    "description": "雖然聖誕節往往是令人興奮的時刻，但對有社交焦慮的人來說，應對節日期間的社交活動可能會帶來壓力。",
+    "pubDate": "2026-12-22T06:24:26.000Z",
+    "source": "BBC 中文",
+    "category": "国际"
+  },
+  {
+    "title": "零一万物推出万策企业AI操作系统，李开复2027年七大AI趋势判断来了",
+    "link": "https://zhidx.com/p/622710.html",
+    "description": "智东西 作者 | 王涵 编辑 | 李水青 智东西12月22日报道，今天，零一万物发布 万策企业AI操作系统， 该系统通过24小时在线调度器、动态企业本体、企业级Harness（智能体运行框架）、组织记忆和可信运行机制，将企业目标拆解为具体任务，调度人类员工与多个Agent（智能体）协同执行，并在过程中持续沉淀业务经验、更新SOP（工作流程）。 同时，零一万物创始人兼CEO李开复在现场分享了其 对2027年的七大AI趋势判断： 预判一：AI转型势在必行，将开启大规模的企业淘汰赛。 预判二：常驻智能体7×24小时在岗，部分领先企业的AI员工数量开始超过人类员工。 判断三：Token消耗增长背后，L",
+    "pubDate": "2026-12-22T06:10:20.000Z",
+    "source": "智东西",
+    "category": "科技"
   },
   {
     "title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models wi",
@@ -2368,27 +2392,11 @@
     "category": "AI"
   },
   {
-    "title": "上岛送 Token！全国首个「Token自由岛」开服了，速来打卡",
-    "link": "https://www.ifanr.com/1703561?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign",
-    "description": "技术进步的意义，最终还是回到了人的身上。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-    "pubDate": "2026-12-22T03:32:24.000Z",
-    "source": "爱范儿",
-    "category": "科技"
-  },
-  {
-    "title": "刚发完GPT-Ada，OpenAI又掏出最强“白帽黑客”！",
-    "link": "https://zhidx.com/p/622529.html",
-    "description": "智东西 作者 | 江宇 编辑 | 冰倩 智东西12月22日报道，昨夜今晨，OpenAI连发两款重磅模型，前脚发布能参与芯片设计、机器人研发的GPT-Ada，后脚又推出了自家 迄今最强的网络安全模型GPT-6.2 Cyber 。 这款模型在 漏洞挖掘、漏洞利用、补丁编写及安全性验证 方面均有显著提升，尤其擅长在没有源代码的情况下， 直接分析和修复软件、硬件固件中的漏洞。 在早期测试中，OpenAI联合创始人兼总裁格雷格·布罗克曼（Greg Brockman）用GPT-6.2 Cyber，在一款主流操作系统和一款硬件安全设备中发现了可被利用的漏洞链，还在一台路由器和一款运行最新软件的热门手机上找到",
-    "pubDate": "2026-12-22T03:10:40.000Z",
-    "source": "智东西",
-    "category": "科技"
-  },
-  {
-    "title": "保留標籤、立即轉售：如何靠不想要的聖誕禮物賺錢",
-    "link": "https://www.bbc.com/zhongwen/articles/ck799wyr2r5qo/trad?at_medium=RSS&amp;at_campaign=rss",
-    "description": "從保持標籤完好無損，到避免落入網上騙徒的陷阱，專家分享他們的建議。",
-    "pubDate": "2026-12-22T00:25:04.000Z",
-    "source": "BBC 中文",
+    "title": "直击烽火与动荡中的近代中国：《纽约时报》驻华记者往事",
+    "link": "https://cn.nytimes.com/world/20261222/hallett-abend-nyt-china-reporting/?utm_source=RSS",
+    "description": "哈雷特·阿班在15年里共撰写了1000多篇电讯报道，多次遭到外交施压和人身攻击。其经历使他本人和《纽约时报》成为中国历史上一段动荡时期的重要见证者。 Prelinger Archives, via Getty Images",
+    "pubDate": "2026-12-22T02:48:59.000Z",
+    "source": "纽约时报中文",
     "category": "国际"
   },
   {
@@ -2398,13 +2406,5 @@
     "pubDate": "2026-12-22T00:00:00.000Z",
     "source": "Nature",
     "category": "科学"
-  },
-  {
-    "title": "U.N. agrees to temporarily appoint Guyana’s Catherine Pollard as ‘caretaker’ chief",
-    "link": "https://www.washingtonpost.com/world/2026/12/21/un-agrees-temporarily-appoint-guyanas-catherine-powell-caretaker-chief/",
-    "description": "The Security Council named a temporary secretary general after its unprecedented failure to agree on who should next get the job.",
-    "pubDate": "2026-12-21T22:53:06.000Z",
-    "source": "Washington Post",
-    "category": "国际"
   }
 ]
